@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+:root {
+  --negro: #0e0e10;
+  --grafito: #1a1a1e;
+  --carbon: #2a2a30;
+  --oro: #c9a54c;
+  --oro-claro: #e3c77d;
+  --oro-profundo: #9c7a2e;
+  --marfil: #f4efe4;
+  --piedra: #a7a29a;
+  --exito: #4f9d69;
+  --alerta: #e08a3c;
+  --error: #c2483d;
+  --info: #4a7fb0;
+}
+
+@theme inline {
+  --color-negro: var(--negro);
+  --color-grafito: var(--grafito);
+  --color-carbon: var(--carbon);
+  --color-oro: var(--oro);
+  --color-oro-claro: var(--oro-claro);
+  --color-oro-profundo: var(--oro-profundo);
+  --color-marfil: var(--marfil);
+  --color-piedra: var(--piedra);
+  --color-exito: var(--exito);
+  --color-alerta: var(--alerta);
+  --color-error: var(--error);
+  --color-info: var(--info);
+
+  --font-serif: var(--font-cormorant);
+  --font-sans: var(--font-inter);
+  --font-mono: var(--font-jetbrains);
+
+  --radius-tarjeta: 8px;
+  --radius-boton: 6px;
+}
+
+html {
+  background: var(--negro);
+  color: var(--marfil);
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-inter), system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  background: var(--negro);
+  color: var(--marfil);
+}
+
+::selection {
+  background: var(--oro);
+  color: var(--negro);
+}
+
+:focus-visible {
+  outline: 2px solid var(--oro-claro);
+  outline-offset: 2px;
+}
+
+* {
+  transition-duration: 200ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
