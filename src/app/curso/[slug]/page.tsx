@@ -81,7 +81,7 @@ export default async function CursoPage({ params }: PageProps<"/curso/[slug]">) 
           </div>
 
           <aside className="self-start overflow-hidden rounded-[8px] border border-carbon bg-grafito lg:sticky lg:top-24">
-            <CourseArt siglas={curso.siglas} seed={curso.slug} className="aspect-[16/9] w-full" />
+            <CourseArt siglas={curso.siglas} seed={curso.slug} className="hidden aspect-[16/9] w-full lg:block" />
             <div className="p-6">
               {curso.gratuito ? (
                 <>
