@@ -3,7 +3,7 @@ type Tono = "color" | "claro" | "oro" | "negro" | "blanco";
 
 const DIMENSIONES: Record<Variante, { w: number; h: number }> = {
   horizontal: { w: 352, h: 124 },
-  vertical: { w: 220, h: 244 },
+  vertical: { w: 234, h: 236 },
   isotipo: { w: 100, h: 100 },
 };
 

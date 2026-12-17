@@ -1,0 +1,6633 @@
+{
+  "categorias": [
+    {
+      "siglas": "SST",
+      "slug": "sst",
+      "nombre": "Seguridad y Salud en el Trabajo",
+      "descripcion": "Prevención de riesgos laborales según la Ley 29783, su reglamento, la Norma G.050 y la ISO 45001.",
+      "publico": "supervisores, prevencionistas, residentes y trabajadores de obra, industria y minería",
+      "icono": "HardHat",
+      "orden": 1
+    },
+    {
+      "siglas": "AMB",
+      "slug": "amb",
+      "nombre": "Medio Ambiente",
+      "descripcion": "Gestión y monitoreo ambiental según la normativa peruana (Ley 28611, SEIA, OEFA, Estándares de Calidad Ambiental).",
+      "publico": "monitores ambientales, supervisores de obra, ingenieros y personal municipal",
+      "icono": "Leaf",
+      "orden": 2
+    },
+    {
+      "siglas": "CIV",
+      "slug": "civ",
+      "nombre": "Ingeniería Civil",
+      "descripcion": "Diseño, cálculo y software de ingeniería con el Reglamento Nacional de Edificaciones (RNE).",
+      "publico": "ingenieros civiles, bachilleres, estudiantes de últimos ciclos y técnicos proyectistas",
+      "icono": "Ruler",
+      "orden": 3
+    },
+    {
+      "siglas": "CON",
+      "slug": "con",
+      "nombre": "Construcción y Gestión de Obras",
+      "descripcion": "Ejecución, supervisión, costos y control de obras públicas y privadas.",
+      "publico": "residentes, supervisores, asistentes técnicos, maestros de obra y contratistas",
+      "icono": "Building2",
+      "orden": 4
+    },
+    {
+      "siglas": "ARQ",
+      "slug": "arq",
+      "nombre": "Arquitectura",
+      "descripcion": "Diseño, modelado BIM, visualización y normativa arquitectónica.",
+      "publico": "arquitectos, estudiantes de arquitectura, diseñadores de interiores y proyectistas",
+      "icono": "DraftingCompass",
+      "orden": 5
+    },
+    {
+      "siglas": "OFI",
+      "slug": "ofi",
+      "nombre": "Informática y Ofimática",
+      "descripcion": "Herramientas digitales para el trabajo diario en oficina y en obra.",
+      "publico": "profesionales de cualquier especialidad, asistentes administrativos y estudiantes",
+      "icono": "FileSpreadsheet",
+      "orden": 6
+    },
+    {
+      "siglas": "DEV",
+      "slug": "dev",
+      "nombre": "Desarrollo de Software",
+      "descripcion": "Programación y desarrollo de aplicaciones desde cero hasta proyectos reales.",
+      "publico": "estudiantes, profesionales que quieren automatizar su trabajo y personas que buscan entrar al mundo del software",
+      "icono": "Code2",
+      "orden": 7
+    },
+    {
+      "siglas": "DIS",
+      "slug": "dis",
+      "nombre": "Diseño Gráfico y Digital",
+      "descripcion": "Diseño visual, marca, interfaces y contenido para redes.",
+      "publico": "diseñadores, emprendedores, comunicadores y profesionales que necesitan presentar mejor su trabajo",
+      "icono": "PenTool",
+      "orden": 8
+    },
+    {
+      "siglas": "GPP",
+      "slug": "gpp",
+      "nombre": "Gestión Pública y Proyectos",
+      "descripcion": "Inversión pública, contrataciones del Estado y dirección de proyectos.",
+      "publico": "servidores públicos de municipalidades y gobiernos regionales, consultores, contratistas y jefes de proyecto",
+      "icono": "Landmark",
+      "orden": 9
+    }
+  ],
+  "cursos": [
+    {
+      "slug": "supervisor-de-seguridad-y-salud-en-el-trabajo",
+      "siglas": "SST",
+      "titulo": "Supervisor de Seguridad y Salud en el Trabajo",
+      "nivel": "intermedio",
+      "horas": 40,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Rol y responsabilidades del supervisor de SST",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Marco legal peruano de SST",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Gestión de riesgos e IPERC en campo",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Inspecciones y observaciones planeadas",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Liderazgo, charlas de 5 minutos y comunicación",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Registros obligatorios y documentación",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 7,
+          "titulo": "Indicadores de desempeño en SST",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "seminario-de-inspecciones-de-alto-riesgo",
+      "siglas": "SST",
+      "titulo": "Seminario de Inspecciones de Alto Riesgo",
+      "nivel": "básico",
+      "horas": 12,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Qué es una inspección y sus tipos",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Actividades de alto riesgo a inspeccionar",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Listas de verificación y formatos",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Hallazgos, clasificación y evidencias",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Informe y seguimiento de acciones correctivas",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "seminario-de-trabajos-de-alto-riesgo",
+      "siglas": "SST",
+      "titulo": "Seminario de Trabajos de Alto Riesgo",
+      "nivel": "básico",
+      "horas": 12,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Definición y clasificación de trabajos de alto riesgo",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Permiso Escrito para Trabajos de Alto Riesgo (PETAR)",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Análisis de Trabajo Seguro (ATS)",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Equipos de protección personal y colectiva",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Roles: supervisor, vigía y ejecutante",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Casos reales y lecciones aprendidas",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "ley-29783-ley-de-seguridad-y-salud-en-el-trabajo",
+      "siglas": "SST",
+      "titulo": "Ley 29783 – Ley de Seguridad y Salud en el Trabajo",
+      "nivel": "básico",
+      "horas": 16,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Principios de la Ley 29783",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Política y Sistema de Gestión de SST",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Obligaciones del empleador",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Derechos y obligaciones de los trabajadores",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Reglamento DS 005-2012-TR y modificatorias",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Registros obligatorios",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 7,
+          "titulo": "Infracciones y sanciones",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "comite-de-seguridad-y-salud-en-el-trabajo",
+      "siglas": "SST",
+      "titulo": "Comité de Seguridad y Salud en el Trabajo",
+      "nivel": "básico",
+      "horas": 12,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Comité o supervisor: cuándo corresponde cada uno",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Conformación y proceso de elección",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Funciones del comité",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Reuniones, actas y libro del comité",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Plan de trabajo e informes del comité",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "iperc-identificacion-de-peligros-evaluacion-de-riesgos-y-controles",
+      "siglas": "SST",
+      "titulo": "IPERC – Identificación de Peligros, Evaluación de Riesgos y Controles",
+      "nivel": "intermedio",
+      "horas": 20,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Peligro, riesgo y sus diferencias",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Metodología IPERC paso a paso",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Matriz de probabilidad y severidad",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Jerarquía de controles",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "IPERC de línea base y continuo",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Taller: IPERC de una obra de construcción",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "investigacion-de-accidentes-e-incidentes-de-trabajo",
+      "siglas": "SST",
+      "titulo": "Investigación de Accidentes e Incidentes de Trabajo",
+      "nivel": "intermedio",
+      "horas": 16,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Accidente, incidente e incidente peligroso",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Notificación y plazos legales",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Recolección de evidencias y entrevistas",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Análisis de causas: árbol de causas y 5 porqués",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Informe de investigación",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Medidas correctivas y seguimiento",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "fiscalizacion-laboral-e-inspecciones-de-sunafil",
+      "siglas": "SST",
+      "titulo": "Fiscalización Laboral e Inspecciones de SUNAFIL",
+      "nivel": "intermedio",
+      "horas": 12,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "SUNAFIL: funciones y competencias",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Tipos de actuaciones inspectivas",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Documentos que se exigen en una inspección de SST",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Infracciones leves, graves y muy graves",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Cómo prepararse y responder a una inspección",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "seguridad-basada-en-el-comportamiento-sbc",
+      "siglas": "SST",
+      "titulo": "Seguridad Basada en el Comportamiento (SBC)",
+      "nivel": "intermedio",
+      "horas": 12,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Fundamentos de la SBC",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Actos inseguros y el modelo ABC",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Observación de comportamientos",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Retroalimentación efectiva",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Implementación de un programa de SBC",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Medición de la cultura de seguridad",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "plan-y-programa-anual-de-seguridad-y-salud-en-el-trabajo",
+      "siglas": "SST",
+      "titulo": "Plan y Programa Anual de Seguridad y Salud en el Trabajo",
+      "nivel": "intermedio",
+      "horas": 16,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Estructura del Plan Anual de SST",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Diagnóstico y línea base",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Objetivos, metas e indicadores",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Programa anual de actividades",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Programa de capacitaciones y presupuesto",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Seguimiento y evaluación",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "interpretacion-de-la-norma-iso-45001",
+      "siglas": "SST",
+      "titulo": "Interpretación de la Norma ISO 45001",
+      "nivel": "avanzado",
+      "horas": 24,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Estructura de alto nivel de las normas ISO",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Contexto de la organización y liderazgo",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Planificación: riesgos y oportunidades",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Apoyo y operación",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Evaluación del desempeño y auditoría interna",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Mejora continua",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 7,
+          "titulo": "Integración con ISO 9001 e ISO 14001",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "plan-de-respuesta-ante-emergencias",
+      "siglas": "SST",
+      "titulo": "Plan de Respuesta ante Emergencias",
+      "nivel": "básico",
+      "horas": 12,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Tipos de emergencias en el trabajo",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Estructura del plan y brigadas",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Evacuación, rutas y señalización",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Primeros auxilios básicos",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Uso de extintores",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Simulacros y su evaluación",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "vigia-de-seguridad",
+      "siglas": "SST",
+      "titulo": "Vigía de Seguridad",
+      "nivel": "básico",
+      "horas": 8,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Rol y responsabilidades del vigía",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Vigía en espacios confinados",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Vigía en trabajos en caliente y control de incendios",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Comunicación, señales y monitoreo continuo",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Respuesta inicial ante una emergencia",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "supervision-de-trabajos-en-excavaciones",
+      "siglas": "SST",
+      "titulo": "Supervisión de Trabajos en Excavaciones",
+      "nivel": "intermedio",
+      "horas": 16,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Peligros en excavaciones y zanjas",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Tipos de suelo y estabilidad de taludes",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Sistemas de protección: entibado, talud y apuntalamiento",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Interferencias y redes de servicios enterradas",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Accesos, salidas, acopio y bordes",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Inspección diaria y permiso de excavación",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "seguridad-en-trabajos-en-frio-y-en-caliente",
+      "siglas": "SST",
+      "titulo": "Seguridad en Trabajos en Frío y en Caliente",
+      "nivel": "intermedio",
+      "horas": 12,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Qué es un trabajo en caliente y uno en frío",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Peligros: incendio, explosión, humos y quemaduras",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Permiso de trabajo en caliente",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Control de fuentes de ignición y vigía contra incendios",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Trabajos en frío: corte mecánico, aislamiento de energías y bloqueo",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Casos prácticos",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "uso-de-detector-multigases",
+      "siglas": "SST",
+      "titulo": "Uso de Detector Multigases",
+      "nivel": "básico",
+      "horas": 8,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Atmósferas peligrosas y por qué medirlas",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Partes y sensores del detector",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Prueba de respuesta (bump test) y calibración",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Técnica de medición paso a paso",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Interpretación de lecturas y alarmas",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Mantenimiento y registros",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "trabajos-en-altura",
+      "siglas": "SST",
+      "titulo": "Trabajos en Altura",
+      "nivel": "básico",
+      "horas": 12,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Peligros y estadísticas de caídas",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Sistema de detención de caídas: anclaje, arnés y conector",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Andamios y escaleras seguras",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Inspección de equipos",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Rescate en altura y trauma por suspensión",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "trabajos-en-espacios-confinados",
+      "siglas": "SST",
+      "titulo": "Trabajos en Espacios Confinados",
+      "nivel": "intermedio",
+      "horas": 12,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Qué es un espacio confinado",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Peligros atmosféricos y físicos",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Permiso de ingreso y roles",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Ventilación y monitoreo de gases",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Rescate en espacios confinados",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Caso: limpieza de un reservorio de agua",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "monitor-de-seguridad-ambiental",
+      "siglas": "AMB",
+      "titulo": "Monitor de Seguridad Ambiental",
+      "nivel": "intermedio",
+      "horas": 40,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Rol del monitor ambiental en obra y proyectos",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Marco legal ambiental peruano",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Aspectos e impactos ambientales",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Instrumentos de gestión ambiental",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Monitoreo y registros de campo",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Manejo de residuos y sustancias peligrosas",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 7,
+          "titulo": "Informes ambientales",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "seminario-de-gestion-integral-de-residuos-solidos",
+      "siglas": "AMB",
+      "titulo": "Seminario de Gestión Integral de Residuos Sólidos",
+      "nivel": "básico",
+      "horas": 12,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Ley de Gestión Integral de Residuos Sólidos (DL 1278)",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Clasificación de residuos",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Minimización y segregación en la fuente",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Almacenamiento, transporte y disposición final",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Plan de manejo de residuos sólidos",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "seminario-de-estudio-de-impacto-ambiental",
+      "siglas": "AMB",
+      "titulo": "Seminario de Estudio de Impacto Ambiental",
+      "nivel": "intermedio",
+      "horas": 12,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "El SEIA y sus categorías (DIA, EIA-sd, EIA-d)",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Línea base ambiental y social",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Identificación y evaluación de impactos",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Estrategia de manejo ambiental",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Participación ciudadana",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Evaluación y certificación ambiental",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "seminario-de-fiscalizacion-ambiental",
+      "siglas": "AMB",
+      "titulo": "Seminario de Fiscalización Ambiental",
+      "nivel": "intermedio",
+      "horas": 12,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "El Sistema Nacional de Evaluación y Fiscalización Ambiental",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Funciones del OEFA y de las EFA",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Supervisión ambiental: etapas y actas",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Procedimiento administrativo sancionador",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Medidas administrativas y cómo prepararse",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "economia-circular",
+      "siglas": "AMB",
+      "titulo": "Economía Circular",
+      "nivel": "básico",
+      "horas": 8,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "De la economía lineal a la circular",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Principios y modelos de negocio circulares",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Economía circular en la construcción",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Hoja de ruta de economía circular en el Perú",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Caso práctico de implementación",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "monitoreo-de-la-calidad-ambiental-aire",
+      "siglas": "AMB",
+      "titulo": "Monitoreo de la Calidad Ambiental: Aire",
+      "nivel": "intermedio",
+      "horas": 16,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Contaminantes del aire y sus fuentes",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "ECA para aire (DS 003-2017-MINAM)",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Diseño de la red de monitoreo",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Equipos y métodos de muestreo",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Cadena de custodia y laboratorio",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Interpretación de resultados e informe",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "monitoreo-de-la-calidad-ambiental-agua",
+      "siglas": "AMB",
+      "titulo": "Monitoreo de la Calidad Ambiental: Agua",
+      "nivel": "intermedio",
+      "horas": 16,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Parámetros físicos, químicos y microbiológicos",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "ECA para agua (DS 004-2017-MINAM) y sus categorías",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Protocolo de monitoreo de recursos hídricos",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Toma, preservación y transporte de muestras",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Mediciones de campo",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Informe de monitoreo",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "monitoreo-de-la-calidad-ambiental-suelo",
+      "siglas": "AMB",
+      "titulo": "Monitoreo de la Calidad Ambiental: Suelo",
+      "nivel": "intermedio",
+      "horas": 12,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Contaminación de suelos y sus fuentes",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "ECA para suelo (DS 011-2017-MINAM)",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Plan de muestreo",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Técnicas de muestreo y cadena de custodia",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Evaluación de resultados y remediación",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "ruido-ambiental",
+      "siglas": "AMB",
+      "titulo": "Ruido Ambiental",
+      "nivel": "intermedio",
+      "horas": 12,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Fundamentos del sonido y el ruido",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "ECA para ruido y zonas de aplicación",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Sonómetros: tipos y calibración",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Procedimiento de medición en campo",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Ruido en obras y medidas de control",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Informe de monitoreo de ruido",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "sistema-de-gestion-ambiental-iso-14001",
+      "siglas": "AMB",
+      "titulo": "Sistema de Gestión Ambiental ISO 14001",
+      "nivel": "avanzado",
+      "horas": 24,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Estructura de la ISO 14001",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Contexto, partes interesadas y alcance",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Aspectos ambientales y requisitos legales",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Objetivos y control operacional",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Evaluación del desempeño y auditoría",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Mejora continua y certificación",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "huella-de-carbono",
+      "siglas": "AMB",
+      "titulo": "Huella de Carbono",
+      "nivel": "intermedio",
+      "horas": 12,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Gases de efecto invernadero y cambio climático",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Alcances 1, 2 y 3",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Cálculo con factores de emisión",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Huella de Carbono Perú (plataforma del MINAM)",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Reducción y compensación de emisiones",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "gestion-de-residuos-de-la-construccion-y-demolicion",
+      "siglas": "AMB",
+      "titulo": "Gestión de Residuos de la Construcción y Demolición",
+      "nivel": "intermedio",
+      "horas": 12,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Marco normativo de los residuos de construcción",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Clasificación de residuos de obra",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Plan de manejo de residuos en obra",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Segregación, acopio y transporte autorizado",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Reaprovechamiento y escombreras autorizadas",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Registros y declaración anual",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "autocad-moderno-con-ia",
+      "siglas": "CIV",
+      "titulo": "AutoCAD Moderno con IA",
+      "nivel": "básico",
+      "horas": 20,
+      "precio_curso": 0,
+      "precio_certificado": 100,
+      "gratuito": true,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Interfaz, unidades y configuración",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Dibujo y edición de precisión",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Capas, bloques y referencias",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Cotas, textos y estilos",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Planos y ploteo con presentaciones (layouts)",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "IA aplicada: automatizar tareas con scripts y asistentes",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 7,
+          "titulo": "Proyecto final: plano de una vivienda",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "civil-3d-para-obras-viales-y-saneamiento",
+      "siglas": "CIV",
+      "titulo": "Civil 3D para Obras Viales y Saneamiento",
+      "nivel": "intermedio",
+      "horas": 32,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Puntos y superficies topográficas",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Alineamientos horizontales",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Perfiles longitudinales",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Secciones y corredores",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Movimiento de tierras y volúmenes",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Redes de tuberías por gravedad",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 7,
+          "titulo": "Planos de planta y perfil",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "analisis-y-diseno-estructural-con-etabs",
+      "siglas": "CIV",
+      "titulo": "Análisis y Diseño Estructural con ETABS",
+      "nivel": "avanzado",
+      "horas": 32,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Modelamiento de una edificación de concreto",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Materiales, secciones y cargas",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Análisis sísmico estático y dinámico (E.030)",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Verificación de derivas e irregularidades",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Diseño de vigas y columnas",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Diseño de muros y losas",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 7,
+          "titulo": "Exportación de resultados",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "diseno-en-concreto-armado-norma-e-060",
+      "siglas": "CIV",
+      "titulo": "Diseño en Concreto Armado (Norma E.060)",
+      "nivel": "intermedio",
+      "horas": 32,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Propiedades del concreto y el acero",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Diseño por resistencia",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Diseño de vigas a flexión y corte",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Diseño de losas aligeradas y macizas",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Diseño de columnas",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Zapatas aisladas y combinadas",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 7,
+          "titulo": "Detallado del refuerzo",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "diseno-sismorresistente-norma-e-030",
+      "siglas": "CIV",
+      "titulo": "Diseño Sismorresistente (Norma E.030)",
+      "nivel": "intermedio",
+      "horas": 24,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Sismicidad del Perú y filosofía de diseño",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Zonificación, suelo y categoría de la edificación",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Sistemas estructurales e irregularidades",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Análisis estático",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Análisis dinámico modal espectral",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Control de derivas y separación entre edificios",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "mecanica-de-suelos-y-cimentaciones-norma-e-050",
+      "siglas": "CIV",
+      "titulo": "Mecánica de Suelos y Cimentaciones (Norma E.050)",
+      "nivel": "intermedio",
+      "horas": 24,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Propiedades y clasificación de suelos (SUCS)",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Estudio de Mecánica de Suelos (EMS)",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Ensayos de campo y laboratorio",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Capacidad portante",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Asentamientos",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Selección del tipo de cimentación",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "topografia-con-estacion-total-y-gnss",
+      "siglas": "CIV",
+      "titulo": "Topografía con Estación Total y GNSS",
+      "nivel": "intermedio",
+      "horas": 24,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Fundamentos de topografía y sistemas de coordenadas (UTM, WGS84)",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Manejo de la estación total",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Levantamiento planimétrico y altimétrico",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Receptores GNSS y posicionamiento RTK",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Replanteo en obra",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Procesamiento de datos y planos",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "fotogrametria-con-drones",
+      "siglas": "CIV",
+      "titulo": "Fotogrametría con Drones",
+      "nivel": "intermedio",
+      "horas": 20,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Fundamentos de fotogrametría",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Normativa de la DGAC para drones",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Planificación de vuelo y puntos de control",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Procesamiento: ortofoto y nube de puntos",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Modelos digitales de elevación y curvas de nivel",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Aplicaciones en obra y catastro",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "tecnologia-del-concreto",
+      "siglas": "CIV",
+      "titulo": "Tecnología del Concreto",
+      "nivel": "básico",
+      "horas": 20,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Componentes del concreto",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Ensayos de agregados",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Diseño de mezclas (método ACI 211)",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Concreto fresco: slump y colocación",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Curado y resistencia",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Ensayo de probetas y control estadístico",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "diseno-de-sistemas-de-agua-potable-y-alcantarillado",
+      "siglas": "CIV",
+      "titulo": "Diseño de Sistemas de Agua Potable y Alcantarillado",
+      "nivel": "intermedio",
+      "horas": 32,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Parámetros de diseño: población y dotación",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Captación y línea de conducción",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Reservorios",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Redes de distribución",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Redes de alcantarillado",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Modelamiento hidráulico con WaterCAD o EPANET",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 7,
+          "titulo": "Normas OS del RNE aplicables",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "pozos-tubulares-y-sistemas-de-bombeo",
+      "siglas": "CIV",
+      "titulo": "Pozos Tubulares y Sistemas de Bombeo",
+      "nivel": "intermedio",
+      "horas": 20,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Hidrogeología básica y acuíferos",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Perforación y diseño del pozo tubular",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Prueba de bombeo",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Selección de bombas: curvas y altura dinámica",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Equipamiento eléctrico y tableros",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Operación y mantenimiento",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "hidrologia-e-hidraulica-con-hec-hms-y-hec-ras",
+      "siglas": "CIV",
+      "titulo": "Hidrología e Hidráulica con HEC-HMS y HEC-RAS",
+      "nivel": "avanzado",
+      "horas": 32,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Cuencas y parámetros geomorfológicos",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Análisis de precipitaciones máximas",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Modelo lluvia-escorrentía en HEC-HMS",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Caudales de diseño",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Modelamiento hidráulico en HEC-RAS",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Socavación y zonas inundables",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "diseno-de-pavimentos-flexibles-y-rigidos",
+      "siglas": "CIV",
+      "titulo": "Diseño de Pavimentos Flexibles y Rígidos",
+      "nivel": "intermedio",
+      "horas": 24,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Tipos de pavimento y sus capas",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Estudio de tráfico y ESAL",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "CBR y caracterización de la subrasante",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Diseño de pavimento flexible (AASHTO 93)",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Diseño de pavimento rígido",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Manual de Carreteras del MTC",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "muros-de-contencion-y-estabilidad-de-taludes",
+      "siglas": "CIV",
+      "titulo": "Muros de Contención y Estabilidad de Taludes",
+      "nivel": "avanzado",
+      "horas": 20,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Empuje de tierras (Rankine y Coulomb)",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Tipos de muros de contención",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Verificación por volteo, deslizamiento y capacidad portante",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Diseño estructural del muro",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Estabilidad de taludes y factor de seguridad",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Drenaje y obras de protección",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "residente-de-obras",
+      "siglas": "CON",
+      "titulo": "Residente de Obras",
+      "nivel": "avanzado",
+      "horas": 40,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Perfil, requisitos y responsabilidades del residente",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Inicio de obra: entrega de terreno y replanteo",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Cuaderno de obra y comunicaciones",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Control de avance, calidad y seguridad",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Valorizaciones y metrados ejecutados",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Adicionales, deductivos y ampliaciones de plazo",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 7,
+          "titulo": "Recepción y liquidación de obra",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "supervisor-de-obras-de-construccion-civil",
+      "siglas": "CON",
+      "titulo": "Supervisor de Obras de Construcción Civil",
+      "nivel": "avanzado",
+      "horas": 40,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Funciones del supervisor e inspector de obra",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Revisión del expediente técnico",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Control técnico y de calidad",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Control de plazo y costo",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Revisión de valorizaciones",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Pronunciamiento sobre adicionales y ampliaciones",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 7,
+          "titulo": "Informes mensuales y finales",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "supervisor-de-obras-de-edificaciones",
+      "siglas": "CON",
+      "titulo": "Supervisor de Obras de Edificaciones",
+      "nivel": "avanzado",
+      "horas": 32,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Particularidades de las obras de edificación",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Supervisión de estructuras de concreto armado",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Supervisión de albañilería y acabados",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Instalaciones sanitarias y eléctricas",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Pruebas y protocolos",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Conformidad de obra y declaratoria de edificación",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "supervisor-de-obras-viales",
+      "siglas": "CON",
+      "titulo": "Supervisor de Obras Viales",
+      "nivel": "avanzado",
+      "horas": 32,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Componentes de una obra vial",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Movimiento de tierras y explanaciones",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Subbase, base y control de compactación",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Carpeta asfáltica y pavimento rígido",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Obras de arte y drenaje",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Señalización y seguridad vial",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 7,
+          "titulo": "Especificaciones técnicas EG del MTC",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "calidad-en-obra-civil",
+      "siglas": "CON",
+      "titulo": "Calidad en Obra Civil",
+      "nivel": "intermedio",
+      "horas": 24,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Gestión de la calidad y la ISO 9001 en construcción",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Plan de aseguramiento de la calidad",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Protocolos y registros de calidad",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Ensayos de laboratorio en obra",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "No conformidades y acciones correctivas",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Dossier de calidad para la entrega",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "procesos-constructivos-en-edificaciones",
+      "siglas": "CON",
+      "titulo": "Procesos Constructivos en Edificaciones",
+      "nivel": "básico",
+      "horas": 24,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Trabajos preliminares y trazo",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Movimiento de tierras y cimentaciones",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Encofrados y acero de refuerzo",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Vaciado y curado de concreto",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Albañilería confinada",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Revoques, pisos y acabados",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 7,
+          "titulo": "Instalaciones y su secuencia",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "elaboracion-de-expedientes-tecnicos-de-obra",
+      "siglas": "CON",
+      "titulo": "Elaboración de Expedientes Técnicos de Obra",
+      "nivel": "avanzado",
+      "horas": 40,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Estructura y contenido mínimo del expediente",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Memoria descriptiva y estudios básicos",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Especificaciones técnicas",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Metrados y presupuesto",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Análisis de costos unitarios y fórmula polinómica",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Cronograma y planos",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 7,
+          "titulo": "Revisión y aprobación",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "elaboracion-de-fichas-tecnicas-invierte-pe",
+      "siglas": "CON",
+      "titulo": "Elaboración de Fichas Técnicas (Invierte.pe)",
+      "nivel": "intermedio",
+      "horas": 20,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "El ciclo de inversión en Invierte.pe",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Fichas técnicas: estándar, simplificada y de baja y mediana complejidad",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Diagnóstico y planteamiento del proyecto",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Costos de inversión y de operación",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Evaluación social y sostenibilidad",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Registro en el Banco de Inversiones",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "metrados-para-edificaciones",
+      "siglas": "CON",
+      "titulo": "Metrados para Edificaciones",
+      "nivel": "básico",
+      "horas": 16,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Norma técnica de metrados",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Metrados de obras provisionales y movimiento de tierras",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Metrados de concreto, encofrado y acero",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Metrados de arquitectura",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Metrados de instalaciones",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Planillas de metrados en Excel",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "costos-y-presupuestos-con-s10",
+      "siglas": "CON",
+      "titulo": "Costos y Presupuestos con S10",
+      "nivel": "intermedio",
+      "horas": 24,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Estructura de un presupuesto de obra",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Análisis de costos unitarios",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Configuración del proyecto en S10",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Partidas, insumos y rendimientos",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Gastos generales y utilidad",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Fórmula polinómica y reportes",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "programacion-de-obras-con-ms-project",
+      "siglas": "CON",
+      "titulo": "Programación de Obras con MS Project",
+      "nivel": "intermedio",
+      "horas": 20,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Planificación y estructura de desglose del trabajo (EDT)",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Tareas, duraciones y dependencias",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Ruta crítica",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Asignación de recursos",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Línea base y seguimiento",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Curva S y reportes",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "valorizaciones-y-liquidacion-de-obras",
+      "siglas": "CON",
+      "titulo": "Valorizaciones y Liquidación de Obras",
+      "nivel": "avanzado",
+      "horas": 24,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Tipos de valorización",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Reajustes con fórmula polinómica e índices del INEI",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Adelantos y amortizaciones",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Penalidades",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Liquidación del contrato de obra",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Casos prácticos",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "lean-construction-y-last-planner",
+      "siglas": "CON",
+      "titulo": "Lean Construction y Last Planner",
+      "nivel": "intermedio",
+      "horas": 16,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Principios del Lean Construction",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Las pérdidas en la construcción",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Sistema Last Planner",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Planificación intermedia y análisis de restricciones",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Porcentaje de plan cumplido (PPC)",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "obras-por-administracion-directa",
+      "siglas": "CON",
+      "titulo": "Obras por Administración Directa",
+      "nivel": "intermedio",
+      "horas": 16,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Requisitos para ejecutar por administración directa",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Organización de la obra",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Requerimientos y abastecimiento",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Control financiero y rendiciones",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Informes y liquidación técnico-financiera",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "instalaciones-sanitarias-en-edificaciones",
+      "siglas": "CON",
+      "titulo": "Instalaciones Sanitarias en Edificaciones",
+      "nivel": "intermedio",
+      "horas": 20,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Norma IS.010 del RNE",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Dotaciones y cálculo de demanda",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Redes de agua fría y caliente",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Desagüe y ventilación",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Cisterna, tanque elevado y equipos de bombeo",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Planos e isométricos",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "maestro-de-obra-lectura-de-planos-y-control-de-cuadrillas",
+      "siglas": "CON",
+      "titulo": "Maestro de Obra: Lectura de Planos y Control de Cuadrillas",
+      "nivel": "básico",
+      "horas": 16,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Lectura de planos de arquitectura y estructuras",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Trazo, niveles y escuadras",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Rendimientos de mano de obra",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Organización de cuadrillas",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Control de materiales y desperdicios",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "revit-arquitectura-bim",
+      "siglas": "ARQ",
+      "titulo": "Revit Arquitectura (BIM)",
+      "nivel": "intermedio",
+      "horas": 32,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Metodología BIM e interfaz de Revit",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Niveles, rejillas y muros",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Pisos, techos, puertas y ventanas",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Escaleras, barandas y rampas",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Familias paramétricas",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Tablas de cantidades",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 7,
+          "titulo": "Planos y láminas",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "sketchup-para-arquitectura",
+      "siglas": "ARQ",
+      "titulo": "SketchUp para Arquitectura",
+      "nivel": "básico",
+      "horas": 20,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Interfaz y herramientas de dibujo",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Modelado de una vivienda",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Grupos, componentes y etiquetas",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Materiales y texturas",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Extensiones útiles",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Escenas y exportación",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "visualizacion-arquitectonica-con-twinmotion-y-d5-render",
+      "siglas": "ARQ",
+      "titulo": "Visualización Arquitectónica con Twinmotion y D5 Render",
+      "nivel": "intermedio",
+      "horas": 20,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Flujo de trabajo desde Revit o SketchUp",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Materiales realistas",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Iluminación natural y artificial",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Vegetación, personas y entorno",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Imágenes de alta calidad",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Recorridos virtuales en video",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "diseno-de-viviendas-segun-el-rne-normas-a-010-y-a-020",
+      "siglas": "ARQ",
+      "titulo": "Diseño de Viviendas según el RNE (Normas A.010 y A.020)",
+      "nivel": "intermedio",
+      "horas": 20,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Condiciones generales de diseño",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Norma A.020 Vivienda",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Dimensiones mínimas y ambientes",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Iluminación y ventilación",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Circulaciones y escaleras",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Caso: vivienda unifamiliar de un lote de 8 x 20 m",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "accesibilidad-universal-norma-a-120",
+      "siglas": "ARQ",
+      "titulo": "Accesibilidad Universal (Norma A.120)",
+      "nivel": "básico",
+      "horas": 12,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Accesibilidad y diseño universal",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Rampas, pasamanos y pendientes",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Servicios higiénicos accesibles",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Estacionamientos y señalización",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Revisión de un proyecto real",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "arquitectura-bioclimatica-en-clima-tropical-humedo",
+      "siglas": "ARQ",
+      "titulo": "Arquitectura Bioclimática en Clima Tropical Húmedo",
+      "nivel": "intermedio",
+      "horas": 16,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "El clima amazónico y el confort térmico",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Orientación y asoleamiento",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Ventilación cruzada y efecto chimenea",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Protección solar y aleros",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Materiales locales",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Manejo del agua de lluvia",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "diseno-de-interiores",
+      "siglas": "ARQ",
+      "titulo": "Diseño de Interiores",
+      "nivel": "básico",
+      "horas": 20,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Principios del diseño interior",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Teoría del color aplicada",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Mobiliario y ergonomía",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Iluminación de interiores",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Materiales y acabados",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Presentación al cliente",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "licencias-de-edificacion-y-habilitacion-urbana-ley-29090",
+      "siglas": "ARQ",
+      "titulo": "Licencias de Edificación y Habilitación Urbana (Ley 29090)",
+      "nivel": "intermedio",
+      "horas": 16,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Marco legal de licencias",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Modalidades A, B, C y D",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Requisitos y expediente",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Revisores urbanos y comisiones técnicas",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Conformidad de obra y declaratoria de edificación",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "planeamiento-urbano-y-zonificacion",
+      "siglas": "ARQ",
+      "titulo": "Planeamiento Urbano y Zonificación",
+      "nivel": "intermedio",
+      "horas": 16,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Instrumentos de planificación urbana",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Zonificación y usos del suelo",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Parámetros urbanísticos y edificatorios",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Habilitaciones urbanas",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Espacio público y movilidad",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "gestion-bim-iso-19650-y-plan-bim-peru",
+      "siglas": "ARQ",
+      "titulo": "Gestión BIM (ISO 19650 y Plan BIM Perú)",
+      "nivel": "avanzado",
+      "horas": 24,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Niveles de madurez BIM",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Serie ISO 19650",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Plan BIM Perú y su guía nacional",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Plan de Ejecución BIM (BEP)",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Entorno de datos comunes",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Coordinación y detección de interferencias",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "construccion-con-madera-y-bambu-normas-e-010-y-e-100",
+      "siglas": "ARQ",
+      "titulo": "Construcción con Madera y Bambú (Normas E.010 y E.100)",
+      "nivel": "intermedio",
+      "horas": 16,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Especies maderables de la Amazonía",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Propiedades y clasificación de la madera",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Uniones y sistemas constructivos",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "El bambú como material estructural",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Protección contra humedad, insectos y fuego",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Caso: módulo de vivienda en madera",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "presentacion-de-proyectos-laminas-y-portafolio",
+      "siglas": "ARQ",
+      "titulo": "Presentación de Proyectos: Láminas y Portafolio",
+      "nivel": "básico",
+      "horas": 12,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Composición de láminas",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Diagramas y gráficos arquitectónicos",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Postproducción de imágenes",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Portafolio profesional",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Presentación oral ante el cliente o jurado",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "excel-basico",
+      "siglas": "OFI",
+      "titulo": "Excel Básico",
+      "nivel": "básico",
+      "horas": 16,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Interfaz, celdas y formatos",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Fórmulas y referencias",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Funciones esenciales (SUMA, PROMEDIO, SI)",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Ordenar y filtrar",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Gráficos",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Impresión y configuración de página",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "excel-intermedio",
+      "siglas": "OFI",
+      "titulo": "Excel Intermedio",
+      "nivel": "intermedio",
+      "horas": 20,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Funciones lógicas anidadas",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "BUSCARX y funciones de búsqueda",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Tablas y formato condicional",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Validación de datos y listas desplegables",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Tablas dinámicas",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Funciones de fecha y texto",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "excel-avanzado-y-macros",
+      "siglas": "OFI",
+      "titulo": "Excel Avanzado y Macros",
+      "nivel": "avanzado",
+      "horas": 24,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Funciones de matriz dinámica (FILTRAR, UNICOS, LET)",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Power Query",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Modelo de datos y Power Pivot",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Grabadora de macros",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Introducción a VBA",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Automatización de un reporte",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "excel-para-ingenieros",
+      "siglas": "OFI",
+      "titulo": "Excel para Ingenieros",
+      "nivel": "intermedio",
+      "horas": 20,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Planillas de metrados",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Hojas de cálculo estructural e hidráulico",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Cronogramas y curva S",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Control de valorizaciones",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Gráficos técnicos",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Plantillas reutilizables",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "word-profesional",
+      "siglas": "OFI",
+      "titulo": "Word Profesional",
+      "nivel": "básico",
+      "horas": 12,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Estilos y formato consistente",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Tablas de contenido e índices",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Secciones, encabezados y numeración",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Citas y referencias (APA)",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Combinación de correspondencia",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "powerpoint-para-presentaciones-efectivas",
+      "siglas": "OFI",
+      "titulo": "PowerPoint para Presentaciones Efectivas",
+      "nivel": "básico",
+      "horas": 12,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Estructura de una presentación",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Diseño visual y plantillas",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Gráficos e infografías",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Animaciones con propósito",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Técnicas para exponer",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "power-bi-para-analisis-de-datos",
+      "siglas": "OFI",
+      "titulo": "Power BI para Análisis de Datos",
+      "nivel": "intermedio",
+      "horas": 24,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Conexión y transformación de datos",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Modelo de datos y relaciones",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Introducción a DAX",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Visualizaciones",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Dashboard de control de obra",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Publicación y uso compartido",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "google-workspace-para-equipos",
+      "siglas": "OFI",
+      "titulo": "Google Workspace para Equipos",
+      "nivel": "básico",
+      "horas": 12,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Drive y organización de archivos",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Docs y Sheets colaborativos",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Forms para encuestas e inspecciones",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Calendar y Meet",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Flujos de trabajo en equipo",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "inteligencia-artificial-para-profesionales",
+      "siglas": "OFI",
+      "titulo": "Inteligencia Artificial para Profesionales",
+      "nivel": "básico",
+      "horas": 12,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Qué es la IA generativa y cómo funciona",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Cómo escribir buenas instrucciones (prompts)",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "IA para redactar informes y documentos",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "IA para analizar datos y hojas de cálculo",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Uso responsable, privacidad y verificación de resultados",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Casos aplicados a ingeniería y oficina",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "ensamblaje-y-mantenimiento-de-computadoras",
+      "siglas": "OFI",
+      "titulo": "Ensamblaje y Mantenimiento de Computadoras",
+      "nivel": "básico",
+      "horas": 16,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Componentes de una PC",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Ensamblaje paso a paso",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Instalación de Windows y controladores",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Mantenimiento preventivo",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Diagnóstico de fallas comunes",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Copias de seguridad",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "redes-de-computadoras",
+      "siglas": "OFI",
+      "titulo": "Redes de Computadoras",
+      "nivel": "intermedio",
+      "horas": 20,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Conceptos y modelo OSI",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Direccionamiento IP y subredes",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Cableado estructurado",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Configuración de routers y switches",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Redes Wi-Fi",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Solución de problemas de red",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "ciberseguridad-para-usuarios-y-empresas",
+      "siglas": "OFI",
+      "titulo": "Ciberseguridad para Usuarios y Empresas",
+      "nivel": "básico",
+      "horas": 12,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Amenazas comunes: phishing, malware y ransomware",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Contraseñas y autenticación en dos pasos",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Seguridad en el correo y la navegación",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Protección de redes domésticas y de oficina",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Respaldo y respuesta ante incidentes",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "fundamentos-de-programacion-con-python",
+      "siglas": "DEV",
+      "titulo": "Fundamentos de Programación con Python",
+      "nivel": "básico",
+      "horas": 24,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Instalación y primer programa",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Variables, tipos y operadores",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Condicionales",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Bucles",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Funciones",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Listas y diccionarios",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 7,
+          "titulo": "Proyecto: calculadora de presupuestos",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "python-para-ingenieros-automatizacion-y-datos",
+      "siglas": "DEV",
+      "titulo": "Python para Ingenieros: Automatización y Datos",
+      "nivel": "intermedio",
+      "horas": 24,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Leer y escribir Excel con pandas",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Limpieza y análisis de datos",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Gráficos con matplotlib",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Automatizar reportes en Word y PDF",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Tareas repetitivas con scripts",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Proyecto: reporte automático de avance de obra",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "programacion-orientada-a-objetos-con-c",
+      "siglas": "DEV",
+      "titulo": "Programación Orientada a Objetos con C#",
+      "nivel": "intermedio",
+      "horas": 24,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Clases y objetos",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Encapsulamiento y propiedades",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Herencia",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Polimorfismo e interfaces",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Colecciones y LINQ",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Proyecto: sistema de inventario",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "desarrollo-web-html-css-y-javascript",
+      "siglas": "DEV",
+      "titulo": "Desarrollo Web: HTML, CSS y JavaScript",
+      "nivel": "básico",
+      "horas": 32,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Cómo funciona la web",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "HTML semántico",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "CSS: diseño y Flexbox",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "CSS Grid y diseño adaptable",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "JavaScript básico",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Manipulación del DOM y eventos",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 7,
+          "titulo": "Proyecto: página de presentación profesional",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "javascript-moderno",
+      "siglas": "DEV",
+      "titulo": "JavaScript Moderno",
+      "nivel": "intermedio",
+      "horas": 24,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Sintaxis ES6+",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Arreglos y objetos a fondo",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Programación asíncrona: promesas y async/await",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Consumo de APIs con fetch",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Módulos",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Proyecto: app del clima",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "desarrollo-frontend-con-react",
+      "siglas": "DEV",
+      "titulo": "Desarrollo Frontend con React",
+      "nivel": "intermedio",
+      "horas": 32,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Componentes y JSX",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Props y estado",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Hooks esenciales",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Formularios",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Enrutamiento",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Consumo de APIs",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 7,
+          "titulo": "Proyecto: tablero de tareas",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "backend-con-node-js-y-express",
+      "siglas": "DEV",
+      "titulo": "Backend con Node.js y Express",
+      "nivel": "intermedio",
+      "horas": 32,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Node.js y npm",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Servidor con Express",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "API REST: rutas y controladores",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Conexión a base de datos",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Autenticación con JWT",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Validación y manejo de errores",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 7,
+          "titulo": "Despliegue",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "bases-de-datos-sql-con-postgresql",
+      "siglas": "DEV",
+      "titulo": "Bases de Datos SQL con PostgreSQL",
+      "nivel": "intermedio",
+      "horas": 24,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Modelo relacional",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Diseño de tablas y normalización",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Consultas SELECT",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "JOIN y subconsultas",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Índices y rendimiento",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Vistas, funciones y transacciones",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "git-y-github",
+      "siglas": "DEV",
+      "titulo": "Git y GitHub",
+      "nivel": "básico",
+      "horas": 12,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Control de versiones",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Commits e historial",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Ramas y fusiones",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Repositorios remotos en GitHub",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Pull requests y trabajo en equipo",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "desarrollo-de-apps-moviles-con-flutter",
+      "siglas": "DEV",
+      "titulo": "Desarrollo de Apps Móviles con Flutter",
+      "nivel": "intermedio",
+      "horas": 32,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Dart básico",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Widgets y diseño de pantallas",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Navegación",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Manejo de estado",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Consumo de APIs y almacenamiento local",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Publicación en Play Store",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 7,
+          "titulo": "Proyecto: app de inspecciones de obra",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "programacion-con-inteligencia-artificial",
+      "siglas": "DEV",
+      "titulo": "Programación con Inteligencia Artificial",
+      "nivel": "intermedio",
+      "horas": 16,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Asistentes de código y cómo trabajar con ellos",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Uso de APIs de modelos de lenguaje",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Escribir instrucciones para tareas de programación",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Revisar y probar el código generado",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Proyecto: asistente que responde preguntas sobre documentos",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "linux-para-desarrolladores",
+      "siglas": "DEV",
+      "titulo": "Linux para Desarrolladores",
+      "nivel": "básico",
+      "horas": 16,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Instalación y sistema de archivos",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Terminal y comandos esenciales",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Permisos y usuarios",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Paquetes y servicios",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Scripts en Bash",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "SSH y servidores",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "fundamentos-del-diseno-grafico",
+      "siglas": "DIS",
+      "titulo": "Fundamentos del Diseño Gráfico",
+      "nivel": "básico",
+      "horas": 16,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Elementos y principios del diseño",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Composición y retícula",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Teoría del color",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Tipografía",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Jerarquía visual",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Análisis de piezas reales",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "adobe-photoshop",
+      "siglas": "DIS",
+      "titulo": "Adobe Photoshop",
+      "nivel": "básico",
+      "horas": 20,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Interfaz y documentos",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Capas y máscaras",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Selecciones y recortes",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Retoque fotográfico",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Ajustes de color",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Herramientas con IA (relleno generativo)",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 7,
+          "titulo": "Exportación para web e impresión",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "adobe-illustrator",
+      "siglas": "DIS",
+      "titulo": "Adobe Illustrator",
+      "nivel": "básico",
+      "horas": 20,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Gráficos vectoriales e interfaz",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Formas y la herramienta Pluma",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Color, degradados y trazos",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Tipografía vectorial",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Iconos e ilustración",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Preparación de archivos para imprenta",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "diseno-de-identidad-de-marca",
+      "siglas": "DIS",
+      "titulo": "Diseño de Identidad de Marca",
+      "nivel": "intermedio",
+      "horas": 20,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Estrategia de marca",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Investigación y concepto",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Diseño del logotipo",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Paleta y tipografía de marca",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Aplicaciones de la marca",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Manual de identidad visual",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "diseno-ux-ui-con-figma",
+      "siglas": "DIS",
+      "titulo": "Diseño UX/UI con Figma",
+      "nivel": "intermedio",
+      "horas": 24,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Principios de experiencia de usuario",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Investigación y usuarios tipo",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Wireframes",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Componentes y sistemas de diseño en Figma",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Prototipos interactivos",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Pruebas de usabilidad",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 7,
+          "titulo": "Entrega a desarrollo",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "canva-para-profesionales",
+      "siglas": "DIS",
+      "titulo": "Canva para Profesionales",
+      "nivel": "básico",
+      "horas": 8,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Interfaz y plantillas",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Kit de marca",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Publicaciones para redes",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Presentaciones y documentos",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Herramientas con IA de Canva",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "diseno-para-redes-sociales",
+      "siglas": "DIS",
+      "titulo": "Diseño para Redes Sociales",
+      "nivel": "básico",
+      "horas": 12,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Formatos y medidas de cada red",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Línea gráfica y plantillas",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Carruseles que informan",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Historias y reels",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Calendario de contenidos",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "edicion-de-video-con-davinci-resolve",
+      "siglas": "DIS",
+      "titulo": "Edición de Video con DaVinci Resolve",
+      "nivel": "intermedio",
+      "horas": 20,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Proyecto y medios",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Edición en la línea de tiempo",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Transiciones y textos",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Corrección de color",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Audio en Fairlight",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Exportación para redes y YouTube",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "motion-graphics-con-after-effects",
+      "siglas": "DIS",
+      "titulo": "Motion Graphics con After Effects",
+      "nivel": "avanzado",
+      "horas": 24,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Composiciones y capas",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Fotogramas clave y curvas de animación",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Animación de textos",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Formas y máscaras",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Animación de logotipos",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Exportación",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "fotografia-de-producto-y-arquitectura",
+      "siglas": "DIS",
+      "titulo": "Fotografía de Producto y Arquitectura",
+      "nivel": "básico",
+      "horas": 12,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Exposición: apertura, velocidad e ISO",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Composición fotográfica",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Iluminación natural y artificial",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Fotografía de interiores y fachadas",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Edición en Lightroom",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "diseno-editorial-con-indesign",
+      "siglas": "DIS",
+      "titulo": "Diseño Editorial con InDesign",
+      "nivel": "intermedio",
+      "horas": 16,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Documentos y páginas maestras",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Estilos de párrafo y carácter",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Retículas editoriales",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Imágenes y tablas",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Revistas, catálogos e informes",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Exportación a PDF interactivo",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "diseno-con-inteligencia-artificial",
+      "siglas": "DIS",
+      "titulo": "Diseño con Inteligencia Artificial",
+      "nivel": "básico",
+      "horas": 12,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Panorama de herramientas de IA para diseño",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Generación de imágenes con instrucciones",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Edición y mejora de imágenes con IA",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Derechos de autor y uso ético",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Flujo de trabajo combinado IA + diseño manual",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "contrataciones-publicas-ley-32069-y-su-reglamento",
+      "siglas": "GPP",
+      "titulo": "Contrataciones Públicas (Ley 32069 y su reglamento)",
+      "nivel": "intermedio",
+      "horas": 32,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Principios y ámbito de la nueva ley",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Actores del proceso de contratación",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Planificación y actuaciones preparatorias",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Procedimientos de selección",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Ejecución contractual",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Contratación de obras",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 7,
+          "titulo": "Infracciones y sanciones",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "elaboracion-de-terminos-de-referencia-y-especificaciones-tecnicas",
+      "siglas": "GPP",
+      "titulo": "Elaboración de Términos de Referencia y Especificaciones Técnicas",
+      "nivel": "intermedio",
+      "horas": 16,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "El requerimiento en la contratación pública",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Estructura de los términos de referencia",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Especificaciones técnicas de bienes",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Requisitos de calificación",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Errores frecuentes y observaciones",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "formulacion-y-evaluacion-de-proyectos-de-inversion-invierte-pe",
+      "siglas": "GPP",
+      "titulo": "Formulación y Evaluación de Proyectos de Inversión (Invierte.pe)",
+      "nivel": "avanzado",
+      "horas": 32,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Sistema Nacional de Programación Multianual y Gestión de Inversiones",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Identificación: diagnóstico y árbol de problemas",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Formulación: demanda, oferta y brecha",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Alternativas técnicas y costos",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Evaluación social: costo-beneficio y costo-eficacia",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Sostenibilidad y gestión del riesgo",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 7,
+          "titulo": "Formatos y aplicativos del Banco de Inversiones",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "presupuesto-publico",
+      "siglas": "GPP",
+      "titulo": "Presupuesto Público",
+      "nivel": "intermedio",
+      "horas": 20,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Sistema Nacional de Presupuesto Público",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Clasificadores presupuestarios",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Fases: programación, formulación, aprobación, ejecución y evaluación",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Modificaciones presupuestarias",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Presupuesto por resultados",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "siaf-rp-registro-administrativo",
+      "siglas": "GPP",
+      "titulo": "SIAF-RP: Registro Administrativo",
+      "nivel": "intermedio",
+      "horas": 20,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Estructura del SIAF-RP",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Certificación y compromiso anual",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Compromiso mensual y devengado",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Girado y pagado",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Consulta amigable y reportes",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "gestion-de-proyectos-con-la-guia-pmbok",
+      "siglas": "GPP",
+      "titulo": "Gestión de Proyectos con la Guía PMBOK",
+      "nivel": "intermedio",
+      "horas": 32,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Fundamentos de dirección de proyectos",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Principios y dominios de desempeño",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Alcance y cronograma",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Costos y valor ganado",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Riesgos",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Interesados y comunicaciones",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 7,
+          "titulo": "Cierre y lecciones aprendidas",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "control-gubernamental",
+      "siglas": "GPP",
+      "titulo": "Control Gubernamental",
+      "nivel": "intermedio",
+      "horas": 16,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Sistema Nacional de Control y la Contraloría",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Control previo, simultáneo y posterior",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Control concurrente en obras",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Responsabilidades de los funcionarios",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Cómo atender un informe de control",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "obras-por-impuestos-y-asociaciones-publico-privadas",
+      "siglas": "GPP",
+      "titulo": "Obras por Impuestos y Asociaciones Público-Privadas",
+      "nivel": "avanzado",
+      "horas": 20,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Inversión privada y desarrollo económico",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Mecanismo de Obras por Impuestos",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Fases y actores",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Asociaciones Público-Privadas: tipos y fases",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "ProInversión y entidades públicas",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Casos peruanos",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "gestion-del-riesgo-de-desastres",
+      "siglas": "GPP",
+      "titulo": "Gestión del Riesgo de Desastres",
+      "nivel": "básico",
+      "horas": 16,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "El SINAGERD y sus componentes",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Peligro, vulnerabilidad y riesgo",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Evaluación de riesgos (EVAR)",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Prevención y reducción del riesgo",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Preparación y respuesta",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 6,
+          "titulo": "Riesgos en la Amazonía: inundaciones y deslizamientos",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "arbitraje-y-solucion-de-controversias-en-contratos-de-obra",
+      "siglas": "GPP",
+      "titulo": "Arbitraje y Solución de Controversias en Contratos de Obra",
+      "nivel": "avanzado",
+      "horas": 16,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Controversias frecuentes en obras",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Conciliación",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Junta de Resolución de Disputas",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Arbitraje: etapas y laudo",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Preparación de pruebas y peritajes",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "gestion-por-resultados-y-modernizacion-del-estado",
+      "siglas": "GPP",
+      "titulo": "Gestión por Resultados y Modernización del Estado",
+      "nivel": "básico",
+      "horas": 12,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Política Nacional de Modernización de la Gestión Pública",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Gestión por procesos",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Indicadores y metas",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Gobierno digital",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Calidad de los servicios al ciudadano",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    },
+    {
+      "slug": "gestion-agil-de-proyectos-con-scrum",
+      "siglas": "GPP",
+      "titulo": "Gestión Ágil de Proyectos con Scrum",
+      "nivel": "básico",
+      "horas": 12,
+      "precio_curso": 150,
+      "precio_certificado": 100,
+      "gratuito": false,
+      "resumen": "",
+      "descripcion": "",
+      "dirigido_a": "",
+      "requisitos": [],
+      "objetivos": [],
+      "faqs": [],
+      "estado_revision": "pendiente",
+      "clases": [
+        {
+          "orden": 1,
+          "titulo": "Manifiesto ágil",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 2,
+          "titulo": "Roles de Scrum",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 3,
+          "titulo": "Eventos: sprint, planificación, revisión y retrospectiva",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 4,
+          "titulo": "Artefactos y tablero Kanban",
+          "tipo": "texto",
+          "duracion_min": 0
+        },
+        {
+          "orden": 5,
+          "titulo": "Scrum fuera del software",
+          "tipo": "texto",
+          "duracion_min": 0
+        }
+      ]
+    }
+  ]
+}
