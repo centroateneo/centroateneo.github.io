@@ -1,0 +1,749 @@
+[
+  {
+    "slug": "revit-arquitectura-bim",
+    "resumen": "Aprende a modelar un proyecto de arquitectura en Revit, desde muros y niveles hasta tablas de cantidades y láminas listas para presentar.",
+    "descripcion": "Revit permite construir el edificio como un modelo con información, no como líneas sueltas. Si cambias un muro, las vistas, las cantidades y los planos se actualizan solos.\n\nEn este curso parte de la metodología BIM y de la interfaz, y avanzas por un proyecto completo: niveles, rejillas, muros, pisos, techos, puertas, ventanas, escaleras y rampas. Luego creas familias paramétricas propias y extraes metrados desde el modelo.\n\nTerminas generando planos y láminas con la información que se usa en un expediente real.",
+    "dirigido_a": "Arquitectos, estudiantes de arquitectura, dibujantes y proyectistas que ya dibujan en CAD y quieren pasar a modelar en BIM.",
+    "requisitos": [
+      "Manejo básico de computadora y de dibujo de planos en 2D",
+      "Revit instalado (versión de estudiante o de prueba) en un equipo con 16 GB de RAM recomendados"
+    ],
+    "objetivos": [
+      "Explicar la metodología BIM y reconocer la interfaz de Revit",
+      "Modelar niveles, rejillas, muros, pisos y techos de una edificación",
+      "Insertar y configurar puertas, ventanas, escaleras, barandas y rampas",
+      "Crear familias paramétricas sencillas para tus propios elementos",
+      "Extraer tablas de cantidades desde el modelo",
+      "Generar planos y láminas con rótulo listos para imprimir"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 30
+      },
+      {
+        "orden": 3,
+        "tipo": "video",
+        "duracion_min": 35
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 30
+      },
+      {
+        "orden": 5,
+        "tipo": "video",
+        "duracion_min": 40
+      },
+      {
+        "orden": 6,
+        "tipo": "texto",
+        "duracion_min": 25
+      },
+      {
+        "orden": 7,
+        "tipo": "video",
+        "duracion_min": 35
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Qué versión de Revit necesito?",
+        "respuesta": "Puedes usar cualquier versión reciente. Las herramientas del curso existen en todas; cambian solo algunos menús."
+      },
+      {
+        "pregunta": "¿Sirve si vengo de AutoCAD?",
+        "respuesta": "Sí. El curso asume que sabes leer y dibujar planos 2D, y explica desde cero la lógica del modelado BIM."
+      },
+      {
+        "pregunta": "¿Se trabaja con normas peruanas?",
+        "respuesta": "Los ejercicios usan medidas y criterios de la normativa peruana de edificaciones, como los parámetros del RNE, aplicados al modelo."
+      }
+    ]
+  },
+  {
+    "slug": "sketchup-para-arquitectura",
+    "resumen": "Modela una vivienda en SketchUp con orden y rapidez: herramientas, grupos, materiales, extensiones y escenas listas para exportar.",
+    "descripcion": "SketchUp es una de las formas más rápidas de pasar una idea al volumen en 3D. Se aprende pronto, pero se vuelve inmanejable si no organizas bien el modelo.\n\nEn este curso conoces la interfaz y las herramientas de dibujo, y las aplicas en el modelado completo de una vivienda. Aprendes a usar grupos, componentes y etiquetas para mantener el archivo liviano, y a aplicar materiales y texturas con criterio.\n\nCierras con extensiones útiles, escenas y exportación de imágenes y planos para compartir tu propuesta.",
+    "dirigido_a": "Estudiantes de arquitectura, diseñadores de interiores y proyectistas que quieren modelar volúmenes y viviendas en 3D sin experiencia previa.",
+    "requisitos": [
+      "Manejo básico de computadora",
+      "SketchUp instalado (versión web o de escritorio)"
+    ],
+    "objetivos": [
+      "Utilizar las herramientas de dibujo y modelado de SketchUp",
+      "Modelar una vivienda a partir de un plano en planta",
+      "Organizar el modelo con grupos, componentes y etiquetas",
+      "Aplicar materiales y texturas de forma coherente",
+      "Instalar y emplear extensiones que aceleren tu trabajo",
+      "Configurar escenas y exportar imágenes de tu proyecto"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 40
+      },
+      {
+        "orden": 3,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 5,
+        "tipo": "texto",
+        "duracion_min": 15
+      },
+      {
+        "orden": 6,
+        "tipo": "video",
+        "duracion_min": 30
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Necesito una computadora potente?",
+        "respuesta": "No para modelar. Una laptop de gama media alcanza; solo los modelos muy detallados piden más memoria."
+      },
+      {
+        "pregunta": "¿Puedo usar la versión gratuita?",
+        "respuesta": "Puedes seguir buena parte del curso con la versión web. Algunas extensiones y funciones de exportación requieren la versión de escritorio."
+      },
+      {
+        "pregunta": "¿Qué nivel previo necesito?",
+        "respuesta": "Ninguno en modelado 3D. Basta saber leer un plano sencillo de planta."
+      }
+    ]
+  },
+  {
+    "slug": "visualizacion-arquitectonica-con-twinmotion-y-d5-render",
+    "resumen": "Convierte tus modelos de Revit o SketchUp en imágenes y videos realistas con Twinmotion y D5 Render, cuidando materiales, luz y entorno.",
+    "descripcion": "Un buen modelo se entiende mejor cuando se ve realista. Twinmotion y D5 Render permiten lograrlo en tiempo real, sin esperar horas por cada imagen.\n\nEn este curso aprendes el flujo de trabajo desde Revit o SketchUp, la configuración de materiales realistas y el manejo de la luz natural y artificial. Después enriqueces la escena con vegetación, personas y entorno.\n\nFinalmente produces imágenes de alta calidad y recorridos virtuales en video para presentar tu proyecto a un cliente o jurado.",
+    "dirigido_a": "Arquitectos, estudiantes de arquitectura y diseñadores que ya tienen un modelo 3D y quieren presentarlo con imágenes y videos realistas.",
+    "requisitos": [
+      "Saber modelar en Revit o SketchUp a nivel básico",
+      "Equipo con tarjeta gráfica dedicada (se recomienda 8 GB de video o más)"
+    ],
+    "objetivos": [
+      "Importar un modelo desde Revit o SketchUp y sincronizarlo con el motor de render",
+      "Configurar materiales realistas con sus propiedades de brillo y relieve",
+      "Ajustar la iluminación natural y artificial de una escena",
+      "Ambientar el proyecto con vegetación, personas y entorno",
+      "Producir imágenes de alta calidad listas para presentación",
+      "Crear recorridos virtuales en video"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 30
+      },
+      {
+        "orden": 3,
+        "tipo": "video",
+        "duracion_min": 35
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 30
+      },
+      {
+        "orden": 5,
+        "tipo": "video",
+        "duracion_min": 30
+      },
+      {
+        "orden": 6,
+        "tipo": "video",
+        "duracion_min": 35
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Qué equipo necesito?",
+        "respuesta": "Una computadora con tarjeta gráfica dedicada. Con equipos modestos puedes trabajar, pero bajando la calidad de las pruebas."
+      },
+      {
+        "pregunta": "¿Debo conocer ambos programas?",
+        "respuesta": "No. Puedes enfocarte en el que prefieras; los conceptos de luz, materiales y composición se aplican a los dos."
+      },
+      {
+        "pregunta": "¿Sirve para presentar proyectos a clientes?",
+        "respuesta": "Sí. El curso termina en imágenes y videos pensados para mostrar la propuesta de forma clara."
+      }
+    ]
+  },
+  {
+    "slug": "diseno-de-viviendas-segun-el-rne-normas-a-010-y-a-020",
+    "resumen": "Diseña viviendas que cumplan el Reglamento Nacional de Edificaciones: condiciones generales, Norma A.020, dimensiones, ventilación y circulaciones.",
+    "descripcion": "Muchos expedientes se observan por errores de diseño que se evitan conociendo bien el reglamento. Este curso te enseña a leer el RNE y a llevarlo al plano.\n\nRevisas las condiciones generales de diseño (Norma A.010) y los requisitos de la Norma A.020 Vivienda. Trabajas dimensiones mínimas de ambientes, iluminación, ventilación, circulaciones y escaleras con ejemplos concretos.\n\nEl curso cierra con un caso práctico: la distribución de una vivienda unifamiliar en un lote de 8 x 20 m, verificando cada exigencia.",
+    "dirigido_a": "Arquitectos, estudiantes de arquitectura y proyectistas que diseñan viviendas y quieren evitar observaciones en la revisión de sus proyectos.",
+    "requisitos": [
+      "Saber leer y dibujar planos de arquitectura",
+      "Tener a mano el Reglamento Nacional de Edificaciones vigente [VERIFICAR versión actualizada]"
+    ],
+    "objetivos": [
+      "Identificar las condiciones generales de diseño de la Norma A.010",
+      "Interpretar los requisitos de la Norma A.020 para vivienda",
+      "Verificar dimensiones mínimas de ambientes y vanos",
+      "Calcular áreas de iluminación y ventilación de un ambiente",
+      "Dimensionar circulaciones y escaleras según el reglamento",
+      "Distribuir una vivienda unifamiliar en un lote de 8 x 20 m cumpliendo la norma"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 25
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 30
+      },
+      {
+        "orden": 3,
+        "tipo": "texto",
+        "duracion_min": 25
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 5,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 6,
+        "tipo": "video",
+        "duracion_min": 40
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Se basa en el RNE vigente?",
+        "respuesta": "Sí, trabaja con las normas A.010 y A.020 del RNE. Verifica siempre la versión actualizada antes de aplicarlas a un expediente."
+      },
+      {
+        "pregunta": "¿Sirve para edificios multifamiliares?",
+        "respuesta": "Los principios se aplican, pero el caso práctico es una vivienda unifamiliar. Los edificios tienen exigencias adicionales."
+      },
+      {
+        "pregunta": "¿Qué nivel previo necesito?",
+        "respuesta": "Saber leer planos de arquitectura. No se pide experiencia en reglamentación."
+      }
+    ]
+  },
+  {
+    "slug": "accesibilidad-universal-norma-a-120",
+    "resumen": "Aprende a aplicar la Norma A.120 para que edificios y espacios sean accesibles: rampas, servicios higiénicos, estacionamientos y señalización.",
+    "descripcion": "Un edificio accesible lo puede usar cualquier persona, con o sin discapacidad. La Norma A.120 del RNE fija las exigencias, y su incumplimiento es motivo frecuente de observaciones.\n\nEn este curso entiendes el concepto de diseño universal y revisas las pendientes y dimensiones de rampas y pasamanos, los servicios higiénicos accesibles, los estacionamientos y la señalización.\n\nAplicas todo en la revisión de un proyecto real, detectando qué se cumple y qué debe corregirse.",
+    "dirigido_a": "Arquitectos, proyectistas, estudiantes de arquitectura e ingenieros que revisan o elaboran proyectos de edificaciones de uso público o privado.",
+    "requisitos": [
+      "Saber leer planos de arquitectura"
+    ],
+    "objetivos": [
+      "Explicar el concepto de diseño universal y accesibilidad",
+      "Dimensionar rampas, pasamanos y pendientes según la norma",
+      "Diseñar servicios higiénicos accesibles",
+      "Ubicar y dimensionar estacionamientos accesibles y su señalización",
+      "Revisar un proyecto real e identificar incumplimientos de la Norma A.120"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "video",
+        "duracion_min": 20
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 3,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 20
+      },
+      {
+        "orden": 5,
+        "tipo": "texto",
+        "duracion_min": 30
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Qué norma se estudia?",
+        "respuesta": "La Norma A.120 Accesibilidad Universal en Edificaciones del Reglamento Nacional de Edificaciones. Confirma la versión vigente en tu proyecto."
+      },
+      {
+        "pregunta": "¿Aplica a todo tipo de edificios?",
+        "respuesta": "Aplica a edificaciones nuevas y a las que se remodelan, con exigencias según su uso. El curso explica cómo identificarlas."
+      },
+      {
+        "pregunta": "¿Necesito conocimientos previos de normas?",
+        "respuesta": "No. Solo saber leer un plano; el resto se explica paso a paso."
+      }
+    ]
+  },
+  {
+    "slug": "arquitectura-bioclimatica-en-clima-tropical-humedo",
+    "resumen": "Diseña edificaciones confortables en la Amazonía con estrategias pasivas: orientación, ventilación cruzada, protección solar, materiales locales y manejo de lluvia.",
+    "descripcion": "En Pucallpa y en toda la selva, el calor y la humedad se enfrentan primero con el diseño y solo después con equipos. Una buena orientación y una buena ventilación ahorran energía y mejoran la vida diaria.\n\nEn este curso estudias el clima amazónico y el confort térmico, y aplicas estrategias de orientación, asoleamiento, ventilación cruzada y efecto chimenea. Diseñas aleros y protecciones solares y evalúas materiales locales.\n\nCierras con el manejo del agua de lluvia, un reto constante en el trópico húmedo.",
+    "dirigido_a": "Arquitectos, estudiantes de arquitectura, ingenieros civiles y constructores que proyectan o construyen viviendas y edificios en zonas de selva.",
+    "requisitos": [
+      "Saber leer planos de arquitectura",
+      "Nociones básicas de diseño de edificaciones"
+    ],
+    "objetivos": [
+      "Describir el clima amazónico y los factores del confort térmico",
+      "Determinar la orientación y el asoleamiento adecuados para un proyecto",
+      "Diseñar ventilación cruzada y efecto chimenea en una vivienda",
+      "Dimensionar aleros y elementos de protección solar",
+      "Seleccionar materiales locales según su comportamiento térmico",
+      "Plantear un sistema de recolección y evacuación de agua de lluvia"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 3,
+        "tipo": "video",
+        "duracion_min": 30
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 5,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 6,
+        "tipo": "audio",
+        "duracion_min": 15
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Sirve solo para la selva?",
+        "respuesta": "Está pensado para clima tropical húmedo, pero la lógica de orientación y ventilación se aplica también a otras regiones cálidas."
+      },
+      {
+        "pregunta": "¿Necesito programas de simulación?",
+        "respuesta": "No. El curso se apoya en criterios de diseño y cálculos sencillos; no exige software especializado."
+      },
+      {
+        "pregunta": "¿Se aplica a edificios existentes?",
+        "respuesta": "Sí. Varias estrategias, como la protección solar y el manejo de lluvia, se pueden incorporar en remodelaciones."
+      }
+    ]
+  },
+  {
+    "slug": "diseno-de-interiores",
+    "resumen": "Aprende los principios del diseño interior: color, mobiliario, ergonomía, iluminación y materiales, hasta presentar tu propuesta a un cliente.",
+    "descripcion": "Un buen interior no depende de gastar más, sino de decidir bien. Color, medidas, luz y materiales trabajan juntos para que un espacio sea cómodo y se vea ordenado.\n\nEn este curso aprendes los principios del diseño interior y la teoría del color aplicada a ambientes reales. Estudias medidas de mobiliario y ergonomía, y planificas la iluminación de cada espacio. Después eliges materiales y acabados según uso y presupuesto.\n\nTerminas armando una presentación clara para tu cliente.",
+    "dirigido_a": "Estudiantes de arquitectura, diseñadores de interiores, decoradores y emprendedores que quieren proponer espacios con criterio profesional.",
+    "requisitos": [
+      "Interés por el diseño de espacios",
+      "Saber leer un plano sencillo de planta"
+    ],
+    "objetivos": [
+      "Aplicar los principios de composición en un ambiente interior",
+      "Elegir paletas de color según el uso y la sensación buscada",
+      "Distribuir mobiliario respetando medidas ergonómicas",
+      "Plantear la iluminación de un interior con distintos tipos de luz",
+      "Seleccionar materiales y acabados según uso, mantenimiento y costo",
+      "Preparar una presentación de propuesta para un cliente"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 3,
+        "tipo": "video",
+        "duracion_min": 30
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 5,
+        "tipo": "texto",
+        "duracion_min": 25
+      },
+      {
+        "orden": 6,
+        "tipo": "video",
+        "duracion_min": 30
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Necesito saber dibujar bien?",
+        "respuesta": "No. Basta dibujar a mano alzada o en un programa sencillo; lo importante son las decisiones de diseño."
+      },
+      {
+        "pregunta": "¿Se usa algún software?",
+        "respuesta": "El curso se enfoca en criterios de diseño y puedes aplicarlos en el programa que ya uses, o incluso en bocetos."
+      },
+      {
+        "pregunta": "¿Sirve para decorar mi propia casa?",
+        "respuesta": "Sí. Los principios se aplican igual a un proyecto personal que a uno para un cliente."
+      }
+    ]
+  },
+  {
+    "slug": "licencias-de-edificacion-y-habilitacion-urbana-ley-29090",
+    "resumen": "Conoce cómo se tramitan licencias de edificación y habilitación urbana según la Ley 29090: modalidades, requisitos, expediente y conformidad de obra.",
+    "descripcion": "Construir sin licencia trae multas y problemas al vender o financiar. Tramitarla bien exige saber qué modalidad corresponde a tu obra y qué documentos presentar.\n\nEn este curso revisas el marco legal de la Ley 29090 y las modalidades A, B, C y D. Aprendes los requisitos y cómo armar el expediente, y el papel de los revisores urbanos y las comisiones técnicas.\n\nCierras con la conformidad de obra y la declaratoria de edificación, que dejan el inmueble listo para su inscripción.",
+    "dirigido_a": "Arquitectos, ingenieros civiles, gestores de trámites, constructores y propietarios que presentan o revisan expedientes ante las municipalidades.",
+    "requisitos": [
+      "Nociones básicas de proyectos de edificación",
+      "Saber leer planos de arquitectura"
+    ],
+    "objetivos": [
+      "Describir el marco legal de las licencias de edificación y habilitación urbana",
+      "Determinar la modalidad de aprobación que corresponde a un proyecto",
+      "Elaborar la lista de requisitos y armar un expediente completo",
+      "Explicar la función de los revisores urbanos y las comisiones técnicas",
+      "Identificar los pasos de la conformidad de obra y la declaratoria de edificación"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 25
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 30
+      },
+      {
+        "orden": 3,
+        "tipo": "texto",
+        "duracion_min": 30
+      },
+      {
+        "orden": 4,
+        "tipo": "audio",
+        "duracion_min": 20
+      },
+      {
+        "orden": 5,
+        "tipo": "video",
+        "duracion_min": 25
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿La Ley 29090 sigue vigente?",
+        "respuesta": "Sí, aunque su reglamento se ha modificado varias veces. Confirma siempre el texto actualizado antes de presentar un expediente [VERIFICAR]."
+      },
+      {
+        "pregunta": "¿Sirve para trámites en cualquier ciudad?",
+        "respuesta": "El procedimiento es nacional, pero cada municipalidad tiene su formato y su tarifa. El curso te enseña a revisar esos detalles."
+      },
+      {
+        "pregunta": "¿Necesito ser arquitecto?",
+        "respuesta": "No. Los propietarios y gestores también lo aprovechan, aunque la firma de planos exige profesionales habilitados."
+      }
+    ]
+  },
+  {
+    "slug": "planeamiento-urbano-y-zonificacion",
+    "resumen": "Entiende cómo se planifica una ciudad: instrumentos urbanos, zonificación, parámetros edificatorios, habilitaciones y espacio público.",
+    "descripcion": "Antes de diseñar un edificio hay que saber qué se puede construir en el lote. La zonificación y los parámetros urbanísticos lo definen, y se consultan en documentos que muchos no saben leer.\n\nEn este curso conoces los instrumentos de planificación urbana, la zonificación y los usos del suelo. Aprendes a interpretar parámetros como altura, retiros y coeficientes, y los procesos de habilitación urbana.\n\nTerminas con el espacio público y la movilidad, claves para una ciudad habitable como Pucallpa.",
+    "dirigido_a": "Arquitectos, urbanistas, ingenieros civiles, funcionarios municipales y estudiantes que necesitan leer y aplicar la normativa urbana en proyectos.",
+    "requisitos": [
+      "Nociones básicas de proyectos de edificación"
+    ],
+    "objetivos": [
+      "Reconocer los instrumentos de planificación urbana y su jerarquía",
+      "Interpretar la zonificación y los usos del suelo de un predio",
+      "Determinar los parámetros urbanísticos y edificatorios de un lote",
+      "Explicar el proceso de una habilitación urbana",
+      "Analizar un caso de espacio público y movilidad urbana"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 25
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 30
+      },
+      {
+        "orden": 3,
+        "tipo": "video",
+        "duracion_min": 30
+      },
+      {
+        "orden": 4,
+        "tipo": "audio",
+        "duracion_min": 20
+      },
+      {
+        "orden": 5,
+        "tipo": "video",
+        "duracion_min": 25
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Dónde se consultan los parámetros de un lote?",
+        "respuesta": "En el certificado de parámetros urbanísticos y edificatorios de la municipalidad. El curso enseña a interpretarlo."
+      },
+      {
+        "pregunta": "¿Es solo para arquitectos?",
+        "respuesta": "No. También sirve a ingenieros, funcionarios y propietarios que necesitan entender qué pueden construir."
+      },
+      {
+        "pregunta": "¿Se estudian casos de ciudades peruanas?",
+        "respuesta": "Sí, con ejemplos de ciudades del país, entre ellas ciudades amazónicas."
+      }
+    ]
+  },
+  {
+    "slug": "gestion-bim-iso-19650-y-plan-bim-peru",
+    "resumen": "Aprende a gestionar proyectos con BIM: niveles de madurez, ISO 19650, Plan BIM Perú, plan de ejecución, entorno de datos y coordinación.",
+    "descripcion": "Tener un modelo BIM no basta: hay que gestionarlo. Quién entrega qué, en qué formato y cuándo es lo que evita retrabajos entre especialidades.\n\nEn este curso estudias los niveles de madurez BIM, la serie ISO 19650 y la hoja de ruta del Plan BIM Perú con su guía nacional. Aprendes a redactar un Plan de Ejecución BIM (BEP) y a organizar un entorno de datos comunes.\n\nCierras con la coordinación y la detección de interferencias entre especialidades.",
+    "dirigido_a": "Arquitectos, ingenieros, coordinadores BIM, jefes de proyecto y supervisores que gestionan modelos y equipos multidisciplinarios.",
+    "requisitos": [
+      "Haber trabajado con algún software BIM, como Revit",
+      "Experiencia básica en proyectos de edificación"
+    ],
+    "objetivos": [
+      "Diferenciar los niveles de madurez BIM",
+      "Explicar los principios de la serie ISO 19650",
+      "Describir los objetivos y el alcance del Plan BIM Perú",
+      "Elaborar un Plan de Ejecución BIM (BEP) para un proyecto",
+      "Organizar un entorno de datos comunes con estados y roles",
+      "Realizar una coordinación e identificar interferencias entre especialidades"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 25
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 30
+      },
+      {
+        "orden": 3,
+        "tipo": "texto",
+        "duracion_min": 30
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 35
+      },
+      {
+        "orden": 5,
+        "tipo": "video",
+        "duracion_min": 30
+      },
+      {
+        "orden": 6,
+        "tipo": "video",
+        "duracion_min": 40
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Necesito dominar Revit?",
+        "respuesta": "No es obligatorio, pero ayuda haber manejado algún programa BIM para entender los ejemplos de coordinación."
+      },
+      {
+        "pregunta": "¿Se basa en normas vigentes?",
+        "respuesta": "Se basa en la serie ISO 19650 y en el Plan BIM Perú. Verifica las versiones y directivas vigentes antes de aplicarlas [VERIFICAR]."
+      },
+      {
+        "pregunta": "¿Sirve para obras públicas?",
+        "respuesta": "Sí. El Plan BIM Perú busca su uso en inversiones públicas, y el curso explica cómo se relaciona con los proyectos."
+      }
+    ]
+  },
+  {
+    "slug": "construccion-con-madera-y-bambu-normas-e-010-y-e-100",
+    "resumen": "Conoce las maderas de la Amazonía y el bambú como materiales de construcción, con sus propiedades, uniones, protección y un caso de vivienda.",
+    "descripcion": "La selva ofrece madera y bambú en abundancia, y bien usados son materiales resistentes y sostenibles. El problema suele ser usarlos sin conocer sus propiedades ni cómo protegerlos.\n\nEn este curso reconoces especies maderables de la Amazonía, sus propiedades y su clasificación, y estudias uniones y sistemas constructivos según las normas E.010 Madera y E.100 Bambú. Revisas el bambú como material estructural y las formas de protegerlo de humedad, insectos y fuego.\n\nCierras con el caso de un módulo de vivienda en madera.",
+    "dirigido_a": "Arquitectos, ingenieros civiles, constructores y carpinteros que diseñan o ejecutan obras en madera o bambú, sobre todo en zonas de selva.",
+    "requisitos": [
+      "Nociones básicas de construcción",
+      "Saber leer planos"
+    ],
+    "objetivos": [
+      "Identificar especies maderables de la Amazonía y sus usos",
+      "Clasificar la madera según sus propiedades",
+      "Seleccionar uniones y sistemas constructivos en madera",
+      "Explicar el uso del bambú como material estructural",
+      "Aplicar medidas de protección contra humedad, insectos y fuego",
+      "Plantear el diseño de un módulo de vivienda en madera"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 3,
+        "tipo": "video",
+        "duracion_min": 35
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 5,
+        "tipo": "texto",
+        "duracion_min": 25
+      },
+      {
+        "orden": 6,
+        "tipo": "video",
+        "duracion_min": 35
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Qué normas se consideran?",
+        "respuesta": "Las normas E.010 Madera y E.100 Bambú del Reglamento Nacional de Edificaciones. Confirma su versión vigente antes de usarlas."
+      },
+      {
+        "pregunta": "¿El curso incluye cálculo estructural?",
+        "respuesta": "Incluye criterios de diseño y verificaciones sencillas. Para estructuras complejas se necesita un especialista en estructuras."
+      },
+      {
+        "pregunta": "¿Se puede aplicar fuera de la selva?",
+        "respuesta": "Sí. Las propiedades y las uniones valen en cualquier región; cambian las especies disponibles."
+      }
+    ]
+  },
+  {
+    "slug": "presentacion-de-proyectos-laminas-y-portafolio",
+    "resumen": "Aprende a presentar tus proyectos con láminas claras, diagramas, imágenes bien trabajadas, un portafolio profesional y una exposición convincente.",
+    "descripcion": "Un buen proyecto mal presentado pierde fuerza. Cómo ordenas la información decide si el cliente o el jurado entiende tu propuesta.\n\nEn este curso aprendes a componer láminas con jerarquía y legibilidad, y a elaborar diagramas y gráficos que expliquen tu idea. Retocas imágenes con postproducción para dar un acabado cuidado.\n\nDespués armas un portafolio profesional y practicas la presentación oral ante un cliente o jurado.",
+    "dirigido_a": "Estudiantes de arquitectura, arquitectos jóvenes y diseñadores que necesitan presentar proyectos en concursos, entrevistas o reuniones con clientes.",
+    "requisitos": [
+      "Tener al menos un proyecto propio para trabajar",
+      "Manejo básico de un programa de dibujo o diseño"
+    ],
+    "objetivos": [
+      "Componer láminas con jerarquía visual y buena legibilidad",
+      "Elaborar diagramas y gráficos que expliquen un proyecto",
+      "Aplicar postproducción básica a imágenes de arquitectura",
+      "Estructurar un portafolio profesional",
+      "Preparar una exposición oral clara ante un cliente o jurado"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 30
+      },
+      {
+        "orden": 3,
+        "tipo": "video",
+        "duracion_min": 30
+      },
+      {
+        "orden": 4,
+        "tipo": "texto",
+        "duracion_min": 25
+      },
+      {
+        "orden": 5,
+        "tipo": "audio",
+        "duracion_min": 15
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Qué programas se usan?",
+        "respuesta": "El curso se centra en criterios de composición. Puedes aplicarlos en el programa de diseño que prefieras."
+      },
+      {
+        "pregunta": "¿Sirve para postular a un trabajo?",
+        "respuesta": "Sí. El portafolio es una pieza clave en entrevistas, y el curso te enseña a armarlo."
+      },
+      {
+        "pregunta": "¿Necesito un proyecto terminado?",
+        "respuesta": "Conviene tener uno, aunque sea académico, para aplicar lo aprendido en cada clase."
+      }
+    ]
+  }
+]

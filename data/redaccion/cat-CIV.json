@@ -1,0 +1,930 @@
+[
+  {
+    "slug": "autocad-moderno-con-ia",
+    "resumen": "Aprende a dibujar planos técnicos precisos en AutoCAD y a usar asistentes de IA para automatizar tareas repetitivas en tus dibujos.",
+    "descripcion": "Este curso gratuito de entrada te lleva desde la interfaz de AutoCAD hasta un plano completo listo para imprimir. Trabajas con unidades, capas, bloques, cotas y presentaciones (layouts), siguiendo buenas prácticas de dibujo técnico.\n\nAdemás, descubres cómo la inteligencia artificial puede ayudarte a escribir rutinas sencillas, ordenar tus archivos y resolver dudas de comandos. Cada clase se apoya en ejemplos de obras comunes en Pucallpa y en todo el país.\n\nCierras el curso con un proyecto práctico: el plano de una vivienda unifamiliar con plantas, cortes, cotas y cuadro de acabados básico.",
+    "dirigido_a": "Estudiantes y egresados de ingeniería civil o arquitectura, técnicos de obra y dibujantes que quieren empezar en AutoCAD con apoyo de IA.",
+    "requisitos": [
+      "Computadora con AutoCAD instalado (versión de estudiante o de prueba)",
+      "Manejo básico de Windows y del mouse"
+    ],
+    "objetivos": [
+      "Configurar unidades, límites y plantillas de dibujo en AutoCAD",
+      "Dibujar y editar objetos con precisión usando coordenadas y referencias",
+      "Organizar el plano con capas, bloques y referencias externas",
+      "Aplicar cotas y textos según el estilo de la obra",
+      "Preparar presentaciones y plotear planos a escala",
+      "Emplear asistentes de IA para automatizar tareas repetitivas"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 3,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 20
+      },
+      {
+        "orden": 5,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 6,
+        "tipo": "texto",
+        "duracion_min": 25
+      },
+      {
+        "orden": 7,
+        "tipo": "texto",
+        "duracion_min": 30
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Necesito una licencia de AutoCAD?",
+        "respuesta": "Necesitas el programa instalado. Puedes usar la versión gratuita para estudiantes o la prueba del fabricante, que alcanzan para seguir todo el curso."
+      },
+      {
+        "pregunta": "¿Sirve si nunca he usado AutoCAD?",
+        "respuesta": "Sí. El curso es de nivel básico y parte de la interfaz. Solo necesitas manejar bien tu computadora."
+      },
+      {
+        "pregunta": "¿Qué tipo de IA se usa en el curso?",
+        "respuesta": "Se usan asistentes de texto para generar rutinas sencillas y resolver dudas de comandos. Siempre revisas el resultado antes de aplicarlo a un plano."
+      }
+    ]
+  },
+  {
+    "slug": "civil-3d-para-obras-viales-y-saneamiento",
+    "resumen": "Modela terrenos, alineamientos, perfiles, corredores y redes de tuberías en Civil 3D para obtener planos y metrados de obras viales y de saneamiento.",
+    "descripcion": "Aquí aprendes a convertir los datos de un levantamiento topográfico en un proyecto vial o de saneamiento completo. Partes de los puntos y la superficie del terreno, trazas el eje, generas perfiles y secciones, y construyes el corredor de la vía.\n\nLuego calculas movimiento de tierras y diseñas redes de tuberías por gravedad, con pendientes y cotas de fondo. Todo termina en planos de planta y perfil listos para el expediente técnico.\n\nLos ejercicios usan casos típicos de trochas, calles urbanas y colectores como los de proyectos municipales y regionales.",
+    "dirigido_a": "Ingenieros civiles, proyectistas y técnicos que elaboran expedientes de carreteras, vías urbanas y redes de agua y alcantarillado.",
+    "requisitos": [
+      "Civil 3D instalado en tu computadora",
+      "Conocimientos básicos de AutoCAD",
+      "Nociones de topografía"
+    ],
+    "objetivos": [
+      "Crear superficies a partir de puntos topográficos",
+      "Diseñar alineamientos horizontales y sus perfiles longitudinales",
+      "Construir corredores y secciones transversales",
+      "Calcular volúmenes de corte y relleno",
+      "Diseñar redes de tuberías por gravedad con pendientes adecuadas",
+      "Generar planos de planta y perfil para el expediente técnico"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 30
+      },
+      {
+        "orden": 3,
+        "tipo": "video",
+        "duracion_min": 30
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 30
+      },
+      {
+        "orden": 5,
+        "tipo": "texto",
+        "duracion_min": 25
+      },
+      {
+        "orden": 6,
+        "tipo": "video",
+        "duracion_min": 35
+      },
+      {
+        "orden": 7,
+        "tipo": "texto",
+        "duracion_min": 30
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Qué versión de Civil 3D necesito?",
+        "respuesta": "Sirve cualquier versión reciente. Los comandos principales se mantienen, y las diferencias de menú se explican cuando aparecen."
+      },
+      {
+        "pregunta": "¿Puedo llevar el curso sin saber topografía?",
+        "respuesta": "Es recomendable conocer lo básico de coordenadas y niveles. El curso repasa lo necesario, pero no reemplaza un curso de topografía."
+      },
+      {
+        "pregunta": "¿Los planos cumplen alguna norma?",
+        "respuesta": "Los ejemplos se orientan a las prácticas de los expedientes técnicos peruanos. Para cada proyecto debes verificar la norma o manual que exija la entidad contratante."
+      }
+    ]
+  },
+  {
+    "slug": "analisis-y-diseno-estructural-con-etabs",
+    "resumen": "Modela una edificación de concreto en ETABS, ejecuta el análisis sísmico y diseña vigas, columnas, muros y losas verificando derivas e irregularidades.",
+    "descripcion": "Este curso avanzado recorre el flujo completo de un proyecto estructural en ETABS. Empiezas con el modelo de una edificación de concreto armado: ejes, materiales, secciones y cargas, tal como se hace en una oficina de cálculo.\n\nDespués aplicas el análisis sísmico estático y dinámico conforme a la Norma E.030, revisas derivas e irregularidades y diseñas los elementos principales. Aprendes a interpretar los resultados y a detectar errores de modelamiento antes de llevarlos a los planos.\n\nAl final exportas los resultados en tablas y gráficos para la memoria de cálculo.",
+    "dirigido_a": "Ingenieros civiles y proyectistas estructurales que ya conocen concreto armado y quieren calcular edificaciones con ETABS.",
+    "requisitos": [
+      "ETABS instalado en tu computadora",
+      "Conocimientos de concreto armado y análisis estructural",
+      "Nociones de la Norma E.030"
+    ],
+    "objetivos": [
+      "Modelar una edificación de concreto armado en ETABS",
+      "Asignar materiales, secciones y cargas correctamente",
+      "Aplicar el análisis sísmico estático y dinámico según la Norma E.030",
+      "Verificar derivas e irregularidades estructurales",
+      "Diseñar vigas, columnas, muros y losas con los resultados del modelo",
+      "Exportar los resultados para la memoria de cálculo"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "video",
+        "duracion_min": 40
+      },
+      {
+        "orden": 2,
+        "tipo": "texto",
+        "duracion_min": 25
+      },
+      {
+        "orden": 3,
+        "tipo": "video",
+        "duracion_min": 40
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 35
+      },
+      {
+        "orden": 5,
+        "tipo": "video",
+        "duracion_min": 40
+      },
+      {
+        "orden": 6,
+        "tipo": "video",
+        "duracion_min": 35
+      },
+      {
+        "orden": 7,
+        "tipo": "texto",
+        "duracion_min": 20
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Qué conocimientos previos necesito?",
+        "respuesta": "Debes dominar los conceptos de análisis estructural y concreto armado. El curso se centra en el uso del programa, no en explicar la teoría desde cero."
+      },
+      {
+        "pregunta": "¿Se basa en la Norma E.030?",
+        "respuesta": "Sí. El análisis sísmico sigue la Norma E.030 del RNE y el diseño del concreto, la Norma E.060. Confirma siempre la versión vigente al aplicarlas."
+      },
+      {
+        "pregunta": "¿Reemplaza la revisión de un ingeniero responsable?",
+        "respuesta": "No. El curso enseña la herramienta. Los cálculos de un proyecto real deben ser revisados y firmados por un ingeniero civil habilitado."
+      }
+    ]
+  },
+  {
+    "slug": "diseno-en-concreto-armado-norma-e-060",
+    "resumen": "Diseña vigas, losas, columnas y zapatas de concreto armado paso a paso según la Norma E.060 y detalla correctamente el refuerzo.",
+    "descripcion": "Aprendes a diseñar los elementos básicos de una edificación de concreto armado aplicando la Norma E.060 del RNE. Comienzas con las propiedades del concreto y del acero, y con el diseño por resistencia, que es la base de todo el cálculo.\n\nLuego diseñas vigas a flexión y corte, losas aligeradas y macizas, columnas y zapatas aisladas y combinadas. Cada tema incluye un ejemplo resuelto y un ejercicio para que practiques con hojas de cálculo.\n\nCierras con el detallado del refuerzo: ganchos, empalmes, anclajes y espaciamientos que se ven en los planos de obra.",
+    "dirigido_a": "Estudiantes avanzados y profesionales de ingeniería civil que calculan o supervisan estructuras de concreto armado en edificaciones.",
+    "requisitos": [
+      "Conocimientos de resistencia de materiales y estática",
+      "Hoja de cálculo (Excel o similar)",
+      "Calculadora científica"
+    ],
+    "objetivos": [
+      "Describir las propiedades del concreto y del acero de refuerzo",
+      "Aplicar el diseño por resistencia con factores de carga y reducción",
+      "Diseñar vigas a flexión y corte",
+      "Diseñar losas aligeradas y macizas",
+      "Dimensionar columnas y zapatas",
+      "Detallar el refuerzo según la Norma E.060"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 25
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 30
+      },
+      {
+        "orden": 3,
+        "tipo": "video",
+        "duracion_min": 35
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 30
+      },
+      {
+        "orden": 5,
+        "tipo": "video",
+        "duracion_min": 35
+      },
+      {
+        "orden": 6,
+        "tipo": "video",
+        "duracion_min": 30
+      },
+      {
+        "orden": 7,
+        "tipo": "texto",
+        "duracion_min": 25
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Qué norma se utiliza?",
+        "respuesta": "Se trabaja con la Norma E.060 de Concreto Armado del RNE. Verifica siempre qué versión está vigente antes de aplicarla a un proyecto."
+      },
+      {
+        "pregunta": "¿Necesito algún programa de cálculo?",
+        "respuesta": "Basta una hoja de cálculo. Los ejemplos se resuelven a mano y luego se automatizan para que entiendas cada paso."
+      },
+      {
+        "pregunta": "¿Es útil para supervisores de obra?",
+        "respuesta": "Sí. Te ayuda a leer planos estructurales, entender el refuerzo y detectar errores de colocación en campo."
+      }
+    ]
+  },
+  {
+    "slug": "diseno-sismorresistente-norma-e-030",
+    "resumen": "Comprende la filosofía de diseño sismorresistente y aplica la Norma E.030: zonificación, suelo, irregularidades, análisis estático y modal espectral.",
+    "descripcion": "El Perú está en una zona de alta sismicidad, y este curso te enseña a incorporarla al diseño de edificaciones. Parte de la historia sísmica del país y de la filosofía de diseño que guía la Norma E.030 del RNE.\n\nAprendes a definir la zona, el perfil del suelo, la categoría de la edificación y el sistema estructural, y a identificar irregularidades. Con esos datos haces el análisis estático y el dinámico modal espectral paso a paso.\n\nTerminas controlando derivas y calculando la separación entre edificios, con ejemplos de edificaciones de uso común en la selva y en la costa.",
+    "dirigido_a": "Ingenieros civiles, proyectistas y supervisores que necesitan aplicar la Norma E.030 en el diseño o la revisión de edificaciones.",
+    "requisitos": [
+      "Conocimientos de dinámica estructural básica",
+      "Manejo de hoja de cálculo",
+      "Haber llevado un curso de estructuras"
+    ],
+    "objetivos": [
+      "Explicar la sismicidad del Perú y la filosofía del diseño sismorresistente",
+      "Determinar zona, suelo y categoría de una edificación",
+      "Clasificar sistemas estructurales e irregularidades",
+      "Calcular la fuerza cortante con el análisis estático",
+      "Aplicar el análisis dinámico modal espectral",
+      "Controlar derivas y la separación entre edificios"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 3,
+        "tipo": "video",
+        "duracion_min": 30
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 30
+      },
+      {
+        "orden": 5,
+        "tipo": "video",
+        "duracion_min": 35
+      },
+      {
+        "orden": 6,
+        "tipo": "texto",
+        "duracion_min": 25
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Qué versión de la Norma E.030 se enseña?",
+        "respuesta": "Se usa la versión vigente del RNE al momento de grabar el curso. Revisa siempre si hubo modificaciones posteriores antes de usarla en un proyecto."
+      },
+      {
+        "pregunta": "¿Debo saber usar programas de cálculo?",
+        "respuesta": "No es obligatorio. Los ejemplos se resuelven en hoja de cálculo, aunque lo aprendido se aplica luego en programas como ETABS."
+      },
+      {
+        "pregunta": "¿Sirve para edificaciones pequeñas?",
+        "respuesta": "Sí. Los criterios aplican a viviendas, aulas y edificios de varios pisos, con las limitaciones que fije la norma para cada caso."
+      }
+    ]
+  },
+  {
+    "slug": "mecanica-de-suelos-y-cimentaciones-norma-e-050",
+    "resumen": "Clasifica suelos con el sistema SUCS, interpreta un Estudio de Mecánica de Suelos y calcula la capacidad portante y los asentamientos para cimentar.",
+    "descripcion": "Una buena cimentación empieza por conocer el suelo. En este curso aprendes a identificar y clasificar suelos con el sistema SUCS, y a entender qué debe contener un Estudio de Mecánica de Suelos (EMS) conforme a la Norma E.050 del RNE.\n\nRevisas los ensayos de campo y de laboratorio más usados, como la calicata, el SPT y el corte directo, y cómo se convierten en parámetros de diseño. Con ellos calculas la capacidad portante y estimas los asentamientos.\n\nAl final comparas alternativas y eliges el tipo de cimentación más adecuado, con ejemplos de suelos blandos y arcillosos frecuentes en la Amazonía.",
+    "dirigido_a": "Ingenieros civiles, proyectistas, residentes y supervisores que revisan o utilizan estudios de suelos para cimentar edificaciones.",
+    "requisitos": [
+      "Conocimientos básicos de mecánica de suelos",
+      "Manejo de hoja de cálculo"
+    ],
+    "objetivos": [
+      "Clasificar suelos con el sistema SUCS",
+      "Identificar el contenido mínimo de un Estudio de Mecánica de Suelos",
+      "Interpretar ensayos de campo y de laboratorio",
+      "Calcular la capacidad portante admisible",
+      "Estimar asentamientos inmediatos y por consolidación",
+      "Seleccionar el tipo de cimentación según el suelo y la carga"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 25
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 30
+      },
+      {
+        "orden": 3,
+        "tipo": "video",
+        "duracion_min": 30
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 35
+      },
+      {
+        "orden": 5,
+        "tipo": "video",
+        "duracion_min": 30
+      },
+      {
+        "orden": 6,
+        "tipo": "audio",
+        "duracion_min": 20
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Me enseña a hacer un estudio de suelos?",
+        "respuesta": "Aprendes a leerlo, revisarlo y usarlo. Elaborarlo exige equipos, laboratorio y un profesional responsable."
+      },
+      {
+        "pregunta": "¿Se basa en la Norma E.050?",
+        "respuesta": "Sí. Se sigue la Norma E.050 Suelos y Cimentaciones del RNE. Confirma su vigencia y modificaciones al aplicarla."
+      },
+      {
+        "pregunta": "¿Sirve para construir una vivienda pequeña?",
+        "respuesta": "Sí. Los criterios son los mismos, y te ayudan a entender qué pedir al laboratorio y cómo leer sus resultados."
+      }
+    ]
+  },
+  {
+    "slug": "topografia-con-estacion-total-y-gnss",
+    "resumen": "Maneja la estación total y los receptores GNSS para levantar, replantear y procesar datos topográficos en obra con coordenadas UTM y WGS84.",
+    "descripcion": "Este curso te enseña a levantar y replantear terrenos con los equipos más usados en obra. Empiezas con los fundamentos de topografía y los sistemas de coordenadas UTM y WGS84, que evitan errores al unir datos de distintas fuentes.\n\nLuego aprendes el manejo de la estación total, el levantamiento planimétrico y altimétrico y el uso de receptores GNSS con posicionamiento RTK. Practicas el replanteo de ejes, vías y edificaciones.\n\nFinalmente procesas los datos y generas planos con curvas de nivel, con ejemplos de levantamientos de lotes y trochas en zonas de selva.",
+    "dirigido_a": "Técnicos, topógrafos, residentes de obra y estudiantes de ingeniería que necesitan levantar y replantear con estación total o GNSS.",
+    "requisitos": [
+      "Conocimientos básicos de topografía y trigonometría",
+      "Computadora con AutoCAD o programa similar"
+    ],
+    "objetivos": [
+      "Explicar los sistemas de coordenadas UTM y WGS84",
+      "Operar una estación total para medir ángulos y distancias",
+      "Realizar levantamientos planimétricos y altimétricos",
+      "Configurar receptores GNSS con posicionamiento RTK",
+      "Ejecutar replanteos de ejes y puntos en obra",
+      "Procesar datos de campo y elaborar planos"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 25
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 35
+      },
+      {
+        "orden": 3,
+        "tipo": "video",
+        "duracion_min": 35
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 30
+      },
+      {
+        "orden": 5,
+        "tipo": "video",
+        "duracion_min": 30
+      },
+      {
+        "orden": 6,
+        "tipo": "texto",
+        "duracion_min": 30
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Necesito tener una estación total?",
+        "respuesta": "No es obligatorio. El curso explica el procedimiento con demostraciones, y puedes practicar luego con los equipos de tu centro de trabajo."
+      },
+      {
+        "pregunta": "¿Sirve para obras viales?",
+        "respuesta": "Sí. El replanteo y el levantamiento son la base de proyectos de vías, canales y edificaciones."
+      },
+      {
+        "pregunta": "¿Qué programa se usa para los planos?",
+        "respuesta": "Se muestran flujos de exportación a formatos comunes que abren AutoCAD, Civil 3D y programas similares."
+      }
+    ]
+  },
+  {
+    "slug": "fotogrametria-con-drones",
+    "resumen": "Planifica vuelos con dron, procesa fotografías en ortofotos, nubes de puntos y curvas de nivel, y aplícalos en obra y catastro.",
+    "descripcion": "Aprendes a obtener información topográfica con drones de forma ordenada y segura. Empiezas con los fundamentos de la fotogrametría y repasas la normativa de la DGAC sobre el uso de aeronaves no tripuladas [VERIFICAR], para que tus vuelos sean legales.\n\nPlanificas el vuelo, colocas puntos de control y procesas las imágenes para obtener ortofotos, nubes de puntos y modelos digitales de elevación. Con ellos generas curvas de nivel y calculas volúmenes.\n\nLos casos incluyen avance de obra, canteras y levantamientos catastrales de predios rurales y urbanos.",
+    "dirigido_a": "Topógrafos, ingenieros civiles, geógrafos y técnicos que quieren usar drones para levantamientos, control de obra y catastro.",
+    "requisitos": [
+      "Conocimientos básicos de topografía",
+      "Computadora con buena capacidad gráfica",
+      "Dron o interés en operar uno"
+    ],
+    "objetivos": [
+      "Explicar los principios de la fotogrametría aérea",
+      "Identificar las exigencias de la DGAC para operar drones",
+      "Planificar un vuelo y ubicar puntos de control",
+      "Procesar imágenes para obtener ortofotos y nubes de puntos",
+      "Generar modelos digitales de elevación y curvas de nivel",
+      "Aplicar los resultados en obra y catastro"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 2,
+        "tipo": "audio",
+        "duracion_min": 20
+      },
+      {
+        "orden": 3,
+        "tipo": "video",
+        "duracion_min": 30
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 40
+      },
+      {
+        "orden": 5,
+        "tipo": "video",
+        "duracion_min": 35
+      },
+      {
+        "orden": 6,
+        "tipo": "texto",
+        "duracion_min": 25
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Necesito un dron propio?",
+        "respuesta": "No es indispensable para seguir las clases. Si vas a volar, debes cumplir los requisitos de la autoridad aeronáutica."
+      },
+      {
+        "pregunta": "¿Qué programa de procesamiento se usa?",
+        "respuesta": "Se explican los pasos generales, que son comunes a los programas de fotogrametría más usados. Puedes aplicarlos con el que ya tengas."
+      },
+      {
+        "pregunta": "¿Qué precisión puedo esperar?",
+        "respuesta": "Depende del equipo, la altura de vuelo y los puntos de control. El curso explica cómo estimar y mejorar la precisión de tu levantamiento."
+      }
+    ]
+  },
+  {
+    "slug": "tecnologia-del-concreto",
+    "resumen": "Conoce los componentes del concreto, ensaya agregados, diseña mezclas con el método ACI 211 y controla la calidad en obra con probetas.",
+    "descripcion": "Este curso básico te enseña cómo se fabrica un concreto de calidad y cómo comprobarlo. Estudias el cemento, los agregados, el agua y los aditivos, y cómo cada uno influye en la resistencia y la durabilidad.\n\nRealizas el diseño de mezclas con el método ACI 211 a partir de los ensayos de agregados. Luego revisas el concreto fresco, con la prueba del slump, la colocación y el curado, que son las fallas más comunes en obra.\n\nCierras con el ensayo de probetas y el control estadístico de la resistencia, usando ejemplos de obras de edificación y pavimentos.",
+    "dirigido_a": "Residentes, supervisores, maestros de obra, técnicos de laboratorio y estudiantes de ingeniería que trabajan con concreto.",
+    "requisitos": [
+      "Conocimientos básicos de construcción",
+      "Calculadora o una hoja de cálculo"
+    ],
+    "objetivos": [
+      "Describir las funciones de los componentes del concreto",
+      "Interpretar los ensayos de agregados",
+      "Diseñar una mezcla con el método ACI 211",
+      "Controlar el slump y la colocación del concreto fresco",
+      "Aplicar buenas prácticas de curado",
+      "Evaluar la resistencia con probetas y control estadístico"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 3,
+        "tipo": "video",
+        "duracion_min": 35
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 20
+      },
+      {
+        "orden": 5,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 6,
+        "tipo": "audio",
+        "duracion_min": 20
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Necesito laboratorio para el curso?",
+        "respuesta": "No. Los ensayos se explican paso a paso con ejemplos y datos reales para que practiques los cálculos."
+      },
+      {
+        "pregunta": "¿Sirve para maestros de obra?",
+        "respuesta": "Sí. Se explican las prácticas de campo con un lenguaje claro, sin dejar de lado los criterios técnicos."
+      },
+      {
+        "pregunta": "¿Se basa en alguna norma?",
+        "respuesta": "Se utilizan el método ACI 211 y las normas técnicas peruanas de ensayo de concreto y agregados. Verifica siempre la versión vigente [VERIFICAR]."
+      }
+    ]
+  },
+  {
+    "slug": "diseno-de-sistemas-de-agua-potable-y-alcantarillado",
+    "resumen": "Diseña captaciones, conducciones, reservorios y redes de agua potable y alcantarillado, y modela su comportamiento hidráulico con WaterCAD o EPANET.",
+    "descripcion": "En este curso diseñas un sistema completo de agua y saneamiento. Partes de los parámetros básicos: población de diseño, dotación y caudales, que determinan el tamaño de cada componente.\n\nAvanzas con la captación, la línea de conducción, los reservorios, las redes de distribución y las de alcantarillado. Después modelas el sistema en WaterCAD o EPANET para revisar presiones y velocidades.\n\nTodo se contrasta con las normas OS del RNE aplicables, con ejemplos de proyectos de agua rural y urbana como los de Ucayali.",
+    "dirigido_a": "Ingenieros civiles y sanitarios, proyectistas y evaluadores que elaboran o revisan expedientes de agua potable y alcantarillado.",
+    "requisitos": [
+      "Conocimientos de hidráulica básica",
+      "Manejo de hoja de cálculo",
+      "EPANET (gratuito) o WaterCAD instalado"
+    ],
+    "objetivos": [
+      "Calcular población de diseño, dotación y caudales",
+      "Diseñar la captación y la línea de conducción",
+      "Dimensionar reservorios de almacenamiento",
+      "Diseñar redes de distribución y de alcantarillado",
+      "Modelar el sistema con WaterCAD o EPANET",
+      "Verificar el cumplimiento de las normas OS del RNE"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 25
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 30
+      },
+      {
+        "orden": 3,
+        "tipo": "video",
+        "duracion_min": 30
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 40
+      },
+      {
+        "orden": 5,
+        "tipo": "video",
+        "duracion_min": 40
+      },
+      {
+        "orden": 6,
+        "tipo": "video",
+        "duracion_min": 40
+      },
+      {
+        "orden": 7,
+        "tipo": "texto",
+        "duracion_min": 25
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Qué programa necesito?",
+        "respuesta": "Puedes usar EPANET, que es gratuito, o WaterCAD si cuentas con licencia. Los pasos de modelamiento son similares."
+      },
+      {
+        "pregunta": "¿Se aplican las normas OS?",
+        "respuesta": "Sí. Se revisan las normas OS del RNE que corresponden a cada componente. Confirma siempre cuáles están vigentes para tu proyecto."
+      },
+      {
+        "pregunta": "¿Sirve para sistemas rurales?",
+        "respuesta": "Sí. Se muestran criterios para localidades pequeñas y para zonas urbanas, con las diferencias principales."
+      }
+    ]
+  },
+  {
+    "slug": "pozos-tubulares-y-sistemas-de-bombeo",
+    "resumen": "Conoce cómo se diseña, perfora y opera un pozo tubular, y selecciona la bomba, el tablero y el mantenimiento adecuados para abastecer agua.",
+    "descripcion": "Este curso explica cómo captar agua subterránea de forma técnica y segura. Empiezas con la hidrogeología básica y el comportamiento de los acuíferos, para entender dónde y cuánto se puede extraer.\n\nVes el diseño y la perforación del pozo tubular, la prueba de bombeo y la selección de la bomba a partir de sus curvas y de la altura dinámica total. También revisas el equipamiento eléctrico y los tableros de control.\n\nCierras con la operación y el mantenimiento preventivo, con casos de pozos para riego, comunidades e industria.",
+    "dirigido_a": "Ingenieros, técnicos y operadores de sistemas de agua que proyectan, supervisan o mantienen pozos tubulares y equipos de bombeo.",
+    "requisitos": [
+      "Conocimientos básicos de hidráulica",
+      "Nociones de electricidad"
+    ],
+    "objetivos": [
+      "Explicar el funcionamiento de los acuíferos",
+      "Describir las etapas de diseño y perforación de un pozo tubular",
+      "Interpretar los resultados de una prueba de bombeo",
+      "Seleccionar una bomba con sus curvas y la altura dinámica total",
+      "Identificar los componentes eléctricos y los tableros de control",
+      "Elaborar un plan de operación y mantenimiento"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 25
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 30
+      },
+      {
+        "orden": 3,
+        "tipo": "video",
+        "duracion_min": 30
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 35
+      },
+      {
+        "orden": 5,
+        "tipo": "texto",
+        "duracion_min": 25
+      },
+      {
+        "orden": 6,
+        "tipo": "audio",
+        "duracion_min": 20
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿El curso enseña a perforar pozos?",
+        "respuesta": "Enseña el diseño, la supervisión y el criterio técnico. La perforación la ejecutan empresas especializadas con equipos propios."
+      },
+      {
+        "pregunta": "¿Debo saber de electricidad?",
+        "respuesta": "Basta con nociones básicas. Se explican los componentes del tablero y su función de manera sencilla."
+      },
+      {
+        "pregunta": "¿Se necesita autorización para usar el agua?",
+        "respuesta": "El uso del agua subterránea requiere permisos de la autoridad competente. El curso lo menciona, pero consulta siempre la normativa vigente [VERIFICAR]."
+      }
+    ]
+  },
+  {
+    "slug": "hidrologia-e-hidraulica-con-hec-hms-y-hec-ras",
+    "resumen": "Calcula caudales de diseño con HEC-HMS y simula el flujo en cauces con HEC-RAS para estimar socavación y delimitar zonas inundables.",
+    "descripcion": "Este curso avanzado te lleva del análisis de la lluvia al modelamiento del río. Delimitas la cuenca, calculas sus parámetros geomorfológicos y analizas las precipitaciones máximas para distintos periodos de retorno.\n\nCon esos datos construyes un modelo lluvia-escorrentía en HEC-HMS y obtienes los caudales de diseño. Luego los llevas a HEC-RAS para simular el flujo en un cauce, revisar niveles de agua y estimar la socavación.\n\nTerminas delimitando zonas inundables, con ejemplos de ríos de la Amazonía y de quebradas urbanas que afectan puentes y defensas ribereñas.",
+    "dirigido_a": "Ingenieros civiles, hidrólogos y proyectistas que diseñan puentes, defensas ribereñas, drenaje y estudios de riesgo por inundación.",
+    "requisitos": [
+      "Conocimientos de hidrología e hidráulica de canales",
+      "HEC-HMS y HEC-RAS instalados (son gratuitos)",
+      "Manejo de hoja de cálculo"
+    ],
+    "objetivos": [
+      "Delimitar cuencas y calcular sus parámetros geomorfológicos",
+      "Analizar precipitaciones máximas por periodo de retorno",
+      "Construir un modelo lluvia-escorrentía en HEC-HMS",
+      "Determinar caudales de diseño",
+      "Simular el flujo de un cauce en HEC-RAS",
+      "Estimar la socavación y delimitar zonas inundables"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 25
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 30
+      },
+      {
+        "orden": 3,
+        "tipo": "video",
+        "duracion_min": 40
+      },
+      {
+        "orden": 4,
+        "tipo": "texto",
+        "duracion_min": 25
+      },
+      {
+        "orden": 5,
+        "tipo": "video",
+        "duracion_min": 45
+      },
+      {
+        "orden": 6,
+        "tipo": "video",
+        "duracion_min": 35
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Los programas son gratuitos?",
+        "respuesta": "Sí. HEC-HMS y HEC-RAS son de libre descarga, por lo que puedes practicar sin comprar licencias."
+      },
+      {
+        "pregunta": "¿Necesito datos de lluvia propios?",
+        "respuesta": "No. El curso incluye ejemplos con series de datos para que sigas los ejercicios y luego los apliques con tu información."
+      },
+      {
+        "pregunta": "¿Sirve para estudios de riesgo?",
+        "respuesta": "Sí. Los resultados ayudan a delimitar zonas inundables, aunque un estudio oficial debe ser elaborado por profesionales habilitados."
+      }
+    ]
+  },
+  {
+    "slug": "diseno-de-pavimentos-flexibles-y-rigidos",
+    "resumen": "Dimensiona pavimentos flexibles con el método AASHTO 93 y pavimentos rígidos a partir del tráfico y del CBR de la subrasante, siguiendo el MTC.",
+    "descripcion": "Aprendes a diseñar el paquete estructural de una vía de forma ordenada. Comienzas con los tipos de pavimento, sus capas y su función, y con el estudio de tráfico y el cálculo de ejes equivalentes (ESAL).\n\nLuego caracterizas la subrasante con el CBR y diseñas pavimentos flexibles con el método AASHTO 93 y pavimentos rígidos. Comparas alternativas según el tráfico, el clima y el costo.\n\nAl final revisas el Manual de Carreteras del MTC, que guía los proyectos viales en el Perú, con ejemplos de carreteras y calles urbanas.",
+    "dirigido_a": "Ingenieros civiles, proyectistas viales y supervisores de obras de carreteras y pistas urbanas que necesitan dimensionar pavimentos.",
+    "requisitos": [
+      "Conocimientos básicos de mecánica de suelos",
+      "Manejo de hoja de cálculo"
+    ],
+    "objetivos": [
+      "Distinguir los tipos de pavimento y la función de sus capas",
+      "Calcular el tráfico de diseño y los ejes equivalentes",
+      "Caracterizar la subrasante con el CBR",
+      "Diseñar un pavimento flexible con el método AASHTO 93",
+      "Diseñar un pavimento rígido",
+      "Aplicar los criterios del Manual de Carreteras del MTC"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 30
+      },
+      {
+        "orden": 3,
+        "tipo": "video",
+        "duracion_min": 30
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 40
+      },
+      {
+        "orden": 5,
+        "tipo": "video",
+        "duracion_min": 40
+      },
+      {
+        "orden": 6,
+        "tipo": "audio",
+        "duracion_min": 20
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Qué método se usa para los pavimentos flexibles?",
+        "respuesta": "Se emplea el método AASHTO 93, muy usado en proyectos peruanos. También se explican los criterios del manual del MTC."
+      },
+      {
+        "pregunta": "¿Sirve para pistas urbanas?",
+        "respuesta": "Sí. Los principios son los mismos. Se muestran ejemplos de calles de ciudad y de carreteras."
+      },
+      {
+        "pregunta": "¿Necesito saber de suelos?",
+        "respuesta": "Es recomendable conocer lo básico. El curso repasa el CBR y la caracterización de la subrasante."
+      }
+    ]
+  },
+  {
+    "slug": "muros-de-contencion-y-estabilidad-de-taludes",
+    "resumen": "Calcula empujes de tierra, verifica la estabilidad de muros de contención y analiza taludes con factores de seguridad para obras seguras.",
+    "descripcion": "Este curso avanzado trata dos problemas frecuentes en obras de tierra: sostener un terreno con un muro y evitar que un talud falle. Empiezas con el cálculo del empuje de tierras con las teorías de Rankine y Coulomb.\n\nRevisas los tipos de muros y verificas su estabilidad por volteo, deslizamiento y capacidad portante, para luego diseñar la estructura del muro. Después analizas la estabilidad de taludes mediante el factor de seguridad.\n\nCierras con drenaje y obras de protección, con casos de laderas, vías y excavaciones como los que se ven en obras de la selva alta.",
+    "dirigido_a": "Ingenieros civiles, geotécnicos y proyectistas que diseñan o revisan muros de contención, cortes de carretera y taludes de excavación.",
+    "requisitos": [
+      "Conocimientos de mecánica de suelos y concreto armado",
+      "Manejo de hoja de cálculo"
+    ],
+    "objetivos": [
+      "Calcular empujes de tierra con las teorías de Rankine y Coulomb",
+      "Diferenciar los tipos de muros de contención",
+      "Verificar la estabilidad por volteo, deslizamiento y capacidad portante",
+      "Diseñar estructuralmente un muro de contención",
+      "Evaluar la estabilidad de un talud mediante el factor de seguridad",
+      "Proponer obras de drenaje y protección"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 25
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 30
+      },
+      {
+        "orden": 3,
+        "tipo": "video",
+        "duracion_min": 40
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 40
+      },
+      {
+        "orden": 5,
+        "tipo": "video",
+        "duracion_min": 35
+      },
+      {
+        "orden": 6,
+        "tipo": "texto",
+        "duracion_min": 20
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Necesito saber mucho de suelos?",
+        "respuesta": "Debes conocer los conceptos básicos de resistencia y propiedades del suelo. El curso repasa lo esencial para el cálculo."
+      },
+      {
+        "pregunta": "¿Se usa algún programa de cálculo?",
+        "respuesta": "Los ejemplos se resuelven en hoja de cálculo. También se explica cómo comparar tus resultados con programas de estabilidad."
+      },
+      {
+        "pregunta": "¿Sirve para obras pequeñas?",
+        "respuesta": "Sí. Los criterios aplican a muros de viviendas y cortes de terreno, aunque un muro de gran altura necesita estudios especializados."
+      }
+    ]
+  }
+]

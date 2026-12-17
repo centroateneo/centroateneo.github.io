@@ -1,0 +1,1035 @@
+[
+  {
+    "slug": "residente-de-obras",
+    "resumen": "Aprende a dirigir una obra desde la entrega del terreno hasta la liquidación: cuaderno de obra, avance, valorizaciones y adicionales.",
+    "descripcion": "El residente es quien responde por la ejecución de la obra en campo. Debe cumplir plazos, controlar costos y calidad, y dejar todo documentado para que la entidad o el propietario pueda recibirla sin observaciones.\n\nEn este curso recorres el ciclo completo de una obra: la entrega de terreno y el replanteo, el uso correcto del cuaderno de obra, el control del avance y la calidad, y la preparación de valorizaciones mensuales con sus metrados.\n\nTambién trabajas los casos que más problemas generan en obra: adicionales, deductivos y ampliaciones de plazo, y cierras con la recepción y la liquidación. Los ejemplos se basan en obras públicas y privadas del Perú.",
+    "dirigido_a": "Ingenieros y arquitectos que van a asumir o ya ejercen la residencia de una obra, asistentes técnicos que aspiran a ese cargo y contratistas que quieren ordenar su gestión en campo.",
+    "requisitos": [
+      "Conocimientos básicos de construcción y lectura de planos.",
+      "Manejo de Excel a nivel básico."
+    ],
+    "objetivos": [
+      "Describir las responsabilidades del residente durante todo el ciclo de la obra.",
+      "Registrar anotaciones y comunicaciones en el cuaderno de obra de forma correcta.",
+      "Controlar el avance, la calidad y la seguridad con indicadores sencillos.",
+      "Elaborar valorizaciones a partir de los metrados ejecutados.",
+      "Sustentar adicionales, deductivos y ampliaciones de plazo.",
+      "Preparar la recepción y la liquidación de la obra."
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 25
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 20
+      },
+      {
+        "orden": 3,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 5,
+        "tipo": "texto",
+        "duracion_min": 30
+      },
+      {
+        "orden": 6,
+        "tipo": "audio",
+        "duracion_min": 20
+      },
+      {
+        "orden": 7,
+        "tipo": "video",
+        "duracion_min": 30
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Sirve para obras públicas y privadas?",
+        "respuesta": "Sí. El curso se centra en la gestión de obra pública, pero los controles, el cuaderno y las valorizaciones se aplican también en obras privadas."
+      },
+      {
+        "pregunta": "¿Necesito experiencia previa como residente?",
+        "respuesta": "No es obligatoria, pero ayuda haber estado en obra. El nivel es avanzado: se asume que entiendes los procesos constructivos básicos."
+      },
+      {
+        "pregunta": "¿Qué normativa se toma como base?",
+        "respuesta": "La normativa de contrataciones del Estado vigente (Ley 32069 y su reglamento) y las prácticas habituales de gestión de obra. No se citan artículos."
+      }
+    ]
+  },
+  {
+    "slug": "supervisor-de-obras-de-construccion-civil",
+    "resumen": "Conoce cómo supervisar una obra civil: revisar el expediente técnico, controlar calidad, plazo y costo, y emitir informes con sustento.",
+    "descripcion": "El supervisor o inspector protege los intereses de la entidad o del propietario durante la ejecución. Su trabajo es verificar que la obra se construya según el expediente técnico, con la calidad exigida y dentro del plazo y el presupuesto.\n\nEn este curso aprendes a revisar el expediente antes de iniciar, a hacer el control técnico y de calidad en campo, y a seguir el plazo y el costo con herramientas simples. También practicas la revisión de valorizaciones.\n\nCierras con el pronunciamiento sobre adicionales y ampliaciones de plazo, y con la redacción de informes mensuales y finales claros y sustentados.",
+    "dirigido_a": "Ingenieros civiles y arquitectos que supervisan o inspeccionan obras, profesionales que desean postular a puestos de supervisión y residentes que quieren entender la mirada del supervisor.",
+    "requisitos": [
+      "Conocimientos de construcción y lectura de planos.",
+      "Nociones de presupuestos de obra."
+    ],
+    "objetivos": [
+      "Diferenciar las funciones del supervisor y del inspector de obra.",
+      "Revisar un expediente técnico e identificar incompatibilidades.",
+      "Aplicar controles técnicos y de calidad durante la ejecución.",
+      "Contrastar el avance de obra con el cronograma y el presupuesto.",
+      "Revisar valorizaciones y emitir observaciones sustentadas.",
+      "Redactar informes mensuales y finales de supervisión."
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 25
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 3,
+        "tipo": "video",
+        "duracion_min": 20
+      },
+      {
+        "orden": 4,
+        "tipo": "texto",
+        "duracion_min": 25
+      },
+      {
+        "orden": 5,
+        "tipo": "texto",
+        "duracion_min": 30
+      },
+      {
+        "orden": 6,
+        "tipo": "audio",
+        "duracion_min": 20
+      },
+      {
+        "orden": 7,
+        "tipo": "texto",
+        "duracion_min": 30
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Cuál es la diferencia entre supervisor e inspector?",
+        "respuesta": "Depende del contrato: en general, el inspector es una persona de la entidad y el supervisor es una persona o empresa contratada. El curso explica ambos roles."
+      },
+      {
+        "pregunta": "¿Sirve si quiero supervisar obras de edificación o de carreteras?",
+        "respuesta": "Sí, es un curso general de obra civil. Para temas específicos puedes continuar con los cursos de supervisión de edificaciones y de obras viales."
+      },
+      {
+        "pregunta": "¿Se trabaja con casos reales?",
+        "respuesta": "Se usan casos modelo basados en situaciones frecuentes en obras peruanas, sin identificar proyectos ni personas."
+      }
+    ]
+  },
+  {
+    "slug": "supervisor-de-obras-de-edificaciones",
+    "resumen": "Aprende a supervisar edificaciones: concreto armado, albañilería, acabados e instalaciones, con pruebas, protocolos y conformidad de obra.",
+    "descripcion": "Una edificación reúne muchas especialidades que se ejecutan al mismo tiempo. El supervisor debe saber qué revisar en cada una y en qué momento, para detectar errores antes de que queden ocultos.\n\nEn este curso repasas las particularidades de las obras de edificación y recorres la supervisión de estructuras de concreto armado, de albañilería y acabados, y de instalaciones sanitarias y eléctricas. Se toman como referencia las normas E.060 y E.070 del Reglamento Nacional de Edificaciones.\n\nTambién aprendes a organizar pruebas y protocolos, y los pasos para dar la conformidad de obra y tramitar la declaratoria de edificación.",
+    "dirigido_a": "Ingenieros civiles, arquitectos y supervisores que controlan edificaciones de vivienda, comercio u oficinas, y residentes que quieren anticipar las observaciones de la supervisión.",
+    "requisitos": [
+      "Conocimientos básicos de procesos constructivos.",
+      "Lectura de planos de arquitectura y estructuras."
+    ],
+    "objetivos": [
+      "Identificar los puntos de control de una obra de edificación.",
+      "Verificar acero, encofrado y vaciado en estructuras de concreto armado.",
+      "Revisar la ejecución de albañilería y de acabados.",
+      "Comprobar instalaciones sanitarias y eléctricas antes de ocultarlas.",
+      "Organizar pruebas y protocolos de recepción.",
+      "Explicar los pasos de la conformidad de obra y la declaratoria de edificación."
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 3,
+        "tipo": "video",
+        "duracion_min": 20
+      },
+      {
+        "orden": 4,
+        "tipo": "texto",
+        "duracion_min": 25
+      },
+      {
+        "orden": 5,
+        "tipo": "audio",
+        "duracion_min": 15
+      },
+      {
+        "orden": 6,
+        "tipo": "texto",
+        "duracion_min": 30
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Qué normas del RNE se usan?",
+        "respuesta": "Principalmente las de concreto armado (E.060) y albañilería (E.070), además de las normas de instalaciones que correspondan."
+      },
+      {
+        "pregunta": "¿Necesito conocer algún software?",
+        "respuesta": "No. Basta con un lector de PDF y una hoja de cálculo básica para los formatos de protocolos."
+      },
+      {
+        "pregunta": "¿Sirve para obras de vivienda multifamiliar?",
+        "respuesta": "Sí. Los ejemplos incluyen viviendas multifamiliares, locales comerciales y edificios de oficinas."
+      }
+    ]
+  },
+  {
+    "slug": "supervisor-de-obras-viales",
+    "resumen": "Aprende a supervisar obras viales: movimiento de tierras, base y compactación, pavimentos, drenaje, señalización y especificaciones del MTC.",
+    "descripcion": "Una carretera o una calle pavimentada depende de que cada capa se construya y se controle bien. Un error en la compactación o en el drenaje puede arruinar un pavimento en pocos meses.\n\nEn este curso identificas los componentes de una obra vial y supervisas el movimiento de tierras, la subbase y la base con su control de compactación, y la carpeta asfáltica o el pavimento rígido. También revisas obras de arte, drenaje, señalización y seguridad vial.\n\nSe trabaja con las Especificaciones Técnicas Generales para Construcción de Carreteras (EG) del MTC [VERIFICAR versión vigente], aplicadas a ejemplos de la selva, sierra y costa.",
+    "dirigido_a": "Ingenieros civiles, supervisores e inspectores de obras de carreteras y pavimentos urbanos, y residentes que ejecutan obras viales para municipalidades o gobiernos regionales.",
+    "requisitos": [
+      "Conocimientos básicos de topografía y suelos.",
+      "Haber participado en alguna obra de movimiento de tierras o pavimentación, de preferencia."
+    ],
+    "objetivos": [
+      "Reconocer las capas y los componentes de una obra vial.",
+      "Controlar el movimiento de tierras y las explanaciones.",
+      "Verificar la compactación de subbase y base con ensayos de campo.",
+      "Supervisar la colocación de carpeta asfáltica y de pavimento rígido.",
+      "Revisar alcantarillas, cunetas y otras obras de drenaje.",
+      "Aplicar las especificaciones EG del MTC al control de obra."
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 3,
+        "tipo": "video",
+        "duracion_min": 30
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 5,
+        "tipo": "texto",
+        "duracion_min": 25
+      },
+      {
+        "orden": 6,
+        "tipo": "audio",
+        "duracion_min": 15
+      },
+      {
+        "orden": 7,
+        "tipo": "texto",
+        "duracion_min": 30
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Se usan las especificaciones del MTC?",
+        "respuesta": "Sí. Se toman las Especificaciones Técnicas Generales para Construcción (EG) como referencia para el control de las partidas viales."
+      },
+      {
+        "pregunta": "¿Sirve para pavimentos urbanos de una municipalidad?",
+        "respuesta": "Sí. Los criterios de compactación, espesores y drenaje se aplican tanto a carreteras como a calles y avenidas urbanas."
+      },
+      {
+        "pregunta": "¿Hay ejercicios de cálculo?",
+        "respuesta": "Hay ejercicios sencillos de control, como el grado de compactación y los espesores de capa. Se resuelven con hoja de cálculo."
+      }
+    ]
+  },
+  {
+    "slug": "calidad-en-obra-civil",
+    "resumen": "Aprende a implementar un sistema de calidad en obra: plan de aseguramiento, protocolos, ensayos, no conformidades y dossier de entrega.",
+    "descripcion": "La calidad en obra no se improvisa al final. Se planifica, se registra y se demuestra con documentos. Un sistema simple y bien aplicado evita retrabajos, reduce costos y facilita la recepción.\n\nEn este curso conoces cómo se aplica la ISO 9001 en construcción y elaboras un plan de aseguramiento de la calidad. Luego trabajas los protocolos y registros, los ensayos de laboratorio más frecuentes en obra y el tratamiento de no conformidades con acciones correctivas.\n\nCierras armando el dossier de calidad que se entrega junto con la obra terminada, con ejemplos de obras de edificación y de infraestructura.",
+    "dirigido_a": "Ingenieros de calidad, residentes, supervisores y asistentes técnicos que necesitan ordenar los controles de calidad de una obra y preparar la documentación de entrega.",
+    "requisitos": [
+      "Conocimientos básicos de procesos constructivos.",
+      "Manejo de Word y Excel a nivel básico."
+    ],
+    "objetivos": [
+      "Explicar cómo se aplica la ISO 9001 en una obra de construcción.",
+      "Elaborar un plan de aseguramiento de la calidad.",
+      "Diseñar protocolos y registros de control para las partidas principales.",
+      "Interpretar resultados de ensayos de concreto, suelos y otros materiales.",
+      "Gestionar no conformidades y acciones correctivas.",
+      "Armar el dossier de calidad para la entrega de la obra."
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 3,
+        "tipo": "texto",
+        "duracion_min": 25
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 20
+      },
+      {
+        "orden": 5,
+        "tipo": "audio",
+        "duracion_min": 15
+      },
+      {
+        "orden": 6,
+        "tipo": "texto",
+        "duracion_min": 30
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Debo conocer la ISO 9001 antes de empezar?",
+        "respuesta": "No. El curso explica los conceptos necesarios y los aplica directamente a la construcción."
+      },
+      {
+        "pregunta": "¿Se entregan formatos de protocolos?",
+        "respuesta": "El curso muestra modelos de protocolos y registros que puedes adaptar a tu obra."
+      },
+      {
+        "pregunta": "¿Sirve para obras pequeñas?",
+        "respuesta": "Sí. El plan y los registros se pueden simplificar según el tamaño de la obra, manteniendo los controles esenciales."
+      }
+    ]
+  },
+  {
+    "slug": "procesos-constructivos-en-edificaciones",
+    "resumen": "Conoce la secuencia de construcción de una edificación, desde el trazo hasta los acabados, con los criterios básicos de cada proceso.",
+    "descripcion": "Para dirigir, supervisar o presupuestar una obra primero hay que entender cómo se construye. Cada proceso tiene un orden, una forma de ejecutarse y errores típicos que conviene conocer.\n\nEn este curso sigues la secuencia real de una edificación: trabajos preliminares y trazo, movimiento de tierras y cimentaciones, encofrados y acero, vaciado y curado del concreto, albañilería confinada, y revoques, pisos y acabados. Cierras con la ubicación de las instalaciones dentro de esa secuencia.\n\nEl enfoque es práctico y sigue las prácticas comunes en la construcción de viviendas en el Perú.",
+    "dirigido_a": "Estudiantes de ingeniería y arquitectura, asistentes técnicos, personal administrativo de empresas constructoras y quienes se inician en obra y quieren entender la secuencia completa.",
+    "requisitos": [
+      "No se requiere experiencia previa.",
+      "Interés por la construcción de edificaciones."
+    ],
+    "objetivos": [
+      "Describir la secuencia de ejecución de una edificación.",
+      "Reconocer las actividades de trazo, excavación y cimentación.",
+      "Explicar el armado de encofrados y acero de refuerzo.",
+      "Identificar buenas prácticas de vaciado y curado del concreto.",
+      "Distinguir las etapas de la albañilería confinada y de los acabados.",
+      "Ubicar en qué momento se ejecutan las instalaciones."
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 20
+      },
+      {
+        "orden": 3,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 5,
+        "tipo": "video",
+        "duracion_min": 20
+      },
+      {
+        "orden": 6,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 7,
+        "tipo": "audio",
+        "duracion_min": 15
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Es un curso para principiantes?",
+        "respuesta": "Sí. Parte desde lo básico y no necesitas haber trabajado antes en obra."
+      },
+      {
+        "pregunta": "¿Me servirá para presupuestar o programar?",
+        "respuesta": "Sí. Entender el orden de las partidas facilita luego los metrados, los costos y el cronograma."
+      },
+      {
+        "pregunta": "¿Incluye cálculo estructural?",
+        "respuesta": "No. Explica cómo se ejecutan los procesos, no cómo se diseñan las estructuras."
+      }
+    ]
+  },
+  {
+    "slug": "elaboracion-de-expedientes-tecnicos-de-obra",
+    "resumen": "Aprende a elaborar un expediente técnico completo: memoria, especificaciones, metrados, presupuesto, costos unitarios, cronograma y planos.",
+    "descripcion": "El expediente técnico es la base de toda obra pública: define qué se va a construir, cuánto costará y en cuánto tiempo. Si tiene errores o vacíos, aparecen adicionales, retrasos y controversias.\n\nEn este curso revisas la estructura y el contenido mínimo del expediente y elaboras sus partes: memoria descriptiva y estudios básicos, especificaciones técnicas, metrados y presupuesto, análisis de costos unitarios con fórmula polinómica, cronograma y planos.\n\nTambién aprendes a revisar un expediente antes de su aprobación, con una lista de verificación para detectar incompatibilidades entre documentos.",
+    "dirigido_a": "Ingenieros y arquitectos proyectistas, consultores de obra, personal de oficinas técnicas de municipalidades y gobiernos regionales, y evaluadores de expedientes.",
+    "requisitos": [
+      "Conocimientos de metrados y presupuestos.",
+      "Lectura de planos de arquitectura y estructuras."
+    ],
+    "objetivos": [
+      "Reconocer el contenido mínimo de un expediente técnico de obra.",
+      "Redactar una memoria descriptiva coherente con los estudios básicos.",
+      "Elaborar especificaciones técnicas por partida.",
+      "Calcular metrados y armar el presupuesto de obra.",
+      "Estructurar análisis de costos unitarios y la fórmula polinómica.",
+      "Revisar un expediente antes de su aprobación."
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 25
+      },
+      {
+        "orden": 2,
+        "tipo": "texto",
+        "duracion_min": 25
+      },
+      {
+        "orden": 3,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 30
+      },
+      {
+        "orden": 5,
+        "tipo": "video",
+        "duracion_min": 35
+      },
+      {
+        "orden": 6,
+        "tipo": "texto",
+        "duracion_min": 30
+      },
+      {
+        "orden": 7,
+        "tipo": "audio",
+        "duracion_min": 20
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Se necesita un software específico?",
+        "respuesta": "Se trabaja con hojas de cálculo y se mencionan programas de costos y de dibujo. Puedes aplicarlo con el software que ya uses."
+      },
+      {
+        "pregunta": "¿Sirve para expedientes de entidades públicas?",
+        "respuesta": "Sí. El contenido sigue lo que suelen exigir las entidades públicas peruanas para aprobar un expediente técnico."
+      },
+      {
+        "pregunta": "¿Incluye diseño de estructuras o instalaciones?",
+        "respuesta": "No. Se enfoca en integrar y documentar el expediente, no en el diseño de cada especialidad."
+      }
+    ]
+  },
+  {
+    "slug": "elaboracion-de-fichas-tecnicas-invierte-pe",
+    "resumen": "Aprende a preparar fichas técnicas para proyectos de inversión en Invierte.pe: diagnóstico, costos, evaluación social y registro.",
+    "descripcion": "Los proyectos de inversión pública deben pasar por un ciclo de formulación y evaluación antes de ejecutarse. Para proyectos de menor complejidad, esa evaluación se presenta en una ficha técnica.\n\nEn este curso conoces el ciclo de inversión de Invierte.pe y los tipos de fichas técnicas, y elaboras sus secciones: diagnóstico y planteamiento del proyecto, costos de inversión y de operación, evaluación social y sostenibilidad.\n\nCierras con el registro en el Banco de Inversiones. Los formatos y parámetros cambian con el tiempo, por lo que se indica dónde consultar la versión vigente del Ministerio de Economía y Finanzas.",
+    "dirigido_a": "Formuladores y evaluadores de proyectos, personal de oficinas de programación multianual de inversiones (OPMI) y unidades formuladoras de municipalidades y gobiernos regionales.",
+    "requisitos": [
+      "Conocimientos básicos de proyectos de inversión o presupuestos.",
+      "Manejo de Excel a nivel intermedio."
+    ],
+    "objetivos": [
+      "Explicar las fases del ciclo de inversión de Invierte.pe.",
+      "Distinguir qué tipo de ficha técnica corresponde a cada proyecto.",
+      "Elaborar el diagnóstico y el planteamiento del proyecto.",
+      "Calcular los costos de inversión y de operación y mantenimiento.",
+      "Interpretar la evaluación social y la sostenibilidad del proyecto.",
+      "Registrar la ficha en el Banco de Inversiones."
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 25
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 3,
+        "tipo": "video",
+        "duracion_min": 30
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 5,
+        "tipo": "texto",
+        "duracion_min": 30
+      },
+      {
+        "orden": 6,
+        "tipo": "video",
+        "duracion_min": 20
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Se actualizan los formatos del curso?",
+        "respuesta": "Los formatos y parámetros los define el Ministerio de Economía y Finanzas. El curso enseña la lógica y te indica cómo verificar la versión vigente."
+      },
+      {
+        "pregunta": "¿Sirve para el puesto de formulador?",
+        "respuesta": "Sí, cubre las tareas habituales de un formulador de proyectos en una unidad formuladora."
+      },
+      {
+        "pregunta": "¿Incluye el uso del aplicativo del Banco de Inversiones?",
+        "respuesta": "Se explica el proceso de registro paso a paso, de manera general."
+      }
+    ]
+  },
+  {
+    "slug": "metrados-para-edificaciones",
+    "resumen": "Aprende a calcular metrados de edificaciones según la norma técnica: movimiento de tierras, concreto, acero, arquitectura e instalaciones en Excel.",
+    "descripcion": "El metrado es la base del presupuesto: si está mal calculado, el costo y el plazo también lo estarán. Un buen metrado es ordenado, trazable y sigue un criterio común.\n\nEn este curso aprendes el criterio de la norma técnica de metrados para obras de edificación y calculas metrados de obras provisionales, movimiento de tierras, concreto, encofrado, acero, arquitectura e instalaciones, a partir de planos reales.\n\nTerminas armando planillas de metrados en Excel con fórmulas claras, para que cualquier revisor pueda seguir tu cálculo y verificarlo.",
+    "dirigido_a": "Estudiantes y egresados de ingeniería civil y arquitectura, asistentes de presupuestos, residentes y técnicos que quieren calcular metrados con orden y rapidez.",
+    "requisitos": [
+      "Lectura básica de planos.",
+      "Manejo de Excel a nivel básico."
+    ],
+    "objetivos": [
+      "Aplicar los criterios de la norma técnica de metrados.",
+      "Calcular metrados de obras provisionales y de movimiento de tierras.",
+      "Calcular metrados de concreto, encofrado y acero.",
+      "Metrar partidas de arquitectura como muros, pisos y revestimientos.",
+      "Metrar instalaciones sanitarias y eléctricas.",
+      "Armar planillas de metrados en Excel."
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 3,
+        "tipo": "video",
+        "duracion_min": 30
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 5,
+        "tipo": "texto",
+        "duracion_min": 25
+      },
+      {
+        "orden": 6,
+        "tipo": "video",
+        "duracion_min": 30
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Es necesario saber presupuestos?",
+        "respuesta": "No. Este curso es previo y te prepara para elaborar presupuestos después."
+      },
+      {
+        "pregunta": "¿Se trabaja con planos de ejemplo?",
+        "respuesta": "Sí. Se usan planos de una vivienda y se explican los cálculos paso a paso."
+      },
+      {
+        "pregunta": "¿Qué hoja de cálculo se necesita?",
+        "respuesta": "Cualquier hoja de cálculo que maneje fórmulas básicas. Los ejemplos se muestran en Excel."
+      }
+    ]
+  },
+  {
+    "slug": "costos-y-presupuestos-con-s10",
+    "resumen": "Aprende a armar presupuestos de obra con S10: costos unitarios, partidas, insumos, gastos generales, utilidad, fórmula polinómica y reportes.",
+    "descripcion": "Un presupuesto confiable depende de una buena estructura y de costos unitarios bien sustentados. Un software como S10 ahorra tiempo, siempre que entiendas la lógica detrás de cada cálculo.\n\nEn este curso repasas la estructura de un presupuesto de obra y el análisis de costos unitarios. Luego configuras un proyecto en S10, cargas partidas, insumos y rendimientos, y calculas gastos generales y utilidad.\n\nCierras con la fórmula polinómica y los reportes que suelen pedir las entidades y los clientes, usando un ejemplo de edificación.",
+    "dirigido_a": "Ingenieros, arquitectos y técnicos de oficinas de presupuestos, residentes y estimadores que quieren manejar S10 con criterio y ordenar sus costos.",
+    "requisitos": [
+      "Conocimientos básicos de metrados.",
+      "Tener instalado S10 o una versión de prueba."
+    ],
+    "objetivos": [
+      "Describir la estructura de un presupuesto de obra.",
+      "Analizar costos unitarios con mano de obra, materiales y equipos.",
+      "Configurar un proyecto en S10.",
+      "Registrar partidas, insumos y rendimientos.",
+      "Calcular gastos generales y utilidad.",
+      "Generar la fórmula polinómica y los reportes del presupuesto."
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 3,
+        "tipo": "video",
+        "duracion_min": 30
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 30
+      },
+      {
+        "orden": 5,
+        "tipo": "texto",
+        "duracion_min": 25
+      },
+      {
+        "orden": 6,
+        "tipo": "video",
+        "duracion_min": 30
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Debo tener S10 instalado?",
+        "respuesta": "Sí, para practicar. Puedes usar una versión de prueba o la que tengas licenciada."
+      },
+      {
+        "pregunta": "¿Hace falta saber de costos antes?",
+        "respuesta": "Conviene tener nociones de metrados. El curso explica el resto desde la estructura del presupuesto."
+      },
+      {
+        "pregunta": "¿Sirve para otros programas de costos?",
+        "respuesta": "Sí. La lógica de partidas, insumos y costos unitarios es la misma, aunque los menús cambien."
+      }
+    ]
+  },
+  {
+    "slug": "programacion-de-obras-con-ms-project",
+    "resumen": "Aprende a programar una obra con MS Project: EDT, tareas, ruta crítica, recursos, línea base, seguimiento y curva S de avance.",
+    "descripcion": "Una obra sin programación realista termina con retrasos y sobrecostos. MS Project es una herramienta muy usada para planificar, pero solo ayuda si las tareas y sus dependencias están bien definidas.\n\nEn este curso partes de la planificación y la estructura de desglose del trabajo (EDT). Luego cargas tareas, duraciones y dependencias, calculas la ruta crítica y asignas recursos.\n\nTambién fijas la línea base, haces el seguimiento del avance real y generas la curva S y los reportes, con un ejemplo de obra de edificación.",
+    "dirigido_a": "Residentes, planificadores, asistentes de obra, supervisores y estudiantes que necesitan preparar y controlar el cronograma de una obra.",
+    "requisitos": [
+      "Conocer el presupuesto y las partidas de una obra.",
+      "Tener instalado MS Project, de preferencia."
+    ],
+    "objetivos": [
+      "Elaborar una EDT para una obra de construcción.",
+      "Registrar tareas, duraciones y dependencias.",
+      "Identificar la ruta crítica y las holguras.",
+      "Asignar recursos y revisar su nivelación.",
+      "Establecer la línea base y registrar el avance real.",
+      "Generar la curva S y reportes de seguimiento."
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 30
+      },
+      {
+        "orden": 3,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 5,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 6,
+        "tipo": "video",
+        "duracion_min": 30
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Es necesario tener MS Project?",
+        "respuesta": "Sí, para practicar los ejercicios. Puedes usar una versión de prueba."
+      },
+      {
+        "pregunta": "¿Sirve si ya uso Excel para cronogramas?",
+        "respuesta": "Sí. Aprenderás a calcular ruta crítica y a hacer seguimiento con más control que en una hoja de cálculo."
+      },
+      {
+        "pregunta": "¿Se programa una obra completa?",
+        "respuesta": "Se desarrolla un caso de edificación de tamaño moderado, para que puedas replicar el método."
+      }
+    ]
+  },
+  {
+    "slug": "valorizaciones-y-liquidacion-de-obras",
+    "resumen": "Aprende a calcular valorizaciones, reajustes, adelantos y penalidades, y a preparar la liquidación del contrato de obra con casos prácticos.",
+    "descripcion": "Las valorizaciones y la liquidación son los momentos donde se define cuánto se paga realmente por una obra. Un error de cálculo puede generar pagos indebidos, observaciones o controversias.\n\nEn este curso distingues los tipos de valorización, calculas reajustes con fórmula polinómica e índices del INEI, y aplicas adelantos y sus amortizaciones. También calculas penalidades y preparas la liquidación del contrato de obra.\n\nTodo se refuerza con casos prácticos resueltos en Excel. Para contratos del Estado se toma como marco la Ley 32069 y su reglamento, sin citar artículos.",
+    "dirigido_a": "Residentes, supervisores, administradores de contrato, contratistas y personal de áreas de obras que preparan o revisan valorizaciones y liquidaciones.",
+    "requisitos": [
+      "Conocimientos de metrados y presupuestos de obra.",
+      "Manejo de Excel a nivel intermedio."
+    ],
+    "objetivos": [
+      "Diferenciar los tipos de valorización de una obra.",
+      "Calcular reajustes con la fórmula polinómica y los índices del INEI.",
+      "Aplicar adelantos y sus amortizaciones.",
+      "Calcular penalidades según el contrato.",
+      "Estructurar la liquidación del contrato de obra.",
+      "Resolver casos de valorización y liquidación en Excel."
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 30
+      },
+      {
+        "orden": 3,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 20
+      },
+      {
+        "orden": 5,
+        "tipo": "texto",
+        "duracion_min": 30
+      },
+      {
+        "orden": 6,
+        "tipo": "video",
+        "duracion_min": 35
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Se usan los índices del INEI?",
+        "respuesta": "Sí. Se explica de dónde se obtienen y cómo se aplican en la fórmula polinómica."
+      },
+      {
+        "pregunta": "¿Sirve para contratistas privados?",
+        "respuesta": "Sí. Los cálculos se aplican igual; solo cambian las reglas que fije el contrato."
+      },
+      {
+        "pregunta": "¿En qué normativa se basa?",
+        "respuesta": "En la normativa de contrataciones del Estado vigente (Ley 32069 y su reglamento) y en prácticas habituales de obra."
+      }
+    ]
+  },
+  {
+    "slug": "lean-construction-y-last-planner",
+    "resumen": "Conoce los principios de Lean Construction y aplica Last Planner para reducir pérdidas, planificar mejor y medir el porcentaje de plan cumplido.",
+    "descripcion": "En muchas obras se pierde tiempo esperando materiales, repitiendo trabajos o corrigiendo errores. Lean Construction propone ver esas pérdidas y reducirlas con una planificación más colaborativa.\n\nEn este curso conoces los principios del enfoque Lean y aprendes a identificar las pérdidas más frecuentes en la construcción. Luego aplicas el sistema Last Planner: planificación intermedia, análisis de restricciones y compromisos semanales.\n\nCierras midiendo el porcentaje de plan cumplido (PPC) y usando sus resultados para mejorar. Los ejemplos corresponden a obras de edificación.",
+    "dirigido_a": "Residentes, ingenieros de planificación, capataces y supervisores que quieren mejorar el cumplimiento del programa de obra y reducir retrasos y retrabajos.",
+    "requisitos": [
+      "Conocimientos básicos de programación de obras.",
+      "Experiencia o contacto con la ejecución de obras."
+    ],
+    "objetivos": [
+      "Explicar los principios del Lean Construction.",
+      "Identificar pérdidas de tiempo, materiales y mano de obra.",
+      "Aplicar los niveles del sistema Last Planner.",
+      "Realizar un análisis de restricciones en obra.",
+      "Calcular el porcentaje de plan cumplido (PPC).",
+      "Proponer mejoras a partir de las causas de incumplimiento."
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 3,
+        "tipo": "video",
+        "duracion_min": 30
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 30
+      },
+      {
+        "orden": 5,
+        "tipo": "texto",
+        "duracion_min": 25
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Es necesario usar un software?",
+        "respuesta": "No. Se puede aplicar con hojas de cálculo y reuniones semanales de planificación."
+      },
+      {
+        "pregunta": "¿Sirve para obras pequeñas?",
+        "respuesta": "Sí. Se adapta al tamaño de la obra, aunque el beneficio es mayor cuando hay varias cuadrillas."
+      },
+      {
+        "pregunta": "¿Reemplaza al cronograma de MS Project?",
+        "respuesta": "No. Lo complementa: el cronograma general fija la ruta y Last Planner organiza el trabajo semanal."
+      }
+    ]
+  },
+  {
+    "slug": "obras-por-administracion-directa",
+    "resumen": "Aprende a ejecutar obras por administración directa: requisitos, organización, abastecimiento, control financiero, rendiciones y liquidación.",
+    "descripcion": "Muchas entidades ejecutan obras con su propio personal y equipo, sin contratar a una empresa. Esta modalidad exige una organización sólida y un control financiero estricto.\n\nEn este curso revisas los requisitos para ejecutar una obra por administración directa y la forma de organizar el equipo. Luego trabajas los requerimientos y el abastecimiento de materiales y servicios, y el control financiero con sus rendiciones.\n\nCierras con los informes de avance y la liquidación técnico-financiera. El marco normativo cambia con el tiempo, por lo que se indica dónde consultar las disposiciones vigentes de la Contraloría General de la República.",
+    "dirigido_a": "Personal de municipalidades y gobiernos regionales, residentes, administradores y responsables de abastecimiento y liquidaciones de obras por administración directa.",
+    "requisitos": [
+      "Conocimientos básicos de gestión de obras públicas.",
+      "Manejo de Excel a nivel básico."
+    ],
+    "objetivos": [
+      "Reconocer los requisitos para ejecutar una obra por administración directa.",
+      "Organizar el equipo y las funciones de la obra.",
+      "Elaborar requerimientos y controlar el abastecimiento.",
+      "Registrar y sustentar el control financiero y las rendiciones.",
+      "Preparar los informes de avance de la obra.",
+      "Estructurar la liquidación técnico-financiera."
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 3,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 30
+      },
+      {
+        "orden": 5,
+        "tipo": "texto",
+        "duracion_min": 30
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Se citan las directivas de la Contraloría?",
+        "respuesta": "Se explica el sentido de las disposiciones y dónde consultar la versión vigente. No se citan artículos."
+      },
+      {
+        "pregunta": "¿Sirve para obras de municipalidades pequeñas?",
+        "respuesta": "Sí. Los ejemplos están pensados para municipalidades distritales y provinciales."
+      },
+      {
+        "pregunta": "¿Incluye formatos?",
+        "respuesta": "Se muestran modelos de requerimientos, rendiciones e informes que puedes adaptar."
+      }
+    ]
+  },
+  {
+    "slug": "instalaciones-sanitarias-en-edificaciones",
+    "resumen": "Aprende a diseñar y revisar instalaciones sanitarias de edificaciones con la norma IS.010: dotaciones, redes, desagüe, cisterna y bombeo.",
+    "descripcion": "Las instalaciones sanitarias deben funcionar bien desde el primer día. Un cálculo incorrecto de demanda o una pendiente mal ejecutada genera fallas costosas que aparecen cuando la obra ya está terminada.\n\nEn este curso estudias la norma IS.010 del Reglamento Nacional de Edificaciones y calculas dotaciones y demanda. Luego dimensionas redes de agua fría y caliente, y sistemas de desagüe y ventilación.\n\nTambién calculas la cisterna, el tanque elevado y los equipos de bombeo, y aprendes a leer y elaborar planos e isométricos de una vivienda o edificio.",
+    "dirigido_a": "Ingenieros civiles y sanitarios, arquitectos, proyectistas, supervisores y técnicos instaladores que diseñan o revisan redes sanitarias de edificaciones.",
+    "requisitos": [
+      "Conocimientos de hidráulica básica.",
+      "Lectura de planos de arquitectura."
+    ],
+    "objetivos": [
+      "Interpretar los requisitos de la norma IS.010 del RNE.",
+      "Calcular dotaciones diarias y demanda de agua.",
+      "Dimensionar redes de agua fría y caliente.",
+      "Diseñar sistemas de desagüe y ventilación.",
+      "Calcular cisterna, tanque elevado y equipo de bombeo.",
+      "Elaborar planos e isométricos de instalaciones sanitarias."
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 30
+      },
+      {
+        "orden": 3,
+        "tipo": "video",
+        "duracion_min": 30
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 30
+      },
+      {
+        "orden": 5,
+        "tipo": "video",
+        "duracion_min": 30
+      },
+      {
+        "orden": 6,
+        "tipo": "texto",
+        "duracion_min": 30
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Se usa la norma IS.010?",
+        "respuesta": "Sí. Es la base del curso: las dotaciones, los diámetros y las pendientes se calculan según esta norma del RNE."
+      },
+      {
+        "pregunta": "¿Necesito saber AutoCAD?",
+        "respuesta": "No es obligatorio. Los planos se leen y se interpretan; el dibujo puede hacerse con el programa que prefieras."
+      },
+      {
+        "pregunta": "¿Sirve para supervisar obras?",
+        "respuesta": "Sí. Te ayuda a revisar si lo construido coincide con el diseño y con la norma."
+      }
+    ]
+  },
+  {
+    "slug": "maestro-de-obra-lectura-de-planos-y-control-de-cuadrillas",
+    "resumen": "Aprende a leer planos, trazar y nivelar, calcular rendimientos y organizar tus cuadrillas para controlar materiales, tiempos y desperdicios.",
+    "descripcion": "Un maestro de obra con buen manejo de planos y de personal evita errores, retrasos y pérdidas de material. Lo que sabes por experiencia gana valor cuando lo apoyas con método.\n\nEn este curso aprendes a leer planos de arquitectura y estructuras, y a hacer trazos, niveles y escuadras con precisión. Luego calculas rendimientos de mano de obra y organizas cuadrillas según la tarea.\n\nCierras con el control de materiales y desperdicios, usando ejemplos de obras de vivienda. El lenguaje es sencillo y los ejercicios, prácticos.",
+    "dirigido_a": "Maestros de obra, capataces, operarios con experiencia que quieren asumir más responsabilidad y asistentes de obra que se inician en el control de cuadrillas.",
+    "requisitos": [
+      "Experiencia básica en obra, de preferencia.",
+      "Saber leer y hacer operaciones aritméticas simples."
+    ],
+    "objetivos": [
+      "Leer planos de arquitectura y estructuras de una vivienda.",
+      "Realizar el trazo, la nivelación y el control de escuadras.",
+      "Calcular rendimientos de mano de obra por partida.",
+      "Organizar cuadrillas según las tareas del día.",
+      "Controlar el uso de materiales y reducir desperdicios."
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 3,
+        "tipo": "video",
+        "duracion_min": 30
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 5,
+        "tipo": "texto",
+        "duracion_min": 20
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Se necesitan estudios previos?",
+        "respuesta": "No. El curso está pensado para quienes aprendieron en obra y quieren ordenar y reforzar sus conocimientos."
+      },
+      {
+        "pregunta": "¿Se usan fórmulas complicadas?",
+        "respuesta": "No. Los cálculos son sencillos y se explican con ejemplos de obra."
+      },
+      {
+        "pregunta": "¿Sirve para ser capataz o encargado de obra?",
+        "respuesta": "Sí. Cubre las tareas básicas de ese puesto: leer planos, organizar el personal y controlar materiales."
+      }
+    ]
+  }
+]

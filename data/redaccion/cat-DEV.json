@@ -1,0 +1,387 @@
+[
+  {
+    "slug": "fundamentos-de-programacion-con-python",
+    "resumen": "Aprende a programar en Python desde cero: variables, decisiones, bucles y funciones, hasta armar una calculadora de presupuestos para tu trabajo.",
+    "descripcion": "Python es uno de los lenguajes más usados para automatizar tareas, analizar datos y crear herramientas propias. En este curso das tus primeros pasos sin necesidad de experiencia previa en programación.\n\nPartes de la instalación y tu primer programa, y avanzas por variables, condicionales, bucles, funciones, listas y diccionarios. Cada tema se practica con ejemplos cercanos al trabajo diario, como metrados, costos y listas de materiales.\n\nAl final integras todo en un proyecto: una calculadora de presupuestos que puedes adaptar a tus propias necesidades.",
+    "dirigido_a": "Estudiantes, ingenieros, administradores y personas sin experiencia que quieren aprender a programar para resolver tareas con su computadora.",
+    "requisitos": [
+      "Computadora con Windows, macOS o Linux y conexión a internet",
+      "Manejo básico de archivos y carpetas",
+      "No se requiere experiencia previa en programación"
+    ],
+    "objetivos": [
+      "Instalar Python y ejecutar tus primeros programas",
+      "Utilizar variables, tipos de datos y operadores en cálculos sencillos",
+      "Aplicar condicionales y bucles para controlar el flujo de un programa",
+      "Crear funciones reutilizables que ordenen tu código",
+      "Manejar listas y diccionarios para guardar información",
+      "Desarrollar una calculadora de presupuestos como proyecto final"
+    ],
+    "clases": [
+      {"orden": 1, "tipo": "video", "duracion_min": 25},
+      {"orden": 2, "tipo": "texto", "duracion_min": 25},
+      {"orden": 3, "tipo": "video", "duracion_min": 20},
+      {"orden": 4, "tipo": "video", "duracion_min": 25},
+      {"orden": 5, "tipo": "texto", "duracion_min": 30},
+      {"orden": 6, "tipo": "texto", "duracion_min": 30},
+      {"orden": 7, "tipo": "video", "duracion_min": 40}
+    ],
+    "faqs": [
+      {"pregunta": "¿Necesito saber programar antes de empezar?", "respuesta": "No. El curso parte de cero y explica cada concepto con ejemplos sencillos antes de pasar al siguiente."},
+      {"pregunta": "¿Qué programas debo instalar?", "respuesta": "Solo Python y un editor de código gratuito, como Visual Studio Code. En la primera clase se explica cómo instalarlos."},
+      {"pregunta": "¿Me sirve si no trabajo en tecnología?", "respuesta": "Sí. Lo aprendido se aplica a cualquier área donde haya cálculos, listas o tareas repetitivas, como presupuestos, inventarios o reportes."}
+    ]
+  },
+  {
+    "slug": "python-para-ingenieros-automatizacion-y-datos",
+    "resumen": "Usa Python para leer Excel, limpiar datos, graficar y generar reportes en Word y PDF, y automatiza tareas repetitivas de tu obra o proyecto.",
+    "descripcion": "Muchos profesionales pasan horas copiando datos entre hojas de cálculo y armando reportes a mano. Con Python puedes dejar esas tareas en manos de un script y dedicar tu tiempo al análisis.\n\nEn este curso trabajas con pandas para leer y limpiar archivos de Excel, con matplotlib para graficar resultados y con librerías que generan documentos en Word y PDF. También aprendes a programar tareas repetitivas, como renombrar archivos o consolidar planillas.\n\nTodo se aplica a un caso real: un reporte automático de avance de obra que se genera con los datos de tu propio cronograma.",
+    "dirigido_a": "Ingenieros, arquitectos, supervisores y analistas que manejan mucha información en Excel y quieren automatizar sus reportes con Python.",
+    "requisitos": [
+      "Conocimientos básicos de Python: variables, bucles y funciones",
+      "Manejo de Excel a nivel usuario",
+      "Python instalado en tu computadora"
+    ],
+    "objetivos": [
+      "Leer y escribir archivos de Excel con pandas",
+      "Limpiar y analizar conjuntos de datos con errores o vacíos",
+      "Elaborar gráficos claros con matplotlib",
+      "Generar reportes automáticos en Word y PDF",
+      "Programar scripts que automaticen tareas repetitivas",
+      "Desarrollar un reporte automático de avance de obra"
+    ],
+    "clases": [
+      {"orden": 1, "tipo": "video", "duracion_min": 30},
+      {"orden": 2, "tipo": "texto", "duracion_min": 30},
+      {"orden": 3, "tipo": "video", "duracion_min": 25},
+      {"orden": 4, "tipo": "video", "duracion_min": 30},
+      {"orden": 5, "tipo": "texto", "duracion_min": 25},
+      {"orden": 6, "tipo": "video", "duracion_min": 40}
+    ],
+    "faqs": [
+      {"pregunta": "¿Qué nivel de Python necesito?", "respuesta": "Debes manejar lo básico: variables, condicionales, bucles y funciones. Si recién empiezas, te conviene llevar antes Fundamentos de Programación con Python."},
+      {"pregunta": "¿Reemplaza a Excel?", "respuesta": "No. Python complementa a Excel: lo usas para leer, procesar y reportar grandes volúmenes de datos sin repetir pasos manuales."},
+      {"pregunta": "¿Sirve para reportes de obra o de otras áreas?", "respuesta": "Sí. El proyecto final usa un caso de avance de obra, pero la técnica se adapta a reportes de ventas, almacén, calidad o cualquier tabla de datos."}
+    ]
+  },
+  {
+    "slug": "programacion-orientada-a-objetos-con-c",
+    "resumen": "Domina clases, herencia, polimorfismo e interfaces en C# y aplícalos en un sistema de inventario con colecciones y LINQ.",
+    "descripcion": "La programación orientada a objetos es la base de gran parte del software empresarial. C# es uno de los lenguajes más usados para aplicarla en sistemas de gestión, aplicaciones de escritorio y servicios web.\n\nEn este curso aprendes a modelar problemas con clases y objetos, proteger los datos con encapsulamiento y reutilizar código mediante herencia. Luego trabajas con polimorfismo e interfaces para que tus programas sean flexibles, y con colecciones y LINQ para consultar información de forma clara.\n\nCierras con un proyecto práctico: un sistema de inventario que integra todos los conceptos.",
+    "dirigido_a": "Estudiantes y desarrolladores que ya conocen lo básico de programación y quieren estructurar mejor sus programas con orientación a objetos en C#.",
+    "requisitos": [
+      "Conocer lógica de programación: variables, condicionales y bucles",
+      "Computadora con Visual Studio Community o .NET SDK instalado",
+      "Haber programado alguna vez en cualquier lenguaje"
+    ],
+    "objetivos": [
+      "Modelar problemas reales con clases y objetos",
+      "Aplicar encapsulamiento y propiedades para proteger los datos",
+      "Utilizar herencia para reutilizar comportamiento entre clases",
+      "Implementar polimorfismo e interfaces en tus programas",
+      "Consultar colecciones de datos con LINQ",
+      "Desarrollar un sistema de inventario orientado a objetos"
+    ],
+    "clases": [
+      {"orden": 1, "tipo": "video", "duracion_min": 30},
+      {"orden": 2, "tipo": "texto", "duracion_min": 25},
+      {"orden": 3, "tipo": "video", "duracion_min": 30},
+      {"orden": 4, "tipo": "video", "duracion_min": 30},
+      {"orden": 5, "tipo": "texto", "duracion_min": 30},
+      {"orden": 6, "tipo": "video", "duracion_min": 40}
+    ],
+    "faqs": [
+      {"pregunta": "¿Necesito haber programado en C# antes?", "respuesta": "No es indispensable, pero sí debes conocer lógica de programación en cualquier lenguaje. Las clases se explican desde cero con la sintaxis de C#."},
+      {"pregunta": "¿Qué herramientas necesito?", "respuesta": "Visual Studio Community o el SDK de .NET con un editor como Visual Studio Code. Ambos son gratuitos."},
+      {"pregunta": "¿Sirve para otros lenguajes?", "respuesta": "Sí. Los conceptos de clases, herencia y polimorfismo son los mismos en Java, Python y otros lenguajes; solo cambia la sintaxis."}
+    ]
+  },
+  {
+    "slug": "desarrollo-web-html-css-y-javascript",
+    "resumen": "Construye páginas web desde cero con HTML, CSS y JavaScript, con diseño adaptable a celulares, y publica una página de presentación profesional.",
+    "descripcion": "Toda página web se apoya en tres tecnologías: HTML para la estructura, CSS para el diseño y JavaScript para la interacción. Entenderlas te permite crear sitios propios y comprender cómo funciona lo que ves en el navegador.\n\nEmpiezas con cómo funciona la web y escribes HTML semántico. Luego das estilo con CSS, usando Flexbox y Grid para lograr diseños que se adaptan a celulares, tabletas y computadoras. Después incorporas JavaScript para responder a acciones del usuario mediante el DOM y los eventos.\n\nAl final armas una página de presentación profesional para ti, tu negocio o tu trabajo.",
+    "dirigido_a": "Personas sin experiencia en desarrollo web, estudiantes y profesionales que quieren crear su propia página o iniciarse como desarrolladores frontend.",
+    "requisitos": [
+      "Computadora con navegador actualizado y conexión a internet",
+      "Manejo básico de archivos y carpetas",
+      "No se requiere experiencia previa en programación"
+    ],
+    "objetivos": [
+      "Explicar cómo funciona la web, desde el navegador hasta el servidor",
+      "Escribir HTML semántico para estructurar el contenido",
+      "Aplicar estilos con CSS, Flexbox y Grid",
+      "Crear diseños adaptables a distintos tamaños de pantalla",
+      "Programar interacciones con JavaScript, el DOM y eventos",
+      "Publicar una página de presentación profesional"
+    ],
+    "clases": [
+      {"orden": 1, "tipo": "texto", "duracion_min": 20},
+      {"orden": 2, "tipo": "video", "duracion_min": 30},
+      {"orden": 3, "tipo": "video", "duracion_min": 35},
+      {"orden": 4, "tipo": "video", "duracion_min": 35},
+      {"orden": 5, "tipo": "texto", "duracion_min": 30},
+      {"orden": 6, "tipo": "video", "duracion_min": 35},
+      {"orden": 7, "tipo": "video", "duracion_min": 45}
+    ],
+    "faqs": [
+      {"pregunta": "¿Necesito saber programar para llevarlo?", "respuesta": "No. HTML y CSS no son lenguajes de programación y JavaScript se enseña desde sus bases, paso a paso."},
+      {"pregunta": "¿Qué programas necesito?", "respuesta": "Un navegador moderno y un editor de código gratuito como Visual Studio Code. No hay que instalar nada más."},
+      {"pregunta": "¿Con esto puedo crear mi propia página?", "respuesta": "Sí. El proyecto final es una página de presentación completa y adaptable a celulares, que puedes publicar de forma gratuita."}
+    ]
+  },
+  {
+    "slug": "javascript-moderno",
+    "resumen": "Actualiza tu JavaScript con la sintaxis ES6+, trabaja con código asíncrono, consume APIs con fetch y organiza tu proyecto en módulos.",
+    "descripcion": "JavaScript ha cambiado mucho en los últimos años. La sintaxis moderna hace el código más corto, claro y fácil de mantener, y es la base de herramientas como React, Node.js y la mayoría de aplicaciones web actuales.\n\nEn este curso repasas la sintaxis ES6+, profundizas en arreglos y objetos, y aprendes a manejar operaciones asíncronas con promesas y async/await. Después consumes APIs reales con fetch y organizas tu código en módulos.\n\nEl proyecto final es una app del clima que consulta datos de un servicio externo y los muestra al usuario.",
+    "dirigido_a": "Personas que ya escriben JavaScript básico y quieren dar el salto a un código moderno, listo para usar con frameworks y trabajar con APIs.",
+    "requisitos": [
+      "Conocer JavaScript básico: variables, funciones y condicionales",
+      "Saber lo esencial de HTML",
+      "Editor de código y navegador actualizado"
+    ],
+    "objetivos": [
+      "Utilizar la sintaxis ES6+ en tus programas",
+      "Manipular arreglos y objetos con métodos modernos",
+      "Aplicar promesas y async/await en operaciones asíncronas",
+      "Consumir APIs externas con fetch",
+      "Organizar el código en módulos reutilizables",
+      "Desarrollar una app del clima conectada a una API"
+    ],
+    "clases": [
+      {"orden": 1, "tipo": "texto", "duracion_min": 25},
+      {"orden": 2, "tipo": "video", "duracion_min": 30},
+      {"orden": 3, "tipo": "video", "duracion_min": 35},
+      {"orden": 4, "tipo": "video", "duracion_min": 30},
+      {"orden": 5, "tipo": "texto", "duracion_min": 20},
+      {"orden": 6, "tipo": "video", "duracion_min": 40}
+    ],
+    "faqs": [
+      {"pregunta": "¿Qué nivel previo de JavaScript necesito?", "respuesta": "Debes manejar variables, funciones, condicionales y bucles. Si recién empiezas, lleva primero Desarrollo Web: HTML, CSS y JavaScript."},
+      {"pregunta": "¿Qué es una API y necesito pagar por usarla?", "respuesta": "Es un servicio que entrega datos a tu programa. En el proyecto usas una API con plan gratuito, así que no necesitas pagar."},
+      {"pregunta": "¿Me prepara para aprender React?", "respuesta": "Sí. La sintaxis moderna, los módulos y el manejo asíncrono son requisitos habituales para aprender React y otros frameworks."}
+    ]
+  },
+  {
+    "slug": "desarrollo-frontend-con-react",
+    "resumen": "Crea interfaces web con React: componentes, estado, hooks, formularios y rutas, y consume APIs en un tablero de tareas funcional.",
+    "descripcion": "React es una de las bibliotecas más usadas para construir interfaces web. Divide la pantalla en componentes reutilizables y actualiza lo que ve el usuario cuando cambian los datos.\n\nEn este curso aprendes a escribir componentes con JSX, pasar información con props, manejar el estado y aplicar los hooks esenciales. Luego construyes formularios, defines rutas para navegar entre pantallas y consumes datos desde una API.\n\nTodo se integra en un proyecto práctico: un tablero de tareas que puedes mostrar como parte de tu portafolio.",
+    "dirigido_a": "Desarrolladores web con base en JavaScript que quieren crear aplicaciones modernas y fortalecer su perfil como programadores frontend.",
+    "requisitos": [
+      "Conocer JavaScript moderno: funciones flecha, arreglos y async/await",
+      "Saber HTML y CSS básicos",
+      "Tener Node.js instalado en tu computadora"
+    ],
+    "objetivos": [
+      "Crear componentes reutilizables con JSX",
+      "Manejar props y estado para mostrar datos dinámicos",
+      "Aplicar los hooks esenciales de React",
+      "Construir formularios controlados con validaciones básicas",
+      "Configurar el enrutamiento entre pantallas",
+      "Desarrollar un tablero de tareas conectado a una API"
+    ],
+    "clases": [
+      {"orden": 1, "tipo": "video", "duracion_min": 30},
+      {"orden": 2, "tipo": "video", "duracion_min": 30},
+      {"orden": 3, "tipo": "video", "duracion_min": 35},
+      {"orden": 4, "tipo": "texto", "duracion_min": 30},
+      {"orden": 5, "tipo": "video", "duracion_min": 25},
+      {"orden": 6, "tipo": "texto", "duracion_min": 30},
+      {"orden": 7, "tipo": "video", "duracion_min": 45}
+    ],
+    "faqs": [
+      {"pregunta": "¿Necesito saber JavaScript antes?", "respuesta": "Sí, a nivel intermedio. Conviene dominar funciones, arreglos, objetos y async/await antes de empezar con React."},
+      {"pregunta": "¿Qué herramientas se usan?", "respuesta": "Node.js, un editor como Visual Studio Code y un navegador. Todo es gratuito y la instalación se revisa al inicio."},
+      {"pregunta": "¿Se usa TypeScript o Next.js?", "respuesta": "No. El curso se centra en los fundamentos de React con JavaScript, que son la base para aprender después esas herramientas."}
+    ]
+  },
+  {
+    "slug": "backend-con-node-js-y-express",
+    "resumen": "Construye una API REST con Node.js y Express: rutas, base de datos, autenticación con JWT, validación de datos y despliegue.",
+    "descripcion": "El backend es la parte de una aplicación que guarda los datos, aplica las reglas del negocio y responde a lo que pide el frontend. Node.js te permite construirlo con JavaScript, el mismo lenguaje que ya usas en el navegador.\n\nAprendes a crear un servidor con Express, organizar rutas y controladores, y conectarte a una base de datos. Después proteges tu API con autenticación mediante JWT, validas los datos que llegan y manejas los errores de forma ordenada.\n\nAl final desplegas tu servicio para que otras aplicaciones puedan usarlo.",
+    "dirigido_a": "Desarrolladores con base en JavaScript que quieren crear APIs y servicios propios, y completar su perfil como programadores full stack.",
+    "requisitos": [
+      "Conocer JavaScript moderno, incluido async/await",
+      "Nociones básicas de bases de datos",
+      "Node.js instalado y un editor de código"
+    ],
+    "objetivos": [
+      "Configurar un proyecto con Node.js y npm",
+      "Crear un servidor con Express y organizar sus rutas",
+      "Diseñar una API REST con controladores claros",
+      "Conectar la aplicación a una base de datos",
+      "Implementar autenticación con JWT",
+      "Validar datos, manejar errores y desplegar el servicio"
+    ],
+    "clases": [
+      {"orden": 1, "tipo": "texto", "duracion_min": 20},
+      {"orden": 2, "tipo": "video", "duracion_min": 30},
+      {"orden": 3, "tipo": "video", "duracion_min": 35},
+      {"orden": 4, "tipo": "video", "duracion_min": 35},
+      {"orden": 5, "tipo": "video", "duracion_min": 35},
+      {"orden": 6, "tipo": "texto", "duracion_min": 25},
+      {"orden": 7, "tipo": "video", "duracion_min": 30}
+    ],
+    "faqs": [
+      {"pregunta": "¿Necesito saber React para llevar este curso?", "respuesta": "No. El backend es independiente del frontend. Basta con dominar JavaScript, aunque conocer React ayuda a ver cómo se conectan ambas partes."},
+      {"pregunta": "¿Qué base de datos se usa?", "respuesta": "Se trabaja con una base de datos relacional gratuita. Lo aprendido sobre conexión y consultas se aplica a otros motores."},
+      {"pregunta": "¿Cómo se prueba la API?", "respuesta": "Con herramientas gratuitas como Postman o Thunder Client, que permiten enviar solicitudes y revisar las respuestas sin necesidad de un frontend."}
+    ]
+  },
+  {
+    "slug": "bases-de-datos-sql-con-postgresql",
+    "resumen": "Diseña tablas, escribe consultas SELECT, JOIN y subconsultas, y optimiza el rendimiento con índices y transacciones en PostgreSQL.",
+    "descripcion": "Casi toda aplicación guarda sus datos en una base de datos, y SQL es el lenguaje para consultarla. PostgreSQL es un motor gratuito, potente y muy usado en proyectos de todos los tamaños.\n\nEn este curso partes del modelo relacional y aprendes a diseñar tablas aplicando normalización. Luego escribes consultas SELECT, combinas información con JOIN y subconsultas, y mejoras el rendimiento con índices. Finalmente trabajas con vistas, funciones y transacciones para mantener la integridad de la información.\n\nLos ejemplos usan casos como inventarios, clientes y pedidos, fáciles de trasladar a tu propio trabajo.",
+    "dirigido_a": "Estudiantes, analistas y desarrolladores que necesitan guardar, consultar y analizar información con una base de datos relacional.",
+    "requisitos": [
+      "Manejo básico de computadora",
+      "Nociones de tablas, como las de Excel",
+      "PostgreSQL y pgAdmin instalados, o una cuenta gratuita en un servicio en la nube"
+    ],
+    "objetivos": [
+      "Describir el modelo relacional y sus componentes",
+      "Diseñar tablas aplicando normalización",
+      "Escribir consultas SELECT con filtros, orden y agrupación",
+      "Combinar tablas con JOIN y subconsultas",
+      "Crear índices para mejorar el rendimiento",
+      "Utilizar vistas, funciones y transacciones"
+    ],
+    "clases": [
+      {"orden": 1, "tipo": "video", "duracion_min": 25},
+      {"orden": 2, "tipo": "texto", "duracion_min": 30},
+      {"orden": 3, "tipo": "video", "duracion_min": 35},
+      {"orden": 4, "tipo": "video", "duracion_min": 35},
+      {"orden": 5, "tipo": "texto", "duracion_min": 25},
+      {"orden": 6, "tipo": "video", "duracion_min": 30}
+    ],
+    "faqs": [
+      {"pregunta": "¿Necesito saber programar?", "respuesta": "No. SQL es un lenguaje de consultas y se aprende sin experiencia previa en programación, aunque ayuda saber ordenar la información en tablas."},
+      {"pregunta": "¿Qué se instala para practicar?", "respuesta": "PostgreSQL y pgAdmin, ambos gratuitos. También puedes usar un servicio en la nube con plan gratuito si prefieres no instalar nada."},
+      {"pregunta": "¿Lo aprendido sirve en otros motores como MySQL?", "respuesta": "En gran parte sí. El SQL estándar es muy similar entre motores y solo cambian algunas funciones y detalles de sintaxis."}
+    ]
+  },
+  {
+    "slug": "git-y-github",
+    "resumen": "Controla las versiones de tu código con Git, trabaja con ramas y colabora en equipo mediante repositorios remotos y pull requests en GitHub.",
+    "descripcion": "Git guarda el historial de tu proyecto y te permite volver a una versión anterior si algo sale mal. GitHub lo lleva a la nube y facilita el trabajo en equipo, la revisión de cambios y la publicación de proyectos.\n\nEn este curso aprendes a crear repositorios, registrar cambios con commits y revisar el historial. Luego trabajas con ramas para probar ideas sin riesgo y las fusionas cuando están listas. Por último, subes tu trabajo a GitHub y practicas el flujo de pull requests que se usa en equipos reales.\n\nEs un curso corto y práctico, útil para cualquier persona que escriba código.",
+    "dirigido_a": "Estudiantes y desarrolladores que quieren ordenar su código, trabajar en equipo y tener un portafolio público en GitHub.",
+    "requisitos": [
+      "Computadora con conexión a internet",
+      "Cuenta gratuita en GitHub",
+      "Familiaridad básica con carpetas y archivos de texto"
+    ],
+    "objetivos": [
+      "Explicar para qué sirve el control de versiones",
+      "Registrar cambios con commits claros y revisar el historial",
+      "Trabajar con ramas y fusionarlas sin perder información",
+      "Sincronizar tu proyecto con un repositorio remoto en GitHub",
+      "Colaborar en equipo mediante pull requests"
+    ],
+    "clases": [
+      {"orden": 1, "tipo": "video", "duracion_min": 20},
+      {"orden": 2, "tipo": "video", "duracion_min": 25},
+      {"orden": 3, "tipo": "video", "duracion_min": 25},
+      {"orden": 4, "tipo": "texto", "duracion_min": 20},
+      {"orden": 5, "tipo": "video", "duracion_min": 25}
+    ],
+    "faqs": [
+      {"pregunta": "¿Necesito saber programar para llevarlo?", "respuesta": "No es obligatorio. Git funciona con cualquier archivo de texto, aunque el curso tiene más sentido si ya escribes código."},
+      {"pregunta": "¿Se usa la terminal o una aplicación gráfica?", "respuesta": "Se trabaja principalmente con la terminal, porque ahí se entiende cómo funciona Git. También se muestra cómo ver el historial en un editor."},
+      {"pregunta": "¿Qué cuenta necesito?", "respuesta": "Una cuenta gratuita en GitHub, que puedes crear en pocos minutos. No necesitas pagar ningún plan."}
+    ]
+  },
+  {
+    "slug": "desarrollo-de-apps-moviles-con-flutter",
+    "resumen": "Crea apps para Android con Flutter y Dart: pantallas, navegación, estado, APIs y publicación, con una app de inspecciones de obra como proyecto.",
+    "descripcion": "Flutter permite crear aplicaciones móviles con un solo código y una interfaz fluida. Usa el lenguaje Dart y se ha vuelto una opción popular para desarrolladores que quieren publicar apps sin aprender varias plataformas.\n\nEn este curso aprendes lo básico de Dart, armas pantallas con widgets y navegas entre ellas. Luego manejas el estado de la aplicación, consumes APIs y guardas datos en el dispositivo. También revisas los pasos para publicar tu app en Google Play Store.\n\nEl proyecto final es una app de inspecciones de obra, pensada para registrar observaciones desde el celular.",
+    "dirigido_a": "Personas con nociones de programación que quieren crear sus propias apps móviles, ya sea para su trabajo, un emprendimiento o su portafolio.",
+    "requisitos": [
+      "Conocer lógica de programación en cualquier lenguaje",
+      "Computadora con Flutter y Android Studio instalados",
+      "Celular Android o emulador para probar tus apps"
+    ],
+    "objetivos": [
+      "Programar en Dart con los fundamentos del lenguaje",
+      "Diseñar pantallas combinando widgets de Flutter",
+      "Implementar la navegación entre pantallas",
+      "Aplicar un esquema de manejo de estado",
+      "Consumir APIs y guardar datos de forma local",
+      "Preparar y publicar una app en Play Store"
+    ],
+    "clases": [
+      {"orden": 1, "tipo": "texto", "duracion_min": 25},
+      {"orden": 2, "tipo": "video", "duracion_min": 35},
+      {"orden": 3, "tipo": "video", "duracion_min": 25},
+      {"orden": 4, "tipo": "video", "duracion_min": 35},
+      {"orden": 5, "tipo": "video", "duracion_min": 35},
+      {"orden": 6, "tipo": "texto", "duracion_min": 25},
+      {"orden": 7, "tipo": "video", "duracion_min": 45}
+    ],
+    "faqs": [
+      {"pregunta": "¿Necesito conocer Dart antes?", "respuesta": "No. La primera clase cubre lo necesario de Dart. Sí conviene saber lógica de programación en otro lenguaje."},
+      {"pregunta": "¿Puedo crear apps para iPhone?", "respuesta": "Flutter lo permite, pero compilar para iPhone exige una computadora Mac. El curso se enfoca en Android, que se puede trabajar desde Windows."},
+      {"pregunta": "¿Publicar en Play Store tiene costo?", "respuesta": "Google cobra un pago único por crear la cuenta de desarrollador. El curso explica el proceso; el pago lo realizas tú directamente a Google."}
+    ]
+  },
+  {
+    "slug": "programacion-con-inteligencia-artificial",
+    "resumen": "Programa con ayuda de la inteligencia artificial: usa asistentes de código, conecta modelos de lenguaje por API y revisa lo que generan antes de usarlo.",
+    "descripcion": "Los asistentes de código y los modelos de lenguaje ya forman parte del trabajo de muchos programadores. Usarlos bien ahorra tiempo, pero exige criterio para revisar y probar lo que producen.\n\nEn este curso aprendes a trabajar con asistentes de código, a escribir instrucciones claras para tareas de programación y a conectar modelos de lenguaje a tus propios programas mediante APIs. Dedicas una clase completa a revisar y probar el código generado, para detectar errores y riesgos de seguridad.\n\nEl proyecto final es un asistente que responde preguntas sobre documentos.",
+    "dirigido_a": "Programadores y estudiantes con base en algún lenguaje que quieren incorporar la inteligencia artificial a su forma de trabajar y a sus proyectos.",
+    "requisitos": [
+      "Saber programar a nivel básico en Python o JavaScript",
+      "Computadora con editor de código y conexión a internet",
+      "Cuenta en un servicio de IA con acceso a API, que puede tener costo de uso"
+    ],
+    "objetivos": [
+      "Trabajar de forma ordenada con asistentes de código",
+      "Utilizar APIs de modelos de lenguaje desde tus programas",
+      "Redactar instrucciones claras para tareas de programación",
+      "Revisar y probar el código generado antes de usarlo",
+      "Desarrollar un asistente que responda preguntas sobre documentos"
+    ],
+    "clases": [
+      {"orden": 1, "tipo": "video", "duracion_min": 25},
+      {"orden": 2, "tipo": "video", "duracion_min": 30},
+      {"orden": 3, "tipo": "texto", "duracion_min": 20},
+      {"orden": 4, "tipo": "audio", "duracion_min": 15},
+      {"orden": 5, "tipo": "video", "duracion_min": 40}
+    ],
+    "faqs": [
+      {"pregunta": "¿La IA reemplaza al programador?", "respuesta": "No. La IA acelera tareas, pero tú defines el problema, revisas el resultado y respondes por la calidad del código."},
+      {"pregunta": "¿Qué lenguaje se usa en los ejemplos?", "respuesta": "Se usa principalmente Python. Si dominas otro lenguaje, puedes seguir el curso porque los conceptos son los mismos."},
+      {"pregunta": "¿Tiene costo usar las APIs de IA?", "respuesta": "Algunos proveedores ofrecen crédito inicial o planes gratuitos limitados, pero el uso continuo puede tener costo. Se explica cómo controlar el consumo."}
+    ]
+  },
+  {
+    "slug": "linux-para-desarrolladores",
+    "resumen": "Aprende a moverte en Linux: sistema de archivos, comandos de terminal, permisos, paquetes, scripts en Bash y conexión a servidores por SSH.",
+    "descripcion": "La mayoría de los servidores del mundo funcionan con Linux. Si desarrollas software, tarde o temprano tendrás que instalar, configurar o revisar algo desde una terminal.\n\nEn este curso instalas Linux y conoces su sistema de archivos. Luego practicas los comandos esenciales, administras usuarios y permisos, e instalas paquetes y servicios. También escribes scripts en Bash para automatizar tareas y aprendes a conectarte a un servidor remoto mediante SSH.\n\nLa práctica se hace sobre una distribución muy usada, como Ubuntu, en una máquina virtual o en WSL, sin tocar tu sistema actual.",
+    "dirigido_a": "Estudiantes y desarrolladores que necesitan manejar servidores o entornos Linux, y quienes desean perder el miedo a la terminal.",
+    "requisitos": [
+      "Computadora con 8 GB de RAM o más para ejecutar una máquina virtual o WSL",
+      "Manejo básico de computadora",
+      "No se requiere experiencia previa en Linux"
+    ],
+    "objetivos": [
+      "Instalar Linux y reconocer su estructura de carpetas",
+      "Utilizar los comandos esenciales de la terminal",
+      "Administrar usuarios y permisos de archivos",
+      "Instalar paquetes y controlar servicios del sistema",
+      "Escribir scripts en Bash para automatizar tareas",
+      "Conectar tu equipo a un servidor remoto mediante SSH"
+    ],
+    "clases": [
+      {"orden": 1, "tipo": "video", "duracion_min": 25},
+      {"orden": 2, "tipo": "video", "duracion_min": 30},
+      {"orden": 3, "tipo": "texto", "duracion_min": 20},
+      {"orden": 4, "tipo": "video", "duracion_min": 25},
+      {"orden": 5, "tipo": "video", "duracion_min": 30},
+      {"orden": 6, "tipo": "texto", "duracion_min": 25}
+    ],
+    "faqs": [
+      {"pregunta": "¿Debo reemplazar Windows para llevar el curso?", "respuesta": "No. Puedes practicar en una máquina virtual o con WSL dentro de Windows, sin borrar nada de tu computadora."},
+      {"pregunta": "¿Qué distribución de Linux se usa?", "respuesta": "Ubuntu, por ser de las más comunes en servidores y fácil de instalar. Lo aprendido aplica a casi cualquier otra distribución."},
+      {"pregunta": "¿Necesito saber programar?", "respuesta": "No. Las clases de Bash enseñan lo necesario de scripts desde cero, aunque saber programar ayuda a avanzar más rápido."}
+    ]
+  }
+]

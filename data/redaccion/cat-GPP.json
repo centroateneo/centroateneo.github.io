@@ -1,0 +1,737 @@
+[
+  {
+    "slug": "contrataciones-publicas-ley-32069-y-su-reglamento",
+    "resumen": "Aprende a aplicar la Ley 32069 y su reglamento en cada etapa de una contratación pública, desde la planificación hasta las sanciones.",
+    "descripcion": "La Ley 32069, Ley General de Contrataciones Públicas, ordena cómo las entidades del Estado compran bienes, servicios y obras. Conocerla evita observaciones, nulidades y sanciones, tanto para quien contrata como para quien vende al Estado.\n\nEn este curso recorres el proceso completo: principios y ámbito de la ley, actores, planificación, procedimientos de selección, ejecución del contrato, contratación de obras e infracciones. Cada clase usa ejemplos de municipalidades y gobiernos regionales del Perú.\n\nTrabajas con casos y esquemas que puedes llevar a tu oficina. El curso es de nivel intermedio: necesitas conocer lo básico de una compra pública para sacarle provecho.",
+    "dirigido_a": "Servidores públicos de logística y abastecimiento, miembros de comités de selección, contratistas, proveedores del Estado y asesores que participan en contrataciones públicas.",
+    "requisitos": [
+      "Conocimientos básicos de administración o de compras públicas",
+      "Manejo de computadora e internet para consultar normas y portales del Estado"
+    ],
+    "objetivos": [
+      "Reconocer los principios y el ámbito de aplicación de la Ley 32069",
+      "Identificar las funciones de cada actor en una contratación pública",
+      "Distinguir los procedimientos de selección y cuándo corresponde cada uno",
+      "Explicar las reglas de ejecución contractual, como plazos, penalidades y adicionales",
+      "Reconocer las infracciones y sanciones frente al Tribunal de Contrataciones"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 25
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 20
+      },
+      {
+        "orden": 3,
+        "tipo": "texto",
+        "duracion_min": 30
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 5,
+        "tipo": "texto",
+        "duracion_min": 30
+      },
+      {
+        "orden": 6,
+        "tipo": "texto",
+        "duracion_min": 30
+      },
+      {
+        "orden": 7,
+        "tipo": "audio",
+        "duracion_min": 15
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Qué ley se estudia en este curso?",
+        "respuesta": "Se estudia la Ley 32069, Ley General de Contrataciones Públicas, y su reglamento vigente. Se explican sus reglas con ejemplos de entidades peruanas."
+      },
+      {
+        "pregunta": "¿Sirve para quien trabaja en el área de logística de una municipalidad?",
+        "respuesta": "Sí. El contenido está pensado para quienes planifican, convocan y supervisan compras del Estado, y también para proveedores que quieren postular con menos errores."
+      },
+      {
+        "pregunta": "¿Necesito haber trabajado antes en contrataciones?",
+        "respuesta": "No es obligatorio, pero ayuda conocer lo básico de una compra pública. El curso es de nivel intermedio y avanza paso a paso por todo el proceso."
+      }
+    ]
+  },
+  {
+    "slug": "elaboracion-de-terminos-de-referencia-y-especificaciones-tecnicas",
+    "resumen": "Redacta términos de referencia y especificaciones técnicas claros, medibles y sin ambigüedades para contratar servicios y bienes del Estado.",
+    "descripcion": "Un requerimiento mal redactado genera observaciones, ofertas inadecuadas y contratos con problemas. Los términos de referencia y las especificaciones técnicas son la base de toda contratación pública: de ellos depende qué recibe la entidad y cómo se verifica.\n\nEn este curso aprendes a partir de la necesidad real del área usuaria, ordenar la estructura del documento, describir bienes con parámetros medibles y definir requisitos de calificación proporcionales. Revisamos ejemplos de la vida diaria de una municipalidad y un gobierno regional.\n\nAl final analizas errores frecuentes, como marcas dirigidas o plazos irreales, y aprendes a corregirlos antes de que lleguen al comité de selección.",
+    "dirigido_a": "Funcionarios del área usuaria, personal de logística, ingenieros y técnicos que elaboran requerimientos, y proveedores que necesitan interpretar bien los documentos de una convocatoria.",
+    "requisitos": [
+      "Conocimientos básicos de contrataciones del Estado",
+      "Computadora con procesador de textos"
+    ],
+    "objetivos": [
+      "Definir el requerimiento a partir de la necesidad del área usuaria",
+      "Elaborar términos de referencia con una estructura completa y ordenada",
+      "Redactar especificaciones técnicas de bienes con parámetros medibles",
+      "Establecer requisitos de calificación proporcionales al objeto de la contratación",
+      "Corregir errores frecuentes que generan observaciones en el proceso"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 20
+      },
+      {
+        "orden": 3,
+        "tipo": "texto",
+        "duracion_min": 25
+      },
+      {
+        "orden": 4,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 5,
+        "tipo": "audio",
+        "duracion_min": 15
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Necesito software especial para este curso?",
+        "respuesta": "No. Basta un procesador de textos, como Word o Google Docs, para practicar con los modelos de documentos."
+      },
+      {
+        "pregunta": "¿Sirve para redactar términos de referencia de una consultoría?",
+        "respuesta": "Sí. La estructura del documento y la forma de definir entregables, plazos y perfil se aplican a servicios y consultorías, no solo a bienes."
+      },
+      {
+        "pregunta": "¿En qué normativa se basa?",
+        "respuesta": "Se basa en la Ley 32069 y su reglamento vigente, con apoyo de directivas y documentos del OSCE. Las referencias específicas se revisan en el curso."
+      }
+    ]
+  },
+  {
+    "slug": "formulacion-y-evaluacion-de-proyectos-de-inversion-invierte-pe",
+    "resumen": "Aprende a formular y evaluar proyectos de inversión pública en Invierte.pe: diagnóstico, brechas, costos, evaluación social y registro en el Banco de Inversiones.",
+    "descripcion": "Invierte.pe es el sistema con el que el Estado peruano programa y prioriza sus inversiones. Un proyecto bien formulado se financia y se ejecuta; uno mal sustentado se devuelve o queda en cartera durante años.\n\nEn este curso recorres el ciclo completo: el Sistema Nacional de Programación Multianual y Gestión de Inversiones, el diagnóstico con árbol de problemas, el cálculo de demanda, oferta y brecha, la comparación de alternativas, la evaluación social y la gestión del riesgo. Los ejemplos vienen de saneamiento, vialidad y educación en regiones amazónicas.\n\nAprendes también a usar los formatos y aplicativos del Banco de Inversiones. Es un curso avanzado, con ejercicios de cálculo y sustento técnico.",
+    "dirigido_a": "Formuladores y evaluadores de proyectos, ingenieros y economistas de gobiernos locales y regionales, consultores y jefes de oficinas de programación multianual de inversiones.",
+    "requisitos": [
+      "Conocimientos de ingeniería, economía o gestión de proyectos",
+      "Manejo de hojas de cálculo para los ejercicios de costos y evaluación"
+    ],
+    "objetivos": [
+      "Explicar el ciclo de inversión del Sistema Nacional de Programación Multianual y Gestión de Inversiones",
+      "Elaborar el diagnóstico de un problema usando el árbol de problemas y objetivos",
+      "Calcular la demanda, la oferta y la brecha de un servicio público",
+      "Comparar alternativas técnicas y estimar sus costos de inversión y operación",
+      "Aplicar criterios de evaluación social y de gestión del riesgo en un proyecto",
+      "Registrar una inversión usando los formatos del Banco de Inversiones"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 30
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 3,
+        "tipo": "texto",
+        "duracion_min": 30
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 5,
+        "tipo": "texto",
+        "duracion_min": 35
+      },
+      {
+        "orden": 6,
+        "tipo": "texto",
+        "duracion_min": 25
+      },
+      {
+        "orden": 7,
+        "tipo": "video",
+        "duracion_min": 20
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Qué software necesito?",
+        "respuesta": "Una hoja de cálculo como Excel para los ejercicios. Los formatos del Banco de Inversiones se explican con capturas y ejemplos."
+      },
+      {
+        "pregunta": "¿Sirve para trabajar en la oficina de inversiones de una municipalidad?",
+        "respuesta": "Sí. El curso está orientado a quienes formulan, evalúan o revisan inversiones de gobiernos locales y regionales."
+      },
+      {
+        "pregunta": "¿Qué nivel previo se necesita?",
+        "respuesta": "Es de nivel avanzado. Conviene tener bases de proyectos, costos o economía, aunque cada concepto se explica antes de aplicarlo."
+      }
+    ]
+  },
+  {
+    "slug": "presupuesto-publico",
+    "resumen": "Comprende cómo se programa, aprueba y ejecuta el presupuesto del Estado y cómo funcionan los clasificadores, las modificaciones y el presupuesto por resultados.",
+    "descripcion": "El presupuesto público es la herramienta que convierte las políticas del Estado en gasto concreto: obras, servicios, personal y programas sociales. Entenderlo es indispensable para quien trabaja en una entidad pública o gestiona proyectos con financiamiento estatal.\n\nEn este curso estudias el Sistema Nacional de Presupuesto Público, los clasificadores presupuestarios, las cinco fases del ciclo, las modificaciones presupuestarias y el enfoque de presupuesto por resultados. Usamos ejemplos de ejecución de una municipalidad y de un gobierno regional.\n\nAprendes a leer un presupuesto institucional, ubicar un gasto en su clasificador correcto y reconocer qué cambios requieren aprobación y cuáles no.",
+    "dirigido_a": "Personal de planificación, presupuesto, administración y contabilidad de entidades públicas, jefes de proyecto y consultores que trabajan con presupuestos del Estado.",
+    "requisitos": [
+      "Nociones básicas de administración o contabilidad",
+      "Manejo básico de hojas de cálculo"
+    ],
+    "objetivos": [
+      "Describir la organización del Sistema Nacional de Presupuesto Público",
+      "Ubicar ingresos y gastos en los clasificadores presupuestarios",
+      "Explicar las fases del ciclo presupuestario y sus responsables",
+      "Distinguir los tipos de modificaciones presupuestarias y sus requisitos",
+      "Reconocer cómo el presupuesto por resultados vincula gasto y metas"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 25
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 20
+      },
+      {
+        "orden": 3,
+        "tipo": "texto",
+        "duracion_min": 30
+      },
+      {
+        "orden": 4,
+        "tipo": "texto",
+        "duracion_min": 25
+      },
+      {
+        "orden": 5,
+        "tipo": "audio",
+        "duracion_min": 15
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Necesito experiencia previa en presupuesto?",
+        "respuesta": "No. El curso es de nivel intermedio y explica cada concepto, pero ayuda conocer cómo funciona una entidad pública."
+      },
+      {
+        "pregunta": "¿Se estudia el SIAF?",
+        "respuesta": "Se menciona como herramienta de registro. El registro paso a paso se desarrolla en el curso SIAF-RP: Registro Administrativo."
+      },
+      {
+        "pregunta": "¿Qué normativa se utiliza?",
+        "respuesta": "Se trabaja con la normativa vigente del Sistema Nacional de Presupuesto Público y las directivas anuales del Ministerio de Economía y Finanzas [VERIFICAR] la norma y su vigencia al impartir el curso."
+      }
+    ]
+  },
+  {
+    "slug": "siaf-rp-registro-administrativo",
+    "resumen": "Aprende el flujo del registro administrativo en el SIAF-RP: certificación, compromiso, devengado, girado y pagado, con reportes de consulta amigable.",
+    "descripcion": "El SIAF-RP es el sistema donde las entidades públicas registran cada etapa de su gasto. Un error en el registro retrasa pagos a proveedores y genera observaciones en la rendición de cuentas.\n\nEn este curso conoces la estructura del sistema y recorres, paso a paso, el registro administrativo: certificación y compromiso anual, compromiso mensual, devengado, girado y pagado. Cada paso se explica con un expediente de ejemplo, como el pago de una valorización de obra o de una factura de servicio.\n\nTambién aprendes a consultar la ejecución del gasto con la Consulta Amigable del MEF y a reconocer los errores más comunes antes de que bloqueen un expediente.",
+    "dirigido_a": "Personal de administración, tesorería, contabilidad y logística de municipalidades y gobiernos regionales, y analistas que necesitan seguir la ejecución del gasto de su entidad.",
+    "requisitos": [
+      "Conocimientos básicos del ciclo del gasto público",
+      "Acceso a computadora con internet para consultar los portales del MEF"
+    ],
+    "objetivos": [
+      "Describir la estructura y los módulos del SIAF-RP",
+      "Registrar la certificación y el compromiso anual de un gasto",
+      "Registrar el compromiso mensual y el devengado de un expediente",
+      "Distinguir las etapas de girado y pagado y sus documentos de sustento",
+      "Consultar la ejecución del gasto con la Consulta Amigable y los reportes"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "video",
+        "duracion_min": 20
+      },
+      {
+        "orden": 2,
+        "tipo": "texto",
+        "duracion_min": 25
+      },
+      {
+        "orden": 3,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 4,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 5,
+        "tipo": "video",
+        "duracion_min": 20
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Necesito acceso al SIAF para llevar el curso?",
+        "respuesta": "No. Los pasos se explican con capturas y expedientes de práctica. Para operar el sistema real necesitas el usuario que te asigne tu entidad."
+      },
+      {
+        "pregunta": "¿Sirve si trabajo en tesorería?",
+        "respuesta": "Sí. Las clases de girado y pagado están pensadas para el trabajo de tesorería, y las demás te ayudan a entender el origen de cada expediente."
+      },
+      {
+        "pregunta": "¿Qué nivel previo se necesita?",
+        "respuesta": "Nivel intermedio: conviene conocer el ciclo del gasto. Si no lo dominas, el curso Presupuesto Público es un buen punto de partida."
+      }
+    ]
+  },
+  {
+    "slug": "gestion-de-proyectos-con-la-guia-pmbok",
+    "resumen": "Aprende los principios, dominios y herramientas de la Guía PMBOK para planificar, controlar y cerrar proyectos de obra y de gestión pública.",
+    "descripcion": "La Guía PMBOK del Project Management Institute reúne prácticas reconocidas para dirigir proyectos. Aplicada con criterio, ayuda a cumplir plazos, controlar costos y comunicar mejor con el cliente y los interesados.\n\nEn este curso estudias los fundamentos de la dirección de proyectos, los principios y dominios de desempeño, el alcance y el cronograma, los costos con valor ganado, la gestión de riesgos, los interesados y el cierre. Los ejemplos son obras civiles y proyectos de una entidad pública peruana.\n\nPracticas con un caso de principio a fin: armas un acta de constitución, un cronograma simple y un indicador de valor ganado que puedes usar en tu trabajo.",
+    "dirigido_a": "Ingenieros, residentes y supervisores de obra, jefes de proyecto, coordinadores de entidades públicas y profesionales que quieren ordenar la gestión de sus proyectos.",
+    "requisitos": [
+      "Experiencia o interés en participar en proyectos",
+      "Manejo de hojas de cálculo para los ejercicios de cronograma y costos"
+    ],
+    "objetivos": [
+      "Explicar los fundamentos y el ciclo de vida de un proyecto",
+      "Aplicar los principios y dominios de desempeño de la guía a un caso",
+      "Elaborar el alcance y un cronograma básico de un proyecto",
+      "Calcular indicadores de valor ganado para controlar costos y plazos",
+      "Identificar y priorizar riesgos y registrar la respuesta a cada uno",
+      "Planificar la comunicación con los interesados y el cierre del proyecto"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 25
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 3,
+        "tipo": "texto",
+        "duracion_min": 30
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 5,
+        "tipo": "texto",
+        "duracion_min": 25
+      },
+      {
+        "orden": 6,
+        "tipo": "texto",
+        "duracion_min": 25
+      },
+      {
+        "orden": 7,
+        "tipo": "audio",
+        "duracion_min": 15
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Prepara para una certificación PMP?",
+        "respuesta": "No. Es un curso de formación práctica con certificado propio del Ateneo. No reemplaza la preparación ni el examen de una certificación internacional."
+      },
+      {
+        "pregunta": "¿Qué software se necesita?",
+        "respuesta": "Una hoja de cálculo como Excel. No se exige software especializado de cronogramas."
+      },
+      {
+        "pregunta": "¿Sirve para proyectos de construcción?",
+        "respuesta": "Sí. Los ejemplos incluyen obras civiles y proyectos de entidades públicas, y las herramientas se adaptan a cualquier tipo de proyecto."
+      }
+    ]
+  },
+  {
+    "slug": "control-gubernamental",
+    "resumen": "Comprende cómo funciona el control gubernamental en el Perú, qué revisa la Contraloría, qué responsabilidades tienen los funcionarios y cómo atender un informe.",
+    "descripcion": "El control gubernamental verifica que los recursos del Estado se usen con legalidad y eficiencia. Saber cómo funciona ayuda a prevenir observaciones y a responder con orden cuando la Contraloría revisa tu entidad o tu obra.\n\nEn este curso estudias el Sistema Nacional de Control y la Contraloría General de la República, los tipos de control previo, simultáneo y posterior, el control concurrente en obras, las responsabilidades de los funcionarios y la forma de atender un informe de control. La base legal es la Ley 27785, Ley Orgánica del Sistema Nacional de Control.\n\nCierras con una guía práctica para ordenar la documentación y redactar descargos claros dentro del plazo.",
+    "dirigido_a": "Funcionarios y servidores públicos, residentes y supervisores de obras públicas, jefes de administración y contratistas que atienden requerimientos de la Contraloría.",
+    "requisitos": [
+      "Conocimientos básicos de gestión pública",
+      "Experiencia o interés en obras o contrataciones del Estado"
+    ],
+    "objetivos": [
+      "Describir la organización y las funciones del Sistema Nacional de Control",
+      "Distinguir el control previo, simultáneo y posterior",
+      "Reconocer cómo se aplica el control concurrente en una obra pública",
+      "Identificar los tipos de responsabilidad de los funcionarios",
+      "Preparar la atención ordenada de un informe de control"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 20
+      },
+      {
+        "orden": 3,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 4,
+        "tipo": "audio",
+        "duracion_min": 20
+      },
+      {
+        "orden": 5,
+        "tipo": "texto",
+        "duracion_min": 25
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Qué ley se estudia?",
+        "respuesta": "Se estudia la Ley 27785, Ley Orgánica del Sistema Nacional de Control y de la Contraloría General de la República, y sus normas complementarias vigentes."
+      },
+      {
+        "pregunta": "¿Sirve para residentes y supervisores de obra?",
+        "respuesta": "Sí. La clase de control concurrente explica qué revisa la Contraloría durante la obra y cómo preparar la documentación."
+      },
+      {
+        "pregunta": "¿Es un curso legal?",
+        "respuesta": "No es asesoría legal. Es un curso práctico para entender el proceso y atender mejor los requerimientos de control."
+      }
+    ]
+  },
+  {
+    "slug": "obras-por-impuestos-y-asociaciones-publico-privadas",
+    "resumen": "Conoce cómo se financian obras con Obras por Impuestos y Asociaciones Público-Privadas: fases, actores y casos reales en el Perú.",
+    "descripcion": "La inversión privada puede ejecutar obras y servicios públicos sin esperar el presupuesto de cada año. Obras por Impuestos y las Asociaciones Público-Privadas son dos caminos para lograrlo, cada uno con sus reglas, fases y riesgos.\n\nEn este curso revisas el vínculo entre inversión privada y desarrollo, el mecanismo de Obras por Impuestos (Ley 29230), sus fases y actores, y los tipos y fases de las Asociaciones Público-Privadas. Aprendes el papel de ProInversión y de las entidades públicas, con casos peruanos de colegios, carreteras y saneamiento.\n\nCompara ambos mecanismos para decidir cuál conviene a una necesidad concreta. Es un curso avanzado, con análisis de casos.",
+    "dirigido_a": "Funcionarios de gobiernos regionales y locales, empresas contratistas, consultores y profesionales de inversiones que evalúan financiar obras con participación privada.",
+    "requisitos": [
+      "Conocimientos básicos de inversión pública y contrataciones del Estado",
+      "Lectura cómoda de textos técnicos y normativos"
+    ],
+    "objetivos": [
+      "Explicar el rol de la inversión privada en el desarrollo del país",
+      "Describir las fases y los actores del mecanismo de Obras por Impuestos",
+      "Distinguir los tipos y las fases de una Asociación Público-Privada",
+      "Reconocer las funciones de ProInversión y de las entidades públicas",
+      "Analizar casos peruanos para comparar ventajas, riesgos y costos"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 3,
+        "tipo": "texto",
+        "duracion_min": 30
+      },
+      {
+        "orden": 4,
+        "tipo": "texto",
+        "duracion_min": 30
+      },
+      {
+        "orden": 5,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 6,
+        "tipo": "audio",
+        "duracion_min": 20
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Qué normas se revisan?",
+        "respuesta": "Se revisa la Ley 29230 de Obras por Impuestos y el marco vigente de Asociaciones Público-Privadas (Decreto Legislativo 1362) [VERIFICAR] número y vigencia."
+      },
+      {
+        "pregunta": "¿Sirve para una empresa que quiere financiar una obra?",
+        "respuesta": "Sí. El curso explica las fases, los pasos y los riesgos para que una empresa evalúe si le conviene participar."
+      },
+      {
+        "pregunta": "¿Qué nivel previo se necesita?",
+        "respuesta": "Es de nivel avanzado. Conviene conocer lo básico de inversión pública y contrataciones del Estado."
+      }
+    ]
+  },
+  {
+    "slug": "gestion-del-riesgo-de-desastres",
+    "resumen": "Aprende a reconocer peligros y vulnerabilidades, evaluar riesgos y planificar la prevención y la respuesta, con casos de inundaciones en la Amazonía.",
+    "descripcion": "El Perú enfrenta sismos, lluvias intensas, inundaciones y deslizamientos. Gestionar el riesgo antes de que ocurra el desastre protege vidas y evita pérdidas en obras y servicios públicos.\n\nEn este curso estudias el Sistema Nacional de Gestión del Riesgo de Desastres (SINAGERD, Ley 29664), la diferencia entre peligro, vulnerabilidad y riesgo, la evaluación de riesgos (EVAR), las medidas de prevención y reducción, y la preparación y respuesta. Una clase se dedica a los riesgos propios de la Amazonía, como crecidas de ríos y deslizamientos.\n\nEs un curso básico, con ejemplos de comunidades y obras en regiones como Ucayali.",
+    "dirigido_a": "Personal de municipalidades y gobiernos regionales, ingenieros, técnicos de obra, dirigentes comunales y quienes elaboran planes de prevención o proyectos en zonas expuestas.",
+    "requisitos": [
+      "Ninguno específico; basta interés por la prevención de riesgos"
+    ],
+    "objetivos": [
+      "Describir los componentes y la organización del SINAGERD",
+      "Diferenciar peligro, vulnerabilidad y riesgo con ejemplos locales",
+      "Reconocer los pasos de una evaluación de riesgos (EVAR)",
+      "Identificar medidas de prevención y reducción del riesgo en obras y comunidades",
+      "Explicar las acciones de preparación y respuesta ante una emergencia"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 20
+      },
+      {
+        "orden": 3,
+        "tipo": "texto",
+        "duracion_min": 25
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 20
+      },
+      {
+        "orden": 5,
+        "tipo": "audio",
+        "duracion_min": 20
+      },
+      {
+        "orden": 6,
+        "tipo": "texto",
+        "duracion_min": 25
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Qué ley se estudia?",
+        "respuesta": "Se estudia el marco del SINAGERD, basado en la Ley 29664, y sus normas de apoyo vigentes."
+      },
+      {
+        "pregunta": "¿Se enseña a elaborar un informe EVAR?",
+        "respuesta": "Se explican sus pasos y criterios con un caso sencillo. No reemplaza la capacitación de los evaluadores de riesgo acreditados."
+      },
+      {
+        "pregunta": "¿Necesito conocimientos técnicos previos?",
+        "respuesta": "No. Es un curso básico y cada término se explica con ejemplos de la vida diaria y de obras en la selva."
+      }
+    ]
+  },
+  {
+    "slug": "arbitraje-y-solucion-de-controversias-en-contratos-de-obra",
+    "resumen": "Conoce cómo resolver controversias en contratos de obra: conciliación, Junta de Resolución de Disputas y arbitraje, con preparación de pruebas y peritajes.",
+    "descripcion": "Las obras públicas suelen tener discrepancias sobre plazos, adicionales, valorizaciones o penalidades. Cómo se resuelven determina el costo, el tiempo y la relación entre la entidad y el contratista.\n\nEn este curso identificas las controversias más frecuentes y recorres las vías de solución: conciliación, Junta de Resolución de Disputas y arbitraje, con sus etapas hasta el laudo. Una clase se dedica a preparar pruebas y peritajes, es decir, a ordenar documentos y cálculos para sustentar tu posición.\n\nLos casos son de contratos de obra en el Perú. El curso es avanzado: se espera conocimiento básico de contratos de obra.",
+    "dirigido_a": "Residentes y supervisores de obra, contratistas, administradores de contratos, asesores técnicos y profesionales que preparan reclamos o participan en procesos de solución de controversias.",
+    "requisitos": [
+      "Conocimientos básicos de contratos de obra",
+      "Experiencia o interés en la ejecución de obras"
+    ],
+    "objetivos": [
+      "Identificar las controversias más frecuentes en contratos de obra",
+      "Explicar cómo funciona la conciliación y cuándo conviene usarla",
+      "Describir el rol y los plazos de la Junta de Resolución de Disputas",
+      "Reconocer las etapas del arbitraje hasta el laudo",
+      "Ordenar las pruebas y los cálculos para sustentar un reclamo"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 25
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 20
+      },
+      {
+        "orden": 3,
+        "tipo": "texto",
+        "duracion_min": 25
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 5,
+        "tipo": "audio",
+        "duracion_min": 20
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Es asesoría legal?",
+        "respuesta": "No. Es un curso técnico y práctico para entender las vías de solución. Para un caso real conviene contar con un abogado especializado."
+      },
+      {
+        "pregunta": "¿Sirve para residentes de obra?",
+        "respuesta": "Sí. Aprender a registrar hechos, plazos y costos desde el inicio fortalece cualquier reclamo posterior."
+      },
+      {
+        "pregunta": "¿Qué normativa se utiliza?",
+        "respuesta": "Se trabaja con las reglas de contratación pública vigentes (Ley 32069 y su reglamento) y las normas de arbitraje aplicables al contrato."
+      }
+    ]
+  },
+  {
+    "slug": "gestion-por-resultados-y-modernizacion-del-estado",
+    "resumen": "Entiende la modernización de la gestión pública: procesos, indicadores, gobierno digital y servicios de calidad para el ciudadano.",
+    "descripcion": "Un Estado moderno se mide por los resultados que el ciudadano percibe: trámites más simples, servicios oportunos y decisiones basadas en datos. Este curso explica cómo lograrlo desde la gestión cotidiana de una entidad.\n\nEn cinco clases revisas la Política Nacional de Modernización de la Gestión Pública, la gestión por procesos, la definición de indicadores y metas, los fundamentos del gobierno digital y la calidad de los servicios al ciudadano. Los ejemplos son trámites municipales y servicios regionales.\n\nAprendes a describir un proceso, proponer un indicador útil y detectar mejoras sencillas en el servicio que presta tu oficina.",
+    "dirigido_a": "Servidores y jefes de oficina de entidades públicas, responsables de planeamiento y modernización, y estudiantes o profesionales interesados en mejorar los servicios del Estado.",
+    "requisitos": [
+      "Ninguno específico; conviene trabajar o tener interés en una entidad pública"
+    ],
+    "objetivos": [
+      "Explicar los ejes de la Política Nacional de Modernización de la Gestión Pública",
+      "Describir un proceso de una entidad con un flujo sencillo",
+      "Definir indicadores y metas medibles para un servicio",
+      "Reconocer los fundamentos del gobierno digital en el Estado",
+      "Proponer mejoras para la calidad de la atención al ciudadano"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 20
+      },
+      {
+        "orden": 3,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 4,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 5,
+        "tipo": "audio",
+        "duracion_min": 15
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Necesito trabajar en el Estado para llevarlo?",
+        "respuesta": "No. Está pensado para servidores públicos, pero también sirve a quienes se relacionan con entidades del Estado."
+      },
+      {
+        "pregunta": "¿Qué nivel previo se necesita?",
+        "respuesta": "Ninguno. Es un curso básico con ejemplos de trámites y servicios municipales."
+      },
+      {
+        "pregunta": "¿Se usan herramientas informáticas?",
+        "respuesta": "Solo un procesador de textos o una hoja de cálculo para los ejercicios de procesos e indicadores."
+      }
+    ]
+  },
+  {
+    "slug": "gestion-agil-de-proyectos-con-scrum",
+    "resumen": "Aprende a organizar el trabajo en ciclos cortos con Scrum y Kanban, y a aplicarlo en proyectos de obra, oficina o gestión pública, no solo de software.",
+    "descripcion": "Scrum es un marco de trabajo que divide un proyecto en ciclos cortos llamados sprints, con entregas frecuentes y mejoras constantes. Nació en el software, pero hoy se usa en oficinas, obras y entidades públicas.\n\nEn este curso conoces el manifiesto ágil, los roles de Scrum, los eventos del sprint (planificación, revisión y retrospectiva) y los artefactos, junto con el tablero Kanban. Una clase final muestra cómo adaptarlo fuera del software, por ejemplo en un expediente técnico o en la gestión de una oficina.\n\nPracticas con un caso sencillo: armar un tablero, definir un objetivo de sprint y revisar el avance del equipo.",
+    "dirigido_a": "Jefes de proyecto, coordinadores de equipos, ingenieros, servidores públicos y profesionales que quieren organizar mejor el trabajo y las entregas de su equipo.",
+    "requisitos": [
+      "Ninguno específico; conviene haber participado en algún proyecto o equipo de trabajo"
+    ],
+    "objetivos": [
+      "Explicar los valores y principios del manifiesto ágil",
+      "Identificar los roles de Scrum y sus responsabilidades",
+      "Planificar un sprint y conducir sus eventos principales",
+      "Construir un tablero Kanban para visualizar el trabajo",
+      "Adaptar Scrum a un proyecto que no es de software"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 15
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 20
+      },
+      {
+        "orden": 3,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 4,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 5,
+        "tipo": "audio",
+        "duracion_min": 15
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Scrum sirve solo para software?",
+        "respuesta": "No. Se usa en cualquier trabajo con entregas por etapas. La última clase muestra ejemplos en obra y en gestión pública."
+      },
+      {
+        "pregunta": "¿Necesito software especial?",
+        "respuesta": "No. Se puede practicar con un tablero en papel o con una herramienta gratuita de tablero digital."
+      },
+      {
+        "pregunta": "¿Prepara para una certificación en Scrum?",
+        "respuesta": "No. Es un curso práctico con certificado propio del Ateneo y no reemplaza el examen de una certificación internacional."
+      }
+    ]
+  }
+]

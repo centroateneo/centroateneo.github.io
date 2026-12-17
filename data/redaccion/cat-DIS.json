@@ -1,0 +1,759 @@
+[
+  {
+    "slug": "fundamentos-del-diseno-grafico",
+    "resumen": "Aprenderás los principios visuales que ordenan una pieza gráfica: composición, color, tipografía y jerarquía. Sirve para diseñar con criterio y no por intuición.",
+    "descripcion": "Este curso te da la base teórica y práctica que todo diseñador necesita antes de abrir un programa. Verás cómo funcionan los elementos visuales y por qué algunas piezas se leen con claridad y otras confunden.\n\nTrabajarás con la retícula, el contraste, la armonía de colores y la elección de tipografías. Cada tema se aplica a ejemplos de afiches, volantes, avisos y publicaciones de empresas peruanas.\n\nAl terminar, podrás analizar una pieza gráfica, explicar sus aciertos y errores, y mejorarla con argumentos claros.",
+    "dirigido_a": "Estudiantes de diseño, emprendedores que preparan su propia publicidad y personal de marketing o comunicaciones que quiere mejorar sus piezas.",
+    "requisitos": [
+      "No se requiere experiencia previa en diseño",
+      "Contar con una computadora o celular con acceso a internet"
+    ],
+    "objetivos": [
+      "Identificar los elementos y principios del diseño en una pieza gráfica",
+      "Organizar contenidos usando composición y retícula",
+      "Seleccionar paletas de color según el mensaje y el público",
+      "Combinar tipografías para lograr legibilidad y estilo",
+      "Aplicar jerarquía visual para guiar la lectura",
+      "Evaluar piezas reales y proponer mejoras fundamentadas"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 20
+      },
+      {
+        "orden": 3,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 4,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 5,
+        "tipo": "texto",
+        "duracion_min": 15
+      },
+      {
+        "orden": 6,
+        "tipo": "audio",
+        "duracion_min": 20
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Necesito saber usar algún programa de diseño?",
+        "respuesta": "No. El curso trabaja los fundamentos y puedes practicar con papel, Canva o el programa que ya conozcas."
+      },
+      {
+        "pregunta": "¿Sirve si ya uso Canva o Photoshop?",
+        "respuesta": "Sí. Te ayuda a decidir mejor qué hacer con las herramientas y a justificar tus decisiones de diseño."
+      },
+      {
+        "pregunta": "¿Qué nivel previo se necesita?",
+        "respuesta": "Ninguno. Es un curso básico pensado para quien empieza o para quien aprendió de forma autodidacta y quiere ordenar sus conocimientos."
+      }
+    ]
+  },
+  {
+    "slug": "adobe-photoshop",
+    "resumen": "Aprenderás a retocar, recortar y componer imágenes en Photoshop, incluido el relleno generativo. Sirve para preparar fotos y piezas listas para web e impresión.",
+    "descripcion": "Photoshop es el programa más usado para trabajar imágenes. En este curso empiezas por la interfaz y los documentos, y avanzas hasta el retoque fotográfico y los ajustes de color.\n\nPracticarás con capas, máscaras y selecciones, que son la base de cualquier edición profesional. También verás cómo usar las herramientas con inteligencia artificial, como el relleno generativo, sin perder el control del resultado.\n\nCerrarás con la exportación correcta para redes, web e impresión, evitando imágenes pesadas, borrosas o con colores distintos a los esperados.",
+    "dirigido_a": "Diseñadores principiantes, fotógrafos aficionados, personal de marketing y emprendedores que editan sus propias imágenes de productos o publicaciones.",
+    "requisitos": [
+      "Computadora con Adobe Photoshop instalado o versión de prueba",
+      "Manejo básico de archivos y carpetas en la computadora"
+    ],
+    "objetivos": [
+      "Configurar documentos y espacios de trabajo según el destino de la pieza",
+      "Trabajar con capas y máscaras sin dañar la imagen original",
+      "Realizar selecciones y recortes limpios",
+      "Retocar fotografías y corregir su color",
+      "Utilizar herramientas con IA como apoyo de edición",
+      "Exportar archivos optimizados para web e impresión"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 15
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 3,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 30
+      },
+      {
+        "orden": 5,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 6,
+        "tipo": "video",
+        "duracion_min": 20
+      },
+      {
+        "orden": 7,
+        "tipo": "texto",
+        "duracion_min": 15
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Qué software necesito?",
+        "respuesta": "Adobe Photoshop en una versión reciente. Puedes usar la prueba gratuita de Adobe para practicar."
+      },
+      {
+        "pregunta": "¿Sirve para editar fotos de productos de mi negocio?",
+        "respuesta": "Sí. Aprenderás a recortar fondos, corregir color y exportar imágenes para tu tienda o redes."
+      },
+      {
+        "pregunta": "¿Qué nivel previo necesito?",
+        "respuesta": "Ninguno en Photoshop. Solo debes saber manejar archivos en tu computadora."
+      }
+    ]
+  },
+  {
+    "slug": "adobe-illustrator",
+    "resumen": "Aprenderás a crear logotipos, iconos e ilustraciones vectoriales con Illustrator. Sirve para diseñar piezas que se amplían sin perder calidad y se envían a imprenta.",
+    "descripcion": "Illustrator es la herramienta estándar para el diseño vectorial. En este curso aprendes cómo se construye un gráfico con puntos y trazos, y por qué se puede ampliar de una tarjeta a una valla sin perder nitidez.\n\nDominarás las formas básicas, la herramienta Pluma, el color, los degradados y la tipografía vectorial. Con ellos crearás iconos e ilustraciones sencillas que puedes usar en tus proyectos.\n\nAl final prepararás archivos para imprenta: modos de color, sangrado, contornos de texto y formatos de entrega que los proveedores gráficos de tu ciudad suelen pedir.",
+    "dirigido_a": "Diseñadores gráficos principiantes, rotulistas, personal de imprentas, emprendedores y estudiantes que necesitan crear logotipos e iconos propios.",
+    "requisitos": [
+      "Computadora con Adobe Illustrator instalado o versión de prueba",
+      "Conocimientos básicos de manejo de archivos"
+    ],
+    "objetivos": [
+      "Reconocer las diferencias entre gráficos vectoriales y de mapa de bits",
+      "Construir formas y trazados con la herramienta Pluma",
+      "Aplicar color, degradados y trazos de forma ordenada",
+      "Trabajar tipografía vectorial y convertirla a contornos",
+      "Diseñar iconos e ilustraciones sencillas",
+      "Preparar archivos para imprenta con los parámetros correctos"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 3,
+        "tipo": "video",
+        "duracion_min": 30
+      },
+      {
+        "orden": 4,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 5,
+        "tipo": "video",
+        "duracion_min": 30
+      },
+      {
+        "orden": 6,
+        "tipo": "texto",
+        "duracion_min": 25
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Qué software se necesita?",
+        "respuesta": "Adobe Illustrator en una versión reciente. La prueba gratuita de Adobe sirve para practicar."
+      },
+      {
+        "pregunta": "¿Puedo usarlo para diseñar el logotipo de mi negocio?",
+        "respuesta": "Sí. Verás las técnicas básicas para construir un logotipo vectorial y entregarlo en los formatos habituales."
+      },
+      {
+        "pregunta": "¿Necesito saber dibujar?",
+        "respuesta": "No. Se trabaja con formas geométricas y el trazado con Pluma, que se aprende con práctica guiada."
+      }
+    ]
+  },
+  {
+    "slug": "diseno-de-identidad-de-marca",
+    "resumen": "Aprenderás a construir la identidad visual de una marca: concepto, logotipo, color, tipografía y manual. Sirve para entregar un sistema de marca coherente a tus clientes.",
+    "descripcion": "Una marca no es solo un logotipo. Este curso te enseña a diseñar una identidad completa, desde la estrategia hasta el manual que permite usarla bien.\n\nPartirás de la investigación del negocio y su competencia para definir un concepto. Luego diseñarás el logotipo, la paleta de colores y las tipografías, y verás cómo se aplican en papelería, empaques, redes y rótulos.\n\nTrabajarás sobre un caso de un negocio peruano, como una cevichería, una bodega o un taller, y terminarás con un manual de identidad visual listo para presentar.",
+    "dirigido_a": "Diseñadores con nociones básicas, freelancers, dueños de pequeños negocios y personal de marketing que desarrolla o renueva marcas.",
+    "requisitos": [
+      "Conocimientos básicos de diseño gráfico",
+      "Manejo de Illustrator, Photoshop, Figma o Canva para practicar los ejercicios"
+    ],
+    "objetivos": [
+      "Definir la estrategia y el posicionamiento de una marca",
+      "Investigar el mercado y plantear un concepto creativo",
+      "Diseñar un logotipo con sus variantes de uso",
+      "Elaborar la paleta cromática y el sistema tipográfico de la marca",
+      "Aplicar la identidad en soportes impresos y digitales",
+      "Redactar un manual de identidad visual claro"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 25
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 3,
+        "tipo": "video",
+        "duracion_min": 30
+      },
+      {
+        "orden": 4,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 5,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 6,
+        "tipo": "texto",
+        "duracion_min": 30
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Qué programa debo usar?",
+        "respuesta": "El que ya domines: Illustrator, Figma o incluso Canva. El curso se centra en el método y las decisiones de diseño."
+      },
+      {
+        "pregunta": "¿Sirve para ofrecer servicios de branding?",
+        "respuesta": "Sí. Obtendrás un proceso ordenado y un modelo de manual que puedes adaptar a los encargos de tus clientes."
+      },
+      {
+        "pregunta": "¿Qué nivel previo se necesita?",
+        "respuesta": "Nociones básicas de diseño. Si no las tienes, el curso de Fundamentos del Diseño Gráfico es un buen punto de partida."
+      }
+    ]
+  },
+  {
+    "slug": "diseno-ux-ui-con-figma",
+    "resumen": "Aprenderás a diseñar aplicaciones y sitios web centrados en el usuario, desde la investigación hasta el prototipo en Figma. Sirve para entregar diseños listos para programar.",
+    "descripcion": "Este curso te lleva por el proceso completo de diseño de una interfaz: entender al usuario, ordenar la información, dibujar pantallas y comprobar que funcionan.\n\nTrabajarás en Figma con wireframes, componentes y sistemas de diseño reutilizables. Armarás prototipos interactivos que se pueden probar en el celular y ajustarlos con pruebas de usabilidad.\n\nEl proyecto del curso es una aplicación para un servicio local, como pedidos de una bodega o reservas de un taller. Terminarás con un archivo ordenado y las especificaciones para entregarlo al equipo de desarrollo.",
+    "dirigido_a": "Diseñadores gráficos que quieren pasar al diseño digital, desarrolladores web, estudiantes de sistemas y emprendedores que desean diseñar su propio producto.",
+    "requisitos": [
+      "Cuenta gratuita en Figma",
+      "Conocimientos básicos de diseño gráfico o de uso de aplicaciones web",
+      "Computadora con navegador actualizado"
+    ],
+    "objetivos": [
+      "Explicar los principios de la experiencia de usuario",
+      "Elaborar usuarios tipo a partir de una investigación sencilla",
+      "Dibujar wireframes que organicen el contenido de cada pantalla",
+      "Construir componentes y estilos reutilizables en Figma",
+      "Crear prototipos interactivos navegables",
+      "Planificar pruebas de usabilidad y aplicar sus resultados"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 3,
+        "tipo": "video",
+        "duracion_min": 30
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 35
+      },
+      {
+        "orden": 5,
+        "tipo": "video",
+        "duracion_min": 30
+      },
+      {
+        "orden": 6,
+        "tipo": "audio",
+        "duracion_min": 20
+      },
+      {
+        "orden": 7,
+        "tipo": "texto",
+        "duracion_min": 25
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Qué software necesito?",
+        "respuesta": "Solo Figma, que tiene un plan gratuito suficiente para todo el curso. Funciona desde el navegador."
+      },
+      {
+        "pregunta": "¿Sirve si trabajo como desarrollador y no como diseñador?",
+        "respuesta": "Sí. Aprenderás a leer, ordenar y entregar diseños de interfaz, lo que mejora la comunicación con tu equipo."
+      },
+      {
+        "pregunta": "¿Necesito experiencia previa en diseño?",
+        "respuesta": "Se recomiendan nociones básicas de diseño, pero no es obligatorio saber usar Figma."
+      }
+    ]
+  },
+  {
+    "slug": "canva-para-profesionales",
+    "resumen": "Aprenderás a crear publicaciones, presentaciones y documentos con identidad de marca en Canva. Sirve para producir material profesional rápido y sin ser diseñador.",
+    "descripcion": "Canva permite producir piezas atractivas en poco tiempo, pero sin criterio los resultados se ven iguales a los de todos. Este curso te enseña a usarlo con orden y coherencia.\n\nConfigurarás un kit de marca con tus colores, tipografías y logotipo. A partir de él crearás publicaciones para redes, presentaciones y documentos, partiendo de plantillas pero adaptándolas a tu estilo.\n\nTambién conocerás las herramientas con inteligencia artificial de Canva y cuándo conviene usarlas, para ahorrar tiempo sin descuidar la calidad del resultado.",
+    "dirigido_a": "Emprendedores, docentes, personal administrativo, community managers y profesionales que necesitan crear material visual sin ser diseñadores.",
+    "requisitos": [
+      "Cuenta en Canva; la versión gratuita permite seguir la mayor parte del curso",
+      "Computadora o celular con acceso a internet"
+    ],
+    "objetivos": [
+      "Navegar la interfaz de Canva y elegir plantillas adecuadas",
+      "Configurar un kit de marca con colores, tipografías y logotipo",
+      "Diseñar publicaciones para redes con estilo uniforme",
+      "Elaborar presentaciones y documentos ordenados",
+      "Utilizar las herramientas con IA de Canva de forma responsable"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "video",
+        "duracion_min": 15
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 20
+      },
+      {
+        "orden": 3,
+        "tipo": "texto",
+        "duracion_min": 15
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 20
+      },
+      {
+        "orden": 5,
+        "tipo": "texto",
+        "duracion_min": 15
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Necesito pagar Canva Pro?",
+        "respuesta": "No es obligatorio. Casi todo se practica con la versión gratuita; algunas funciones avanzadas requieren el plan de pago."
+      },
+      {
+        "pregunta": "¿Sirve si no tengo experiencia en diseño?",
+        "respuesta": "Sí. Es un curso básico y práctico, pensado para quienes empiezan."
+      },
+      {
+        "pregunta": "¿Puedo usar lo aprendido para el negocio?",
+        "respuesta": "Sí. Trabajarás con un kit de marca propio, que puedes basar en tu negocio o emprendimiento."
+      }
+    ]
+  },
+  {
+    "slug": "diseno-para-redes-sociales",
+    "resumen": "Aprenderás a diseñar publicaciones, carruseles, historias y reels con una línea gráfica propia. Sirve para mantener tus redes ordenadas, atractivas y planificadas.",
+    "descripcion": "Las redes sociales piden mucho contenido y cada una tiene sus propias medidas y formatos. Este curso te enseña a producir piezas correctas sin perder la identidad de tu marca.\n\nDefinirás una línea gráfica con plantillas reutilizables y diseñarás carruseles que explican algo con claridad. También verás cómo pensar historias y reels para que el diseño ayude al mensaje y no lo tape.\n\nCerrarás con un calendario de contenidos, para que tu trabajo sea constante y planificado en lugar de depender de la inspiración del día.",
+    "dirigido_a": "Community managers, emprendedores, personal de marketing y diseñadores que gestionan las redes de negocios o marcas personales.",
+    "requisitos": [
+      "Manejo básico de Canva, Photoshop o una herramienta de diseño similar",
+      "Cuenta en al menos una red social para practicar"
+    ],
+    "objetivos": [
+      "Reconocer los formatos y medidas de cada red social",
+      "Definir una línea gráfica con plantillas reutilizables",
+      "Diseñar carruseles que expliquen ideas con claridad",
+      "Planificar historias y reels con apoyo visual",
+      "Elaborar un calendario de contenidos mensual"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 15
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 3,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 20
+      },
+      {
+        "orden": 5,
+        "tipo": "texto",
+        "duracion_min": 20
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Qué programa se usa en el curso?",
+        "respuesta": "Los ejemplos se hacen en Canva, pero puedes aplicar lo aprendido en Photoshop, Figma o la herramienta que prefieras."
+      },
+      {
+        "pregunta": "¿Sirve para manejar las redes de mi negocio?",
+        "respuesta": "Sí. Obtendrás plantillas y un calendario que puedes adaptar directamente a tu negocio."
+      },
+      {
+        "pregunta": "¿Se enseña a hacer publicidad pagada?",
+        "respuesta": "No. El curso se centra en el diseño del contenido, no en la configuración de campañas."
+      }
+    ]
+  },
+  {
+    "slug": "edicion-de-video-con-davinci-resolve",
+    "resumen": "Aprenderás a editar, corregir color y mezclar audio con DaVinci Resolve. Sirve para producir videos limpios para redes, YouTube y presentaciones de tu negocio.",
+    "descripcion": "DaVinci Resolve ofrece en su versión gratuita herramientas de edición, color y audio de nivel profesional. Este curso te guía para usarlas desde el primer proyecto.\n\nAprenderás a organizar tus medios, cortar en la línea de tiempo y añadir transiciones y textos con criterio. Luego corregirás el color de tus tomas y limpiarás el audio en Fairlight para que el video se escuche tan bien como se ve.\n\nTerminarás exportando con los ajustes adecuados para redes sociales y YouTube, evitando archivos demasiado pesados o con baja calidad.",
+    "dirigido_a": "Creadores de contenido, personal de comunicaciones, docentes, emprendedores y editores principiantes que quieren producir sus propios videos.",
+    "requisitos": [
+      "Computadora con DaVinci Resolve instalado; la versión gratuita es suficiente",
+      "Equipo con memoria y tarjeta gráfica aceptables para editar video",
+      "Material de video propio para practicar"
+    ],
+    "objetivos": [
+      "Crear proyectos y organizar los medios de video y audio",
+      "Editar tomas en la línea de tiempo con cortes limpios",
+      "Añadir transiciones y textos de manera consistente",
+      "Corregir el color de las imágenes",
+      "Mejorar y mezclar el audio en Fairlight",
+      "Exportar videos optimizados para cada plataforma"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 15
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 30
+      },
+      {
+        "orden": 3,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 35
+      },
+      {
+        "orden": 5,
+        "tipo": "video",
+        "duracion_min": 30
+      },
+      {
+        "orden": 6,
+        "tipo": "texto",
+        "duracion_min": 15
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Necesito la versión de pago de DaVinci Resolve?",
+        "respuesta": "No. La versión gratuita incluye todo lo necesario para el curso."
+      },
+      {
+        "pregunta": "¿Qué computadora se requiere?",
+        "respuesta": "Una con al menos 16 GB de memoria RAM y tarjeta gráfica dedicada es lo recomendable. Con menos puedes practicar con videos cortos."
+      },
+      {
+        "pregunta": "¿Necesito haber editado video antes?",
+        "respuesta": "No es indispensable, pero es útil conocer el manejo básico de archivos. El curso es de nivel intermedio y avanza con rapidez."
+      }
+    ]
+  },
+  {
+    "slug": "motion-graphics-con-after-effects",
+    "resumen": "Aprenderás a animar textos, formas y logotipos en After Effects con fotogramas clave y curvas. Sirve para crear gráficos en movimiento para video y redes.",
+    "descripcion": "El motion graphics da vida a los gráficos: títulos animados, logotipos que aparecen, infografías que se mueven. En este curso aprendes a producirlos en After Effects con un flujo de trabajo ordenado.\n\nEmpezarás con composiciones y capas, y pasarás a los fotogramas clave y las curvas de animación, que determinan si un movimiento se ve natural o mecánico. Luego animarás textos, formas, máscaras y un logotipo completo.\n\nEs un curso avanzado. Se espera que ya domines el diseño digital y quieras sumar el movimiento a tus piezas, con una exportación adecuada a cada uso.",
+    "dirigido_a": "Diseñadores gráficos, editores de video, creadores de contenido y publicistas que quieren animar logotipos, títulos y piezas para redes.",
+    "requisitos": [
+      "Computadora con Adobe After Effects instalado o versión de prueba",
+      "Dominio básico de Photoshop o Illustrator",
+      "Nociones de edición de video"
+    ],
+    "objetivos": [
+      "Organizar composiciones y capas de forma eficiente",
+      "Aplicar fotogramas clave y suavizar el movimiento con curvas",
+      "Animar textos con efectos y animadores",
+      "Crear animaciones con formas y máscaras",
+      "Animar un logotipo a partir de un archivo vectorial",
+      "Exportar la animación en el formato y la calidad requeridos"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 25
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 35
+      },
+      {
+        "orden": 3,
+        "tipo": "video",
+        "duracion_min": 35
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 30
+      },
+      {
+        "orden": 5,
+        "tipo": "video",
+        "duracion_min": 40
+      },
+      {
+        "orden": 6,
+        "tipo": "texto",
+        "duracion_min": 20
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Qué software y equipo necesito?",
+        "respuesta": "Adobe After Effects y una computadora con buena memoria RAM, de preferencia 16 GB o más, y tarjeta gráfica dedicada."
+      },
+      {
+        "pregunta": "¿Es necesario saber editar video?",
+        "respuesta": "Se recomienda tener nociones básicas de edición y diseño digital, porque el curso es de nivel avanzado."
+      },
+      {
+        "pregunta": "¿Sirve para animar el logotipo de mi empresa?",
+        "respuesta": "Sí. Una de las prácticas centrales es animar un logotipo vectorial y exportarlo para redes y presentaciones."
+      }
+    ]
+  },
+  {
+    "slug": "fotografia-de-producto-y-arquitectura",
+    "resumen": "Aprenderás exposición, composición e iluminación para fotografiar productos, interiores y fachadas, y a editarlas en Lightroom. Sirve para mostrar mejor tu trabajo.",
+    "descripcion": "Una buena fotografía vende un producto y valora una obra. Este curso te enseña los fundamentos para lograrla con una cámara réflex, sin espejo o incluso un celular de buena gama.\n\nEntenderás el triángulo de exposición, la composición y el uso de luz natural y artificial. Verás técnicas específicas para fotografiar productos pequeños y para interiores y fachadas, donde las líneas verticales y los espacios reducidos son un desafío.\n\nCerrarás con la edición en Lightroom: ajustes de luz, color y corrección de perspectiva para entregar un conjunto de imágenes coherente.",
+    "dirigido_a": "Arquitectos e ingenieros que documentan sus obras, emprendedores que fotografían sus productos, agentes inmobiliarios y aficionados a la fotografía.",
+    "requisitos": [
+      "Cámara con modo manual o celular con modo profesional",
+      "Lightroom instalado, de escritorio o móvil, para la última clase"
+    ],
+    "objetivos": [
+      "Controlar la exposición con apertura, velocidad e ISO",
+      "Componer imágenes con criterio visual",
+      "Iluminar productos con luz natural y artificial",
+      "Fotografiar interiores y fachadas corrigiendo la perspectiva",
+      "Editar y exportar series de fotografías en Lightroom"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 2,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 3,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 30
+      },
+      {
+        "orden": 5,
+        "tipo": "video",
+        "duracion_min": 30
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Necesito una cámara profesional?",
+        "respuesta": "No. Puedes seguir el curso con un celular que tenga modo manual, aunque una cámara te da más control."
+      },
+      {
+        "pregunta": "¿Sirve para fotografiar mis obras de construcción?",
+        "respuesta": "Sí. Se incluyen técnicas de interiores y fachadas útiles para documentar proyectos y presentarlos a clientes."
+      },
+      {
+        "pregunta": "¿Qué programa de edición se usa?",
+        "respuesta": "Adobe Lightroom. Existe versión móvil con funciones gratuitas suficientes para varias prácticas."
+      }
+    ]
+  },
+  {
+    "slug": "diseno-editorial-con-indesign",
+    "resumen": "Aprenderás a maquetar revistas, catálogos e informes en InDesign con estilos, retículas y páginas maestras. Sirve para producir documentos largos, ordenados y listos para imprimir.",
+    "descripcion": "InDesign es la herramienta para documentos de varias páginas. En este curso aprendes a crear publicaciones consistentes sin acomodar cada elemento a mano.\n\nUsarás páginas maestras y estilos de párrafo y carácter para que un cambio se aplique a todo el documento. Construirás retículas editoriales, insertarás imágenes y tablas y armarás una revista, un catálogo y un informe.\n\nAl final exportarás a PDF para imprenta y a PDF interactivo con enlaces y marcadores, útiles para enviar por correo o publicar en línea.",
+    "dirigido_a": "Diseñadores gráficos, personal de comunicaciones de empresas, editores, docentes y profesionales que elaboran catálogos, memorias e informes.",
+    "requisitos": [
+      "Computadora con Adobe InDesign instalado o versión de prueba",
+      "Conocimientos básicos de diseño gráfico y tipografía"
+    ],
+    "objetivos": [
+      "Crear documentos con páginas maestras y numeración",
+      "Aplicar estilos de párrafo y carácter",
+      "Construir retículas editoriales adecuadas al contenido",
+      "Insertar imágenes y tablas respetando la maquetación",
+      "Maquetar una revista, un catálogo o un informe",
+      "Exportar a PDF para imprenta y a PDF interactivo"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 30
+      },
+      {
+        "orden": 3,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 5,
+        "tipo": "video",
+        "duracion_min": 40
+      },
+      {
+        "orden": 6,
+        "tipo": "texto",
+        "duracion_min": 20
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Qué software se necesita?",
+        "respuesta": "Adobe InDesign en una versión reciente. La prueba gratuita de Adobe sirve para practicar."
+      },
+      {
+        "pregunta": "¿Sirve para hacer el catálogo de mi empresa?",
+        "respuesta": "Sí. Uno de los proyectos del curso es un catálogo y aprenderás a actualizarlo con facilidad."
+      },
+      {
+        "pregunta": "¿Qué nivel previo se necesita?",
+        "respuesta": "Nociones de diseño y tipografía. No es necesario conocer InDesign, pero sí manejar bien tu computadora."
+      }
+    ]
+  },
+  {
+    "slug": "diseno-con-inteligencia-artificial",
+    "resumen": "Aprenderás a generar y mejorar imágenes con IA, redactar buenas instrucciones y usarlas con ética. Sirve para acelerar tu trabajo de diseño sin perder criterio ni originalidad.",
+    "descripcion": "Las herramientas de inteligencia artificial cambiaron la forma de producir imágenes, pero no reemplazan el criterio del diseñador. Este curso te muestra cómo usarlas como apoyo.\n\nConocerás las principales herramientas, aprenderás a escribir instrucciones claras para generar imágenes y a mejorar o retocar fotografías con IA. Verás también los límites: errores frecuentes, sesgos y la dificultad de mantener coherencia en una marca.\n\nTratarás de forma práctica los derechos de autor y el uso ético, y armarás un flujo de trabajo que combina IA con diseño manual.",
+    "dirigido_a": "Diseñadores, community managers, docentes, emprendedores y personas de marketing que desean incorporar la IA a su trabajo creativo.",
+    "requisitos": [
+      "Computadora o celular con acceso a internet",
+      "Cuenta gratuita en alguna herramienta de IA para practicar"
+    ],
+    "objetivos": [
+      "Reconocer las herramientas de IA más usadas en diseño",
+      "Redactar instrucciones precisas para generar imágenes",
+      "Editar y mejorar imágenes con herramientas de IA",
+      "Evaluar aspectos de derechos de autor y uso ético",
+      "Integrar la IA a un flujo de diseño manual"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 15
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 3,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 4,
+        "tipo": "audio",
+        "duracion_min": 20
+      },
+      {
+        "orden": 5,
+        "tipo": "texto",
+        "duracion_min": 20
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Necesito pagar alguna herramienta de IA?",
+        "respuesta": "No necesariamente. Se usan opciones con planes gratuitos, aunque algunas funciones avanzadas pueden requerir suscripción."
+      },
+      {
+        "pregunta": "¿La IA va a reemplazar al diseñador?",
+        "respuesta": "El curso muestra que la IA agiliza tareas, pero las decisiones de concepto, calidad y marca siguen siendo del diseñador."
+      },
+      {
+        "pregunta": "¿Puedo usar las imágenes generadas con fines comerciales?",
+        "respuesta": "Depende de cada herramienta y sus condiciones. En el curso aprenderás a revisar esas condiciones antes de usarlas."
+      }
+    ]
+  }
+]

@@ -1,0 +1,1126 @@
+[
+  {
+    "slug": "supervisor-de-seguridad-y-salud-en-el-trabajo",
+    "resumen": "Aprende a ejercer la supervisión de SST en campo: identificar riesgos, inspeccionar, comunicar al equipo y llevar los registros que exige la norma peruana.",
+    "descripcion": "El supervisor de seguridad es quien convierte el plan en acciones diarias en la obra o planta. Este curso te muestra cómo hacerlo con método: qué vigilar, cómo corregir y cómo dejar evidencia de lo que haces.\n\nRecorrerás el marco legal peruano, el IPERC aplicado en campo, las inspecciones planeadas, las charlas de 5 minutos y los registros obligatorios. Cada clase parte de situaciones reales de obras civiles, minería y mantenimiento industrial en el Perú.\n\nAl final sabrás qué indicadores reportar y cómo usarlos para decidir mejoras, no solo para llenar formatos.",
+    "dirigido_a": "Supervisores y asistentes de seguridad, residentes de obra, jefes de área y técnicos que asumen funciones de prevención en campo o desean hacerlo.",
+    "requisitos": [
+      "Conocimientos básicos de seguridad en el trabajo",
+      "Haber participado en obras, plantas o talleres (deseable)"
+    ],
+    "objetivos": [
+      "Describir las responsabilidades del supervisor de SST dentro de la organización",
+      "Aplicar el IPERC durante las tareas diarias de campo",
+      "Planificar y ejecutar inspecciones y observaciones planeadas",
+      "Conducir charlas de 5 minutos claras y útiles",
+      "Completar los registros obligatorios de SST",
+      "Calcular e interpretar indicadores de desempeño en SST"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 20
+      },
+      {
+        "orden": 3,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 4,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 5,
+        "tipo": "video",
+        "duracion_min": 20
+      },
+      {
+        "orden": 6,
+        "tipo": "texto",
+        "duracion_min": 25
+      },
+      {
+        "orden": 7,
+        "tipo": "texto",
+        "duracion_min": 20
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Necesito experiencia previa en seguridad?",
+        "respuesta": "No es obligatoria. Si has trabajado en obras o plantas, aprovecharás mejor los ejemplos, pero el curso explica cada concepto desde su base."
+      },
+      {
+        "pregunta": "¿En qué normativa se basa el curso?",
+        "respuesta": "En la Ley 29783 de Seguridad y Salud en el Trabajo y su reglamento, el DS 005-2012-TR, además de las normas sectoriales que aplican según la actividad."
+      },
+      {
+        "pregunta": "¿Me sirve si trabajo en un sector distinto a construcción?",
+        "respuesta": "Sí. La metodología de supervisión, inspección y registros es la misma; solo cambian los peligros propios de cada sector."
+      }
+    ]
+  },
+  {
+    "slug": "seminario-de-inspecciones-de-alto-riesgo",
+    "resumen": "Conoce cómo planificar y realizar inspecciones de actividades de alto riesgo, clasificar hallazgos y dar seguimiento a las acciones correctivas.",
+    "descripcion": "Una inspección bien hecha detecta el problema antes de que se convierta en accidente. Este seminario te enseña a inspeccionar con orden: qué revisar, con qué formato y cómo registrar lo que encuentras.\n\nVerás los tipos de inspección, las actividades que requieren mayor control, el uso de listas de verificación y la forma de clasificar hallazgos con evidencias. También aprenderás a redactar un informe breve y a hacer seguimiento hasta cerrar cada acción.\n\nLos ejemplos provienen de obras y operaciones industriales del Perú.",
+    "dirigido_a": "Supervisores, inspectores internos, ingenieros residentes, integrantes de comités de SST y personal que realiza inspecciones en obra o planta.",
+    "requisitos": [
+      "Nociones básicas de seguridad en el trabajo"
+    ],
+    "objetivos": [
+      "Diferenciar los tipos de inspección y su finalidad",
+      "Identificar las actividades de alto riesgo que deben inspeccionarse",
+      "Elaborar listas de verificación adecuadas a cada actividad",
+      "Clasificar hallazgos y sustentarlos con evidencias",
+      "Redactar un informe de inspección con acciones correctivas y plazos"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 15
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 15
+      },
+      {
+        "orden": 3,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 20
+      },
+      {
+        "orden": 5,
+        "tipo": "texto",
+        "duracion_min": 15
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Entregan formatos de inspección?",
+        "respuesta": "El curso explica cómo diseñar y completar listas de verificación y muestra ejemplos, para que puedas adaptarlos a tu actividad."
+      },
+      {
+        "pregunta": "¿Sirve para quien no es supervisor?",
+        "respuesta": "Sí. Cualquier trabajador o jefe de área que participe en inspecciones puede aplicar lo aprendido."
+      },
+      {
+        "pregunta": "¿Qué nivel previo se necesita?",
+        "respuesta": "Nivel básico. Basta con conocer términos generales como peligro, riesgo y acto o condición insegura."
+      }
+    ]
+  },
+  {
+    "slug": "seminario-de-trabajos-de-alto-riesgo",
+    "resumen": "Aprende a identificar y controlar trabajos de alto riesgo con PETAR, ATS, equipos de protección y roles claros, apoyándote en casos reales.",
+    "descripcion": "Los trabajos de alto riesgo, como altura, espacios confinados o trabajos en caliente, exigen controles antes de empezar. Este seminario explica qué se considera alto riesgo y cómo autorizar y ejecutar la tarea de forma segura.\n\nTrabajarás con el Permiso Escrito para Trabajos de Alto Riesgo (PETAR) y el Análisis de Trabajo Seguro (ATS), repasarás los equipos de protección personal y colectiva, y entenderás qué hace cada rol: supervisor, vigía y ejecutante.\n\nCierras con casos reales y lecciones aprendidas para reconocer fallas frecuentes.",
+    "dirigido_a": "Supervisores de seguridad, capataces, operarios, técnicos de mantenimiento y personal que emite, revisa o ejecuta trabajos de alto riesgo.",
+    "requisitos": [
+      "Nociones básicas de seguridad en el trabajo"
+    ],
+    "objetivos": [
+      "Clasificar los trabajos considerados de alto riesgo",
+      "Completar un PETAR con los controles necesarios",
+      "Elaborar un Análisis de Trabajo Seguro para una tarea concreta",
+      "Seleccionar equipos de protección personal y colectiva según el peligro",
+      "Distinguir las funciones del supervisor, el vigía y el ejecutante"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 15
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 15
+      },
+      {
+        "orden": 3,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 4,
+        "tipo": "texto",
+        "duracion_min": 15
+      },
+      {
+        "orden": 5,
+        "tipo": "video",
+        "duracion_min": 15
+      },
+      {
+        "orden": 6,
+        "tipo": "audio",
+        "duracion_min": 15
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿El PETAR es lo mismo que el ATS?",
+        "respuesta": "No. El PETAR autoriza el trabajo y fija condiciones de control; el ATS analiza los pasos de la tarea y sus peligros. Se usan juntos."
+      },
+      {
+        "pregunta": "¿Cubre todos los tipos de trabajo de alto riesgo?",
+        "respuesta": "Ofrece una visión general y práctica. Para altura, espacios confinados o excavaciones hay cursos específicos en el catálogo."
+      },
+      {
+        "pregunta": "¿Qué nivel previo necesito?",
+        "respuesta": "Nivel básico: no se requiere experiencia especializada."
+      }
+    ]
+  },
+  {
+    "slug": "ley-29783-ley-de-seguridad-y-salud-en-el-trabajo",
+    "resumen": "Comprende la Ley 29783 y su reglamento: principios, obligaciones del empleador, derechos del trabajador, registros obligatorios y sanciones por incumplimiento.",
+    "descripcion": "La Ley 29783 es la base de la prevención de riesgos laborales en el Perú. Este curso la explica en lenguaje claro y con ejemplos de empresas y obras, para que sepas qué exige y cómo cumplirlo.\n\nRevisarás los principios de la ley, la política y el sistema de gestión de SST, las obligaciones del empleador y los derechos y deberes de los trabajadores. También verás el Reglamento (DS 005-2012-TR) con sus modificatorias, los registros obligatorios y el régimen de infracciones y sanciones.\n\nTerminarás con una visión ordenada para aplicar la norma en tu centro de trabajo.",
+    "dirigido_a": "Empleadores, jefes de recursos humanos, supervisores, integrantes de comités de SST, trabajadores y estudiantes que quieran conocer la ley de SST.",
+    "requisitos": [
+      "No se requieren conocimientos previos"
+    ],
+    "objetivos": [
+      "Explicar los principios que sustentan la Ley 29783",
+      "Describir los componentes del Sistema de Gestión de SST",
+      "Enumerar las obligaciones del empleador y los derechos del trabajador",
+      "Reconocer los registros obligatorios y su finalidad",
+      "Identificar las infracciones y sanciones más frecuentes"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 20
+      },
+      {
+        "orden": 3,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 15
+      },
+      {
+        "orden": 5,
+        "tipo": "texto",
+        "duracion_min": 25
+      },
+      {
+        "orden": 6,
+        "tipo": "texto",
+        "duracion_min": 15
+      },
+      {
+        "orden": 7,
+        "tipo": "audio",
+        "duracion_min": 15
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿El curso incluye las modificatorias de la ley?",
+        "respuesta": "Sí. Se revisa la Ley 29783, la Ley 30222 que la modificó y el DS 005-2012-TR con sus cambios posteriores [VERIFICAR]."
+      },
+      {
+        "pregunta": "¿Necesito saber de leyes?",
+        "respuesta": "No. El contenido está explicado en lenguaje sencillo y con casos prácticos."
+      },
+      {
+        "pregunta": "¿Sirve para una empresa pequeña?",
+        "respuesta": "Sí. Se explican las obligaciones que aplican a cualquier empleador, según el tamaño de su plantilla."
+      }
+    ]
+  },
+  {
+    "slug": "comite-de-seguridad-y-salud-en-el-trabajo",
+    "resumen": "Aprende cuándo corresponde un comité o un supervisor de SST, cómo se elige, qué funciones cumple y cómo documentar reuniones y planes de trabajo.",
+    "descripcion": "El Comité de Seguridad y Salud en el Trabajo es un espacio de diálogo entre empleador y trabajadores. Este curso explica cómo constituirlo y hacerlo funcionar sin que se quede solo en el papel.\n\nVerás cuándo la empresa debe contar con un comité y cuándo con un supervisor, cómo es la conformación paritaria y el proceso de elección, y cuáles son sus funciones. También practicarás la redacción de actas, el manejo del libro del comité y la preparación del plan de trabajo y los informes.\n\nEl enfoque se basa en la Ley 29783 y su reglamento.",
+    "dirigido_a": "Representantes de trabajadores y del empleador, miembros de comités de SST, jefes de recursos humanos y supervisores de seguridad.",
+    "requisitos": [
+      "Conocimientos básicos de la Ley 29783 (deseable)"
+    ],
+    "objetivos": [
+      "Determinar si una empresa debe tener comité o supervisor de SST",
+      "Describir la conformación y el proceso de elección del comité",
+      "Explicar las funciones del comité según la normativa",
+      "Redactar actas y mantener el libro del comité",
+      "Elaborar el plan de trabajo y los informes periódicos"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 15
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 15
+      },
+      {
+        "orden": 3,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 15
+      },
+      {
+        "orden": 5,
+        "tipo": "texto",
+        "duracion_min": 15
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Cuándo es obligatorio el comité?",
+        "respuesta": "Depende del número de trabajadores del empleador: con una cantidad menor se nombra un supervisor de SST. El curso explica el criterio según la ley y su reglamento."
+      },
+      {
+        "pregunta": "¿Los representantes de los trabajadores necesitan formación previa?",
+        "respuesta": "No. Cualquier trabajador elegido puede seguir el curso, que parte desde lo básico."
+      },
+      {
+        "pregunta": "¿Qué documentos se trabajan?",
+        "respuesta": "Se revisan modelos de acta, convocatoria y plan de trabajo, con ejemplos para adaptarlos a tu empresa."
+      }
+    ]
+  },
+  {
+    "slug": "iperc-identificacion-de-peligros-evaluacion-de-riesgos-y-controles",
+    "resumen": "Domina el IPERC: identifica peligros, evalúa riesgos con matriz de probabilidad y severidad, y define controles según la jerarquía, con un taller en obra.",
+    "descripcion": "El IPERC es la herramienta central de la gestión de riesgos en seguridad y salud. Este curso te enseña a aplicarlo paso a paso, desde distinguir peligro de riesgo hasta proponer controles eficaces.\n\nAprenderás la metodología, el uso de la matriz de probabilidad y severidad, la jerarquía de controles y la diferencia entre el IPERC de línea base y el continuo. Cada concepto se practica con ejemplos de construcción, mantenimiento y operaciones industriales.\n\nEl taller final te lleva a elaborar el IPERC de una obra de construcción.",
+    "dirigido_a": "Supervisores y asistentes de SST, ingenieros residentes, jefes de área, miembros de comités y técnicos que elaboran matrices de riesgo.",
+    "requisitos": [
+      "Nociones básicas de seguridad en el trabajo",
+      "Calculadora o una hoja de cálculo para el taller (opcional)"
+    ],
+    "objetivos": [
+      "Diferenciar peligro, riesgo y control",
+      "Aplicar la metodología IPERC en cada etapa",
+      "Evaluar riesgos con una matriz de probabilidad y severidad",
+      "Proponer controles según la jerarquía de controles",
+      "Distinguir el IPERC de línea base del IPERC continuo",
+      "Elaborar el IPERC de una obra de construcción"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 15
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 20
+      },
+      {
+        "orden": 3,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 20
+      },
+      {
+        "orden": 5,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 6,
+        "tipo": "texto",
+        "duracion_min": 25
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Qué matriz de riesgo se usa?",
+        "respuesta": "Se trabaja con una matriz común de probabilidad por severidad. Podrás adaptarla a la que use tu empresa."
+      },
+      {
+        "pregunta": "¿Necesito un software especial?",
+        "respuesta": "No. Basta con una hoja de cálculo o incluso papel para el taller."
+      },
+      {
+        "pregunta": "¿Se relaciona con la Ley 29783?",
+        "respuesta": "Sí. La ley y su reglamento exigen identificar peligros y evaluar riesgos, y el curso muestra cómo cumplirlo con el IPERC."
+      }
+    ]
+  },
+  {
+    "slug": "investigacion-de-accidentes-e-incidentes-de-trabajo",
+    "resumen": "Aprende a investigar accidentes e incidentes: notificar a tiempo, reunir evidencias, hallar causas con árbol de causas y 5 porqués, y dar seguimiento.",
+    "descripcion": "Investigar un accidente no es buscar culpables, sino entender qué falló para que no se repita. Este curso te da un método claro, desde la notificación hasta el cierre de las medidas correctivas.\n\nDiferenciarás accidente, incidente e incidente peligroso, revisarás los plazos legales de notificación, practicarás la recolección de evidencias y entrevistas, y analizarás causas con el árbol de causas y los 5 porqués. Luego redactarás el informe y definirás acciones con responsables y fechas.\n\nSe usan casos de obras y operaciones en el Perú.",
+    "dirigido_a": "Supervisores de SST, jefes de área, ingenieros residentes, miembros de comités y responsables de investigar eventos en su empresa.",
+    "requisitos": [
+      "Conocimientos básicos de la Ley 29783 (deseable)",
+      "Nociones de IPERC (deseable)"
+    ],
+    "objetivos": [
+      "Diferenciar accidente, incidente e incidente peligroso",
+      "Reconocer los plazos y medios de notificación obligatorios",
+      "Reunir evidencias y realizar entrevistas sin sesgos",
+      "Analizar causas con el árbol de causas y los 5 porqués",
+      "Redactar el informe de investigación",
+      "Definir medidas correctivas y su seguimiento"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 15
+      },
+      {
+        "orden": 2,
+        "tipo": "texto",
+        "duracion_min": 15
+      },
+      {
+        "orden": 3,
+        "tipo": "video",
+        "duracion_min": 20
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 20
+      },
+      {
+        "orden": 5,
+        "tipo": "texto",
+        "duracion_min": 25
+      },
+      {
+        "orden": 6,
+        "tipo": "audio",
+        "duracion_min": 15
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Qué plazos de notificación se tratan?",
+        "respuesta": "Se explican los plazos y medios de notificación que establece el reglamento de la Ley 29783 para cada tipo de evento, con ejemplos."
+      },
+      {
+        "pregunta": "¿Necesito formación previa en investigación?",
+        "respuesta": "No. El curso parte de lo básico y usa casos guiados."
+      },
+      {
+        "pregunta": "¿El curso incluye un modelo de informe?",
+        "respuesta": "Sí, se presenta la estructura de un informe y se practica su redacción con un caso."
+      }
+    ]
+  },
+  {
+    "slug": "fiscalizacion-laboral-e-inspecciones-de-sunafil",
+    "resumen": "Conoce cómo actúa SUNAFIL, qué documentos de SST te pueden exigir, cómo se clasifican las infracciones y cómo preparar a tu empresa para una inspección.",
+    "descripcion": "Una inspección de SUNAFIL puede llegar sin aviso. Este curso te ayuda a estar preparado, entendiendo qué hace la entidad, qué revisa y cómo debes responder.\n\nRepasarás las funciones y competencias de SUNAFIL, los tipos de actuaciones inspectivas y los documentos de SST que suelen solicitarse. También verás cómo se clasifican las infracciones en leves, graves y muy graves, y qué pasos seguir antes, durante y después de la visita inspectora.\n\nEl contenido se basa en la normativa de inspección del trabajo y en la Ley 29783.",
+    "dirigido_a": "Empleadores, jefes de recursos humanos, supervisores de SST, asesores laborales y responsables de cumplimiento legal en empresas.",
+    "requisitos": [
+      "Conocimientos básicos de la Ley 29783 (deseable)"
+    ],
+    "objetivos": [
+      "Describir las funciones y competencias de SUNAFIL",
+      "Distinguir los tipos de actuaciones inspectivas",
+      "Listar los documentos de SST que se exigen en una inspección",
+      "Clasificar infracciones como leves, graves o muy graves",
+      "Organizar la respuesta de la empresa ante una inspección"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 15
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 15
+      },
+      {
+        "orden": 3,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 4,
+        "tipo": "audio",
+        "duracion_min": 15
+      },
+      {
+        "orden": 5,
+        "tipo": "video",
+        "duracion_min": 20
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿El curso reemplaza asesoría legal?",
+        "respuesta": "No. Es una capacitación para entender el proceso y ordenar la documentación; los casos particulares requieren asesoría especializada."
+      },
+      {
+        "pregunta": "¿Se actualiza con los cambios normativos?",
+        "respuesta": "Los contenidos citan la normativa vigente al momento de redactarlos [VERIFICAR] y conviene contrastarlos con las normas más recientes."
+      },
+      {
+        "pregunta": "¿Sirve para empresas pequeñas?",
+        "respuesta": "Sí. Las obligaciones documentarias y el procedimiento de inspección aplican a empleadores de cualquier tamaño."
+      }
+    ]
+  },
+  {
+    "slug": "seguridad-basada-en-el-comportamiento-sbc",
+    "resumen": "Aprende a aplicar la Seguridad Basada en el Comportamiento: observar conductas, dar retroalimentación efectiva y medir la cultura de seguridad.",
+    "descripcion": "Muchos accidentes se relacionan con decisiones y hábitos del personal. La Seguridad Basada en el Comportamiento (SBC) ayuda a entender esas conductas y a reforzar las seguras sin recurrir al castigo.\n\nVerás los fundamentos de la SBC, el modelo ABC (antecedente, comportamiento y consecuencia), cómo realizar observaciones y cómo dar retroalimentación que el trabajador acepte. También aprenderás a implementar un programa y a medir el avance de la cultura de seguridad.\n\nLos ejemplos se toman de obras y plantas en el Perú.",
+    "dirigido_a": "Supervisores, capataces, jefes de área, responsables de SST y líderes de equipo que desean mejorar la conducta segura de su personal.",
+    "requisitos": [
+      "Nociones básicas de seguridad en el trabajo"
+    ],
+    "objetivos": [
+      "Explicar los fundamentos de la SBC",
+      "Analizar un acto inseguro con el modelo ABC",
+      "Realizar observaciones de comportamiento con una lista de chequeo",
+      "Brindar retroalimentación positiva y correctiva de forma efectiva",
+      "Planificar la implementación de un programa de SBC",
+      "Medir la cultura de seguridad con indicadores sencillos"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 15
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 20
+      },
+      {
+        "orden": 3,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 20
+      },
+      {
+        "orden": 5,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 6,
+        "tipo": "texto",
+        "duracion_min": 15
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿La SBC reemplaza el IPERC?",
+        "respuesta": "No. Lo complementa: el IPERC controla peligros y la SBC trabaja sobre las conductas de las personas."
+      },
+      {
+        "pregunta": "¿Se necesita formación en psicología?",
+        "respuesta": "No. Los conceptos se explican de forma práctica y sin tecnicismos."
+      },
+      {
+        "pregunta": "¿Sirve si no soy supervisor?",
+        "respuesta": "Sí. Cualquier líder de equipo o trabajador con interés en la prevención puede aplicar las técnicas."
+      }
+    ]
+  },
+  {
+    "slug": "plan-y-programa-anual-de-seguridad-y-salud-en-el-trabajo",
+    "resumen": "Aprende a elaborar el Plan y Programa Anual de SST: diagnóstico, objetivos, metas, actividades, capacitaciones, presupuesto y seguimiento.",
+    "descripcion": "El Plan y el Programa Anual de SST ordenan lo que la empresa hará durante el año para prevenir accidentes y enfermedades. Este curso te guía para elaborarlos de forma clara y realista.\n\nPartirás del diagnóstico o línea base, definirás objetivos, metas e indicadores, armarás el programa de actividades y el de capacitaciones con su presupuesto, y establecerás cómo hacer el seguimiento y la evaluación.\n\nSe trabaja con plantillas y ejemplos aplicables a empresas constructoras e industriales del Perú, en línea con la Ley 29783.",
+    "dirigido_a": "Supervisores y jefes de SST, ingenieros residentes, gerentes de pequeñas empresas y miembros de comités que preparan o revisan el plan anual.",
+    "requisitos": [
+      "Conocimientos básicos de la Ley 29783",
+      "Nociones de IPERC (deseable)"
+    ],
+    "objetivos": [
+      "Describir la estructura del Plan Anual de SST",
+      "Elaborar un diagnóstico o línea base",
+      "Formular objetivos, metas e indicadores medibles",
+      "Programar actividades y capacitaciones con responsables y fechas",
+      "Estimar el presupuesto del programa anual",
+      "Evaluar el cumplimiento del plan durante el año"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 15
+      },
+      {
+        "orden": 3,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 20
+      },
+      {
+        "orden": 5,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 6,
+        "tipo": "texto",
+        "duracion_min": 15
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Entregan una plantilla de plan anual?",
+        "respuesta": "El curso presenta una estructura modelo y ejemplos que puedes adaptar a tu empresa."
+      },
+      {
+        "pregunta": "¿Qué diferencia hay entre plan y programa?",
+        "respuesta": "El plan define objetivos y estrategia; el programa detalla las actividades, plazos y responsables para cumplirlos."
+      },
+      {
+        "pregunta": "¿Necesito un software?",
+        "respuesta": "No. Con una hoja de cálculo y un procesador de textos es suficiente."
+      }
+    ]
+  },
+  {
+    "slug": "interpretacion-de-la-norma-iso-45001",
+    "resumen": "Interpreta los requisitos de la ISO 45001 para implantar un sistema de gestión de SST, desde el contexto y el liderazgo hasta la auditoría y la mejora continua.",
+    "descripcion": "La ISO 45001 establece los requisitos de un sistema de gestión de la seguridad y salud en el trabajo. Este curso te ayuda a leerla con criterio y a traducir cada cláusula en acciones concretas dentro de tu organización.\n\nRecorrerás la estructura de alto nivel común a las normas ISO, el contexto y el liderazgo, la planificación de riesgos y oportunidades, el apoyo y la operación, y la evaluación del desempeño con auditoría interna. Cerrarás con la mejora continua y la integración con ISO 9001 e ISO 14001.\n\nSe incluyen ejemplos de empresas peruanas.",
+    "dirigido_a": "Coordinadores de SST, jefes de calidad y medio ambiente, auditores internos, consultores y responsables de implantar sistemas de gestión.",
+    "requisitos": [
+      "Conocimientos de la Ley 29783 y del IPERC",
+      "Experiencia en gestión de SST (deseable)"
+    ],
+    "objetivos": [
+      "Explicar la estructura de alto nivel de las normas ISO",
+      "Analizar el contexto de la organización y el rol del liderazgo",
+      "Planificar acciones frente a riesgos y oportunidades de SST",
+      "Aplicar los requisitos de apoyo y operación",
+      "Programar y preparar una auditoría interna",
+      "Integrar ISO 45001 con ISO 9001 e ISO 14001"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 20
+      },
+      {
+        "orden": 3,
+        "tipo": "texto",
+        "duracion_min": 25
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 5,
+        "tipo": "texto",
+        "duracion_min": 25
+      },
+      {
+        "orden": 6,
+        "tipo": "video",
+        "duracion_min": 20
+      },
+      {
+        "orden": 7,
+        "tipo": "texto",
+        "duracion_min": 20
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿El curso incluye el texto de la norma?",
+        "respuesta": "No. La norma ISO 45001 se adquiere por separado; el curso la explica y la interpreta sin reproducirla."
+      },
+      {
+        "pregunta": "¿Sirve para certificarme como auditor?",
+        "respuesta": "Es una base para comprender y auditar internamente, pero no reemplaza la formación que exigen los organismos de certificación."
+      },
+      {
+        "pregunta": "¿Qué nivel previo se necesita?",
+        "respuesta": "Nivel avanzado: se recomienda conocer previamente la gestión de SST y el IPERC."
+      }
+    ]
+  },
+  {
+    "slug": "plan-de-respuesta-ante-emergencias",
+    "resumen": "Aprende a elaborar un plan de respuesta ante emergencias: brigadas, evacuación, primeros auxilios básicos, uso de extintores y simulacros.",
+    "descripcion": "Cuando ocurre una emergencia, lo que se preparó antes marca la diferencia. Este curso te muestra cómo elaborar un plan de respuesta que tu equipo pueda entender y aplicar.\n\nIdentificarás los tipos de emergencias en el trabajo, definirás la estructura del plan y las brigadas, trazarás rutas de evacuación y señalización, y repasarás primeros auxilios básicos y el uso de extintores. Terminarás con la planificación y evaluación de simulacros.\n\nLos ejemplos incluyen sismos, incendios y derrames, escenarios frecuentes en el Perú.",
+    "dirigido_a": "Supervisores de SST, brigadistas, administradores de locales, jefes de área y trabajadores que participan en la respuesta ante emergencias.",
+    "requisitos": [
+      "No se requieren conocimientos previos"
+    ],
+    "objetivos": [
+      "Identificar los tipos de emergencia propios de su centro de trabajo",
+      "Definir la estructura del plan y las funciones de las brigadas",
+      "Diseñar rutas de evacuación y su señalización",
+      "Aplicar primeros auxilios básicos en una primera respuesta",
+      "Seleccionar y usar correctamente un extintor",
+      "Planificar y evaluar un simulacro"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 15
+      },
+      {
+        "orden": 2,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 3,
+        "tipo": "video",
+        "duracion_min": 20
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 20
+      },
+      {
+        "orden": 5,
+        "tipo": "video",
+        "duracion_min": 15
+      },
+      {
+        "orden": 6,
+        "tipo": "texto",
+        "duracion_min": 15
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿El curso reemplaza una capacitación práctica de brigadistas?",
+        "respuesta": "No. Brinda la base teórica y metodológica; las prácticas con equipos reales se complementan en tu centro de trabajo."
+      },
+      {
+        "pregunta": "¿Sirve para oficinas y no solo para obras?",
+        "respuesta": "Sí. Los principios de evacuación, brigadas y simulacros aplican a cualquier centro de trabajo."
+      },
+      {
+        "pregunta": "¿Se cubren los sismos?",
+        "respuesta": "Sí. Se incluyen los sismos como emergencia frecuente en el país, junto con incendios y otros eventos."
+      }
+    ]
+  },
+  {
+    "slug": "vigia-de-seguridad",
+    "resumen": "Conoce el rol del vigía de seguridad en espacios confinados y trabajos en caliente: comunicación, monitoreo continuo y respuesta inicial ante una emergencia.",
+    "descripcion": "El vigía es los ojos y los oídos del equipo durante un trabajo de riesgo. Su atención constante puede evitar que un incidente se convierta en una tragedia.\n\nEste curso explica sus responsabilidades generales, su función en espacios confinados y en trabajos en caliente con control de incendios, y cómo mantener la comunicación y el monitoreo continuo con señales claras. También aprenderás qué hacer, y qué no hacer, en la respuesta inicial ante una emergencia.\n\nLos ejemplos proceden de obras y operaciones industriales peruanas.",
+    "dirigido_a": "Trabajadores designados como vigías, ayudantes, operarios, supervisores de SST y personal que apoya trabajos en espacios confinados o en caliente.",
+    "requisitos": [
+      "No se requieren conocimientos previos"
+    ],
+    "objetivos": [
+      "Describir las responsabilidades del vigía de seguridad",
+      "Aplicar el rol de vigía en un espacio confinado",
+      "Controlar riesgos de incendio durante un trabajo en caliente",
+      "Utilizar señales y medios de comunicación con el equipo",
+      "Ejecutar la respuesta inicial ante una emergencia sin ponerse en peligro"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 15
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 20
+      },
+      {
+        "orden": 3,
+        "tipo": "video",
+        "duracion_min": 20
+      },
+      {
+        "orden": 4,
+        "tipo": "audio",
+        "duracion_min": 15
+      },
+      {
+        "orden": 5,
+        "tipo": "texto",
+        "duracion_min": 15
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿El vigía puede ingresar a rescatar a un compañero?",
+        "respuesta": "No debe ingresar sin equipo ni autorización; su tarea es dar la alarma y activar el plan de rescate. El curso lo explica con casos."
+      },
+      {
+        "pregunta": "¿Necesito experiencia previa?",
+        "respuesta": "No. Es un curso básico, pensado para quien asume por primera vez esta función."
+      },
+      {
+        "pregunta": "¿Puede el vigía realizar otras tareas a la vez?",
+        "respuesta": "No. Su atención debe estar dedicada a vigilar; el curso detalla por qué esta regla es esencial."
+      }
+    ]
+  },
+  {
+    "slug": "supervision-de-trabajos-en-excavaciones",
+    "resumen": "Aprende a supervisar excavaciones y zanjas: tipos de suelo, protección de taludes, interferencias, accesos e inspecciones con permiso de trabajo.",
+    "descripcion": "Los derrumbes en zanjas pueden ser fatales en segundos. Este curso te enseña a supervisar excavaciones con criterios claros de seguridad, desde el reconocimiento del suelo hasta el cierre del permiso.\n\nVerás los peligros típicos, la estabilidad de taludes según el tipo de suelo, y los sistemas de protección: entibado, talud y apuntalamiento. También tratarás las interferencias con redes enterradas, los accesos, el acopio de material y los bordes, y la inspección diaria con el permiso de excavación.\n\nSe aplica a obras de saneamiento, vialidad y edificación en el Perú.",
+    "dirigido_a": "Supervisores de seguridad, ingenieros residentes, capataces, topógrafos y técnicos que dirigen o inspeccionan zanjas y excavaciones.",
+    "requisitos": [
+      "Nociones de seguridad en obra",
+      "Conocimientos básicos de IPERC (deseable)"
+    ],
+    "objetivos": [
+      "Identificar los peligros asociados a excavaciones y zanjas",
+      "Reconocer tipos de suelo y su efecto en la estabilidad de taludes",
+      "Seleccionar el sistema de protección adecuado",
+      "Prevenir daños por interferencias con redes de servicios enterradas",
+      "Verificar accesos, salidas, acopio y bordes de la excavación",
+      "Realizar la inspección diaria y gestionar el permiso de excavación"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 15
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 20
+      },
+      {
+        "orden": 3,
+        "tipo": "video",
+        "duracion_min": 20
+      },
+      {
+        "orden": 4,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 5,
+        "tipo": "texto",
+        "duracion_min": 15
+      },
+      {
+        "orden": 6,
+        "tipo": "texto",
+        "duracion_min": 25
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿El curso reemplaza un estudio de suelos?",
+        "respuesta": "No. Enseña a reconocer condiciones y a supervisar; el diseño de la excavación depende de los estudios y del criterio del ingeniero responsable."
+      },
+      {
+        "pregunta": "¿Qué normas se consideran?",
+        "respuesta": "Se toman como referencia la Norma G.050 de Seguridad durante la Construcción del Reglamento Nacional de Edificaciones y la normativa de SST aplicable [VERIFICAR]."
+      },
+      {
+        "pregunta": "¿Sirve para obras pequeñas?",
+        "respuesta": "Sí. Las zanjas de instalación de agua, desagüe o cableado presentan los mismos peligros que obras mayores."
+      }
+    ]
+  },
+  {
+    "slug": "seguridad-en-trabajos-en-frio-y-en-caliente",
+    "resumen": "Distingue trabajos en frío y en caliente, conoce sus peligros y aprende a aplicar permisos, control de ignición y vigía contra incendios.",
+    "descripcion": "Soldar, cortar o esmerilar puede generar chispas que inician un incendio a metros de distancia. Este curso explica cómo controlar esas fuentes de ignición y cómo trabajar de forma segura tanto en caliente como en frío.\n\nDiferenciarás ambos tipos de trabajo, revisarás los peligros de incendio, explosión, humos y quemaduras, y aprenderás a gestionar el permiso de trabajo en caliente. También verás el rol del vigía contra incendios y los controles en trabajos en frío, como el aislamiento de energías y el bloqueo.\n\nIncluye casos prácticos de obras y plantas industriales.",
+    "dirigido_a": "Soldadores, técnicos de mantenimiento, supervisores de SST, vigías y personal que emite o aprueba permisos de trabajo.",
+    "requisitos": [
+      "Nociones básicas de seguridad en el trabajo"
+    ],
+    "objetivos": [
+      "Diferenciar un trabajo en caliente de uno en frío",
+      "Reconocer los peligros de incendio, explosión, humos y quemaduras",
+      "Gestionar un permiso de trabajo en caliente",
+      "Aplicar controles de fuentes de ignición y vigilancia contra incendios",
+      "Aplicar aislamiento de energías y bloqueo en trabajos en frío"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 15
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 20
+      },
+      {
+        "orden": 3,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 20
+      },
+      {
+        "orden": 5,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 6,
+        "tipo": "audio",
+        "duracion_min": 15
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Un esmerilado se considera trabajo en caliente?",
+        "respuesta": "Sí, porque produce chispas capaces de encender materiales. El curso explica cómo clasificar cada actividad."
+      },
+      {
+        "pregunta": "¿Se cubre el bloqueo y etiquetado?",
+        "respuesta": "Sí, como parte de los trabajos en frío y el aislamiento de energías."
+      },
+      {
+        "pregunta": "¿Se necesita experiencia en soldadura?",
+        "respuesta": "No. Es un curso de seguridad aplicable a quien emite, supervisa o ejecuta este tipo de trabajos."
+      }
+    ]
+  },
+  {
+    "slug": "uso-de-detector-multigases",
+    "resumen": "Aprende a usar un detector multigases: elegir sensores, hacer la prueba de respuesta, medir una atmósfera, interpretar alarmas y registrar los resultados.",
+    "descripcion": "Antes de entrar a un espacio confinado hay que medirlo. Este curso te enseña a usar un detector multigases con criterio, para saber si el aire es seguro o no.\n\nConocerás las atmósferas peligrosas, las partes y sensores del equipo, la prueba de respuesta (bump test) y la calibración. Practicarás la técnica de medición paso a paso, la interpretación de lecturas y alarmas, y el mantenimiento con sus registros.\n\nLos ejemplos provienen de obras de saneamiento, minería y plantas industriales del Perú.",
+    "dirigido_a": "Operarios, vigías, técnicos de mantenimiento, supervisores de SST y personal que mide gases antes o durante trabajos en espacios confinados.",
+    "requisitos": [
+      "Nociones básicas de seguridad en el trabajo"
+    ],
+    "objetivos": [
+      "Reconocer las atmósferas peligrosas y por qué deben medirse",
+      "Identificar las partes y sensores de un detector multigases",
+      "Realizar la prueba de respuesta (bump test) y explicar la calibración",
+      "Aplicar la técnica de medición paso a paso",
+      "Interpretar lecturas y alarmas del equipo",
+      "Llevar el mantenimiento y los registros del detector"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 15
+      },
+      {
+        "orden": 3,
+        "tipo": "video",
+        "duracion_min": 15
+      },
+      {
+        "orden": 4,
+        "tipo": "texto",
+        "duracion_min": 25
+      },
+      {
+        "orden": 5,
+        "tipo": "audio",
+        "duracion_min": 15
+      },
+      {
+        "orden": 6,
+        "tipo": "texto",
+        "duracion_min": 15
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Sirve para cualquier marca de detector?",
+        "respuesta": "Los principios son los mismos en todos los equipos. Siempre debes revisar el manual de tu modelo para los detalles."
+      },
+      {
+        "pregunta": "¿Reemplaza la capacitación del fabricante?",
+        "respuesta": "No. Complementa con criterios de uso seguro; el fabricante da las instrucciones específicas de su equipo."
+      },
+      {
+        "pregunta": "¿Necesito saber química?",
+        "respuesta": "No. Los gases y sus efectos se explican de forma práctica y sin tecnicismos."
+      }
+    ]
+  },
+  {
+    "slug": "trabajos-en-altura",
+    "resumen": "Aprende a prevenir caídas en trabajos en altura: sistema de detención, andamios, escaleras, inspección de equipos y nociones de rescate.",
+    "descripcion": "Las caídas desde altura son una de las principales causas de accidentes graves en obras. Este curso te enseña a trabajar con seguridad cuando existe riesgo de caer.\n\nRevisarás los peligros y las situaciones típicas de caída, y aprenderás a armar y usar un sistema de detención de caídas con anclaje, arnés y conector. Verás también el uso seguro de andamios y escaleras, la inspección de equipos antes de cada uso y las nociones de rescate, incluido el trauma por suspensión.\n\nSe basa en las prácticas exigidas en obras peruanas y en la Ley 29783.",
+    "dirigido_a": "Operarios, obreros de construcción, montajistas, técnicos de mantenimiento, supervisores de seguridad y personal que trabaja con riesgo de caída desde altura.",
+    "requisitos": [
+      "No se requieren conocimientos previos",
+      "Aptitud médica para trabajo en altura (indispensable para la práctica en campo)"
+    ],
+    "objetivos": [
+      "Identificar los peligros de caída en el puesto de trabajo",
+      "Armar y usar un sistema de detención de caídas",
+      "Usar andamios y escaleras de forma segura",
+      "Inspeccionar el equipo antes de cada uso",
+      "Describir las acciones básicas de rescate y el trauma por suspensión"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 15
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 20
+      },
+      {
+        "orden": 3,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 20
+      },
+      {
+        "orden": 5,
+        "tipo": "video",
+        "duracion_min": 20
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿El curso me habilita para trabajar en altura?",
+        "respuesta": "Te brinda la formación teórica. La práctica con equipos y la aptitud médica deben complementarse según los requisitos de tu empleador."
+      },
+      {
+        "pregunta": "¿Qué normas se consideran?",
+        "respuesta": "La Ley 29783, su reglamento y la Norma G.050 del Reglamento Nacional de Edificaciones [VERIFICAR]."
+      },
+      {
+        "pregunta": "¿Se enseña a rescatar a un compañero?",
+        "respuesta": "Se explican las nociones y los plazos críticos del trauma por suspensión. El rescate práctico requiere entrenamiento presencial."
+      }
+    ]
+  },
+  {
+    "slug": "trabajos-en-espacios-confinados",
+    "resumen": "Aprende a identificar, evaluar y controlar el ingreso a espacios confinados: peligros, permiso, ventilación, monitoreo de gases y rescate, con un caso en un reservorio.",
+    "descripcion": "Un espacio confinado puede parecer inofensivo y ser mortal por su atmósfera. Este curso te enseña a reconocerlo y a gestionarlo antes de que alguien ingrese.\n\nEstudiarás los peligros atmosféricos y físicos, el permiso de ingreso y los roles del equipo, la ventilación y el monitoreo de gases, y las bases del rescate. El caso final analiza la limpieza de un reservorio de agua paso a paso.\n\nLos ejemplos provienen de obras de saneamiento, plantas y minería en el Perú.",
+    "dirigido_a": "Supervisores de SST, vigías, operarios, técnicos de saneamiento y mantenimiento, y personal que autoriza o participa en ingresos a espacios confinados.",
+    "requisitos": [
+      "Nociones básicas de seguridad en el trabajo",
+      "Haber llevado el curso de Vigía o Detector Multigases (deseable)"
+    ],
+    "objetivos": [
+      "Reconocer cuándo un lugar de trabajo es un espacio confinado",
+      "Identificar peligros atmosféricos y físicos",
+      "Gestionar el permiso de ingreso y los roles del equipo",
+      "Aplicar ventilación y monitoreo continuo de gases",
+      "Describir un plan de rescate adecuado",
+      "Analizar los controles de un caso en un reservorio de agua"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 15
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 20
+      },
+      {
+        "orden": 3,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 20
+      },
+      {
+        "orden": 5,
+        "tipo": "video",
+        "duracion_min": 20
+      },
+      {
+        "orden": 6,
+        "tipo": "texto",
+        "duracion_min": 25
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Qué diferencia hay entre este curso y el de Vigía?",
+        "respuesta": "El de Vigía se centra en una función; este abarca todo el proceso de ingreso, permisos, ventilación, monitoreo y rescate."
+      },
+      {
+        "pregunta": "¿Se enseña a usar el detector de gases?",
+        "respuesta": "Se explica su rol en el monitoreo. Para un manejo detallado existe el curso Uso de Detector Multigases."
+      },
+      {
+        "pregunta": "¿Aplica fuera de obras de agua?",
+        "respuesta": "Sí. Las bases sirven para tanques, silos, cámaras, alcantarillas y otros espacios similares."
+      }
+    ]
+  }
+]

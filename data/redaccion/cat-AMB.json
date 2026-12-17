@@ -1,0 +1,743 @@
+[
+  {
+    "slug": "monitor-de-seguridad-ambiental",
+    "resumen": "Aprende a cumplir el rol de monitor ambiental en obra: identificar impactos, aplicar los instrumentos de gestión, registrar datos de campo y elaborar informes.",
+    "descripcion": "El monitor ambiental es quien verifica, día a día, que una obra o proyecto cumpla los compromisos ambientales asumidos ante la autoridad. Su trabajo combina conocimiento de la norma, observación en campo y buen registro.\n\nEn este curso recorres el marco legal ambiental peruano, aprendes a reconocer aspectos e impactos ambientales y entiendes cómo se usan los instrumentos de gestión ambiental aprobados para cada proyecto.\n\nLuego pasas a la práctica: cómo hacer el monitoreo y llevar registros de campo, cómo manejar residuos y sustancias peligrosas y cómo redactar informes claros que respalden tu trabajo ante una supervisión.",
+    "dirigido_a": "Personas que van a trabajar o ya trabajan como monitores ambientales, supervisores de obra, asistentes de medio ambiente o responsables ambientales de contratistas.",
+    "requisitos": [
+      "Educación secundaria completa",
+      "Manejar un procesador de textos básico para elaborar informes"
+    ],
+    "objetivos": [
+      "Describir las funciones del monitor ambiental en obras y proyectos",
+      "Reconocer las normas ambientales peruanas que aplican a tu proyecto",
+      "Identificar aspectos e impactos ambientales de una actividad",
+      "Interpretar los compromisos de un instrumento de gestión ambiental",
+      "Registrar datos de campo de forma ordenada y verificable",
+      "Redactar un informe ambiental básico"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 2,
+        "tipo": "texto",
+        "duracion_min": 25
+      },
+      {
+        "orden": 3,
+        "tipo": "video",
+        "duracion_min": 15
+      },
+      {
+        "orden": 4,
+        "tipo": "texto",
+        "duracion_min": 25
+      },
+      {
+        "orden": 5,
+        "tipo": "video",
+        "duracion_min": 20
+      },
+      {
+        "orden": 6,
+        "tipo": "audio",
+        "duracion_min": 15
+      },
+      {
+        "orden": 7,
+        "tipo": "texto",
+        "duracion_min": 20
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Necesito experiencia previa como monitor ambiental?",
+        "respuesta": "No. El curso parte de lo básico, aunque conocer cómo funciona una obra te ayudará a aplicar mejor los ejemplos."
+      },
+      {
+        "pregunta": "¿Qué normas se revisan?",
+        "respuesta": "Se trabaja con la Ley General del Ambiente (Ley 28611), el SEIA y los instrumentos de gestión que cada proyecto tiene aprobados."
+      },
+      {
+        "pregunta": "¿Sirve para obras de edificación y de saneamiento?",
+        "respuesta": "Sí. Los ejemplos incluyen obras civiles urbanas y rurales, y el método de registro se adapta a cualquier tipo de proyecto."
+      }
+    ]
+  },
+  {
+    "slug": "seminario-de-gestion-integral-de-residuos-solidos",
+    "resumen": "Conoce cómo se gestionan los residuos sólidos en el Perú, desde la segregación en la fuente hasta la disposición final, y arma un plan de manejo para tu organización.",
+    "descripcion": "Los residuos sólidos son uno de los problemas ambientales más visibles en ciudades, obras y empresas. Gestionarlos bien reduce costos, evita multas y protege la salud de las personas.\n\nEn este seminario revisas el Decreto Legislativo 1278, Ley de Gestión Integral de Residuos Sólidos, y su reglamento (DS 014-2017-MINAM). Aprendes a clasificar los residuos, a reducirlos y segregarlos en el punto donde se generan y a entender cómo se almacenan, transportan y disponen.\n\nAl final integras todo en un plan de manejo de residuos sólidos que puedas adaptar a una obra, un local o una oficina.",
+    "dirigido_a": "Personal municipal, supervisores de obra, responsables de seguridad y ambiente, estudiantes de ingeniería y emprendedores que generan residuos en su actividad.",
+    "requisitos": [
+      "Educación secundaria completa"
+    ],
+    "objetivos": [
+      "Explicar los principios del Decreto Legislativo 1278",
+      "Clasificar los residuos según su origen y su peligrosidad",
+      "Aplicar medidas de minimización y segregación en la fuente",
+      "Describir las etapas de almacenamiento, transporte y disposición final",
+      "Elaborar un plan de manejo de residuos sólidos básico"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 2,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 3,
+        "tipo": "video",
+        "duracion_min": 15
+      },
+      {
+        "orden": 4,
+        "tipo": "texto",
+        "duracion_min": 25
+      },
+      {
+        "orden": 5,
+        "tipo": "video",
+        "duracion_min": 20
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Es necesario saber de normas ambientales antes de empezar?",
+        "respuesta": "No. El seminario explica la norma desde cero y con ejemplos de obras, municipalidades y empresas."
+      },
+      {
+        "pregunta": "¿Se revisa la normativa vigente?",
+        "respuesta": "Sí. Se trabaja con el DL 1278 y su reglamento. Si la norma cambia, se te indica qué revisar."
+      },
+      {
+        "pregunta": "¿Sirve para una municipalidad pequeña?",
+        "respuesta": "Sí. El plan de manejo se explica de forma modular y puedes adaptarlo al tamaño de tu distrito o de tu organización."
+      }
+    ]
+  },
+  {
+    "slug": "seminario-de-estudio-de-impacto-ambiental",
+    "resumen": "Entiende cómo se prepara un estudio de impacto ambiental en el Perú: categorías del SEIA, línea base, evaluación de impactos, manejo ambiental y participación ciudadana.",
+    "descripcion": "Todo proyecto que pueda alterar el ambiente necesita una certificación ambiental antes de construirse. El estudio de impacto ambiental es la herramienta que sustenta esa decisión.\n\nEn este seminario conoces el Sistema Nacional de Evaluación de Impacto Ambiental (SEIA) y sus categorías: declaración de impacto ambiental, estudio semidetallado y estudio detallado. Revisas qué es la línea base, cómo se identifican y valoran los impactos y cómo se plantea la estrategia de manejo ambiental.\n\nTambién ves cómo funciona la participación ciudadana y cómo evalúa la autoridad un estudio, para que sepas qué esperar durante el trámite.",
+    "dirigido_a": "Ingenieros, arquitectos y técnicos que participan en la elaboración o revisión de estudios ambientales, así como supervisores y gestores de proyectos de inversión.",
+    "requisitos": [
+      "Conocimientos básicos de gestión de proyectos u obras",
+      "Haber leído un estudio ambiental alguna vez es útil, pero no es obligatorio"
+    ],
+    "objetivos": [
+      "Distinguir las categorías del SEIA y cuándo corresponde cada una",
+      "Describir los componentes de una línea base ambiental y social",
+      "Aplicar un método simple de identificación y valoración de impactos",
+      "Formular medidas de prevención, mitigación y corrección",
+      "Reconocer los mecanismos de participación ciudadana",
+      "Explicar cómo se evalúa y certifica un estudio ambiental"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 25
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 20
+      },
+      {
+        "orden": 3,
+        "tipo": "texto",
+        "duracion_min": 25
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 20
+      },
+      {
+        "orden": 5,
+        "tipo": "audio",
+        "duracion_min": 15
+      },
+      {
+        "orden": 6,
+        "tipo": "texto",
+        "duracion_min": 20
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Me enseña a elaborar un estudio completo?",
+        "respuesta": "Te da la estructura y la lógica de un estudio. Un estudio real exige un equipo y registro ante la autoridad, que el curso no reemplaza."
+      },
+      {
+        "pregunta": "¿En qué ley se basa?",
+        "respuesta": "En la Ley 27446 del SEIA y su reglamento, junto con la Ley General del Ambiente (Ley 28611)."
+      },
+      {
+        "pregunta": "¿Necesito saber de minería o de energía?",
+        "respuesta": "No. Los ejemplos son de obras civiles, saneamiento y vías, y los criterios sirven para cualquier sector."
+      }
+    ]
+  },
+  {
+    "slug": "seminario-de-fiscalizacion-ambiental",
+    "resumen": "Conoce cómo funciona la fiscalización ambiental en el Perú: el rol del OEFA, las supervisiones, el procedimiento sancionador y cómo preparar a tu organización.",
+    "descripcion": "La fiscalización ambiental verifica que las empresas y entidades cumplan sus obligaciones. Entender cómo funciona te ayuda a prevenir sanciones y a responder con orden cuando llega una supervisión.\n\nEn este seminario revisas el Sistema Nacional de Evaluación y Fiscalización Ambiental, las funciones del OEFA y de las entidades de fiscalización ambiental (EFA), y las etapas de una supervisión, incluyendo el acta. Estudias cómo se desarrolla el procedimiento administrativo sancionador y qué medidas administrativas pueden dictarse.\n\nCierras con pautas prácticas para organizar tus registros, designar responsables y atender una visita sin improvisar.",
+    "dirigido_a": "Responsables ambientales, jefes de obra, asesores legales, funcionarios municipales y técnicos que atienden supervisiones o fiscalizaciones ambientales.",
+    "requisitos": [
+      "Conocer los compromisos ambientales de tu organización o proyecto",
+      "Educación secundaria completa"
+    ],
+    "objetivos": [
+      "Explicar la estructura del sistema de fiscalización ambiental",
+      "Diferenciar las funciones del OEFA y de las EFA",
+      "Describir las etapas de una supervisión ambiental",
+      "Reconocer las fases del procedimiento administrativo sancionador",
+      "Preparar un protocolo interno para atender una supervisión"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 2,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 3,
+        "tipo": "video",
+        "duracion_min": 20
+      },
+      {
+        "orden": 4,
+        "tipo": "audio",
+        "duracion_min": 20
+      },
+      {
+        "orden": 5,
+        "tipo": "texto",
+        "duracion_min": 25
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Es un curso legal o técnico?",
+        "respuesta": "Es práctico. Explica la norma en lenguaje claro y se enfoca en lo que debe hacer una organización antes, durante y después de una supervisión."
+      },
+      {
+        "pregunta": "¿Me convierte en fiscalizador?",
+        "respuesta": "No. Es una formación para quienes son fiscalizados o apoyan a su organización, y para quienes quieren entender el proceso."
+      },
+      {
+        "pregunta": "¿Cita normas específicas?",
+        "respuesta": "Sí, el sistema se basa en la Ley 29325 del SINEFA. Los reglamentos específicos se señalan en las clases para que los consultes en su versión vigente."
+      }
+    ]
+  },
+  {
+    "slug": "economia-circular",
+    "resumen": "Descubre qué es la economía circular, cómo cambia los modelos de negocio y cómo aplicarla en la construcción y en otros sectores del Perú.",
+    "descripcion": "La economía lineal toma recursos, fabrica, usa y desecha. La economía circular propone lo contrario: mantener los materiales en uso el mayor tiempo posible y reducir los residuos desde el diseño.\n\nEn este curso comparas ambos modelos, revisas los principios de la circularidad y analizas ejemplos de negocios que ya los aplican. Dedicas una clase a la construcción, donde el reuso de materiales y la reducción de escombros pueden bajar costos y mejorar la obra.\n\nTambién conoces la hoja de ruta del país y resuelves un caso práctico para identificar oportunidades de mejora en una organización real.",
+    "dirigido_a": "Profesionales de obras, emprendedores, estudiantes y personal de empresas o municipalidades que quieren reducir residuos y costos con un enfoque circular.",
+    "requisitos": [
+      "Educación secundaria completa",
+      "Interés por mejorar procesos y reducir residuos"
+    ],
+    "objetivos": [
+      "Diferenciar la economía lineal de la economía circular",
+      "Reconocer los principios de la circularidad en productos y servicios",
+      "Identificar oportunidades de circularidad en la construcción",
+      "Explicar los avances de la política peruana en economía circular",
+      "Proponer una acción de mejora en un caso práctico"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 15
+      },
+      {
+        "orden": 3,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 4,
+        "tipo": "audio",
+        "duracion_min": 15
+      },
+      {
+        "orden": 5,
+        "tipo": "texto",
+        "duracion_min": 25
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Necesito conocimientos de ambiente?",
+        "respuesta": "No. El curso es introductorio y usa ejemplos cotidianos y de obra."
+      },
+      {
+        "pregunta": "¿Sirve para quien tiene un negocio pequeño?",
+        "respuesta": "Sí. Se muestran ideas de bajo costo que una pyme puede aplicar, como reuso de envases, reparación y compras con menos residuos."
+      },
+      {
+        "pregunta": "¿Hay una norma única de economía circular?",
+        "respuesta": "No existe un solo documento. El curso resume las políticas y hojas de ruta del país [VERIFICAR] y te indica cómo consultar su versión actual."
+      }
+    ]
+  },
+  {
+    "slug": "monitoreo-de-la-calidad-ambiental-aire",
+    "resumen": "Aprende a diseñar y ejecutar un monitoreo de calidad del aire: contaminantes, ECA, puntos de muestreo, equipos, cadena de custodia e interpretación de resultados.",
+    "descripcion": "Medir la calidad del aire permite saber si las personas están expuestas a niveles de contaminación que afectan su salud. Un monitoreo bien hecho exige método, equipos adecuados y registros confiables.\n\nEn este curso identificas los contaminantes más comunes y sus fuentes, y estudias los Estándares de Calidad Ambiental para aire (DS 003-2017-MINAM). Aprendes a decidir dónde y cuándo ubicar los puntos de monitoreo, qué equipos y métodos usar y cómo conservar la cadena de custodia hasta el laboratorio.\n\nAl final interpretas resultados frente al ECA y redactas un informe técnico claro.",
+    "dirigido_a": "Técnicos y profesionales ambientales, supervisores de obra, personal de laboratorios y de municipalidades que realizan o revisan monitoreos de aire.",
+    "requisitos": [
+      "Nociones básicas de química o de ingeniería",
+      "Haber trabajado con tablas de datos en hoja de cálculo"
+    ],
+    "objetivos": [
+      "Reconocer los principales contaminantes del aire y sus fuentes",
+      "Aplicar los ECA para aire a un caso de monitoreo",
+      "Proponer ubicaciones de puntos de monitoreo con criterio técnico",
+      "Describir los equipos y métodos de muestreo más usados",
+      "Llenar una cadena de custodia sin omisiones",
+      "Interpretar resultados y redactar un informe"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 25
+      },
+      {
+        "orden": 2,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 3,
+        "tipo": "video",
+        "duracion_min": 20
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 5,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 6,
+        "tipo": "texto",
+        "duracion_min": 25
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Necesito tener equipos de monitoreo?",
+        "respuesta": "No. El curso explica cómo funcionan y cómo se usan, y no exige que tengas equipos propios."
+      },
+      {
+        "pregunta": "¿Qué norma se usa como referencia?",
+        "respuesta": "El Decreto Supremo 003-2017-MINAM, que aprueba los Estándares de Calidad Ambiental para aire."
+      },
+      {
+        "pregunta": "¿Me habilita para firmar un informe de monitoreo?",
+        "respuesta": "No. Te enseña el método y el contenido del informe. Quién puede firmar o realizar monitoreos lo define la autoridad competente en cada caso."
+      }
+    ]
+  },
+  {
+    "slug": "monitoreo-de-la-calidad-ambiental-agua",
+    "resumen": "Aprende a monitorear la calidad del agua: parámetros, ECA, protocolo de la ANA, toma y preservación de muestras, mediciones de campo e informe.",
+    "descripcion": "El agua de ríos, lagunas y quebradas es un recurso para consumo, riego y ecosistemas. Monitorear su calidad exige seguir protocolos para que los resultados sean confiables y comparables.\n\nEn este curso estudias los parámetros físicos, químicos y microbiológicos más comunes y los Estándares de Calidad Ambiental para agua (DS 004-2017-MINAM) con sus categorías. Revisas el protocolo nacional de monitoreo de recursos hídricos [VERIFICAR] y practicas, paso a paso, cómo tomar, preservar y transportar muestras.\n\nTambién aprendes a hacer mediciones de campo con equipos portátiles y a presentar los resultados en un informe ordenado.",
+    "dirigido_a": "Técnicos y profesionales ambientales, supervisores de obras de saneamiento, personal de empresas de agua y de laboratorios y estudiantes de ingeniería.",
+    "requisitos": [
+      "Nociones básicas de química o de ingeniería",
+      "Capacidad para leer tablas y gráficos"
+    ],
+    "objetivos": [
+      "Distinguir los parámetros físicos, químicos y microbiológicos de calidad del agua",
+      "Identificar la categoría de ECA que corresponde a un cuerpo de agua",
+      "Aplicar el protocolo de monitoreo en la planificación de una campaña",
+      "Realizar la toma y preservación de muestras con el método correcto",
+      "Registrar mediciones de campo con equipos portátiles",
+      "Presentar resultados en un informe de monitoreo"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 25
+      },
+      {
+        "orden": 2,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 3,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 20
+      },
+      {
+        "orden": 5,
+        "tipo": "video",
+        "duracion_min": 15
+      },
+      {
+        "orden": 6,
+        "tipo": "texto",
+        "duracion_min": 25
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Necesito equipos de laboratorio?",
+        "respuesta": "No. El curso explica el trabajo de campo y el papel del laboratorio, pero no exige que tengas equipos."
+      },
+      {
+        "pregunta": "¿Qué norma se usa como base?",
+        "respuesta": "El Decreto Supremo 004-2017-MINAM, que aprueba los ECA para agua, junto con el protocolo nacional de monitoreo [VERIFICAR]."
+      },
+      {
+        "pregunta": "¿Sirve para agua de consumo y para agua residual?",
+        "respuesta": "El enfoque principal es agua superficial y ECA. Se mencionan diferencias con otros usos para que sepas qué norma consultar en cada caso."
+      }
+    ]
+  },
+  {
+    "slug": "monitoreo-de-la-calidad-ambiental-suelo",
+    "resumen": "Aprende a evaluar suelos potencialmente contaminados: fuentes, ECA, plan de muestreo, técnicas de campo, cadena de custodia y criterios de remediación.",
+    "descripcion": "El suelo puede contaminarse por derrames, residuos o actividades industriales y su recuperación suele ser lenta y costosa. Detectarlo a tiempo y con método marca la diferencia.\n\nEn este curso identificas las fuentes de contaminación del suelo y estudias los Estándares de Calidad Ambiental para suelo (DS 011-2017-MINAM). Aprendes a elaborar un plan de muestreo, a aplicar las técnicas en campo y a cuidar la cadena de custodia hasta el laboratorio.\n\nFinalmente interpretas los resultados y conoces las opciones de remediación para decidir los siguientes pasos.",
+    "dirigido_a": "Técnicos y profesionales ambientales, supervisores de obra, personal de estaciones de servicio, talleres e industrias, y estudiantes de ingeniería.",
+    "requisitos": [
+      "Nociones básicas de química o de ingeniería"
+    ],
+    "objetivos": [
+      "Reconocer las fuentes comunes de contaminación del suelo",
+      "Aplicar los ECA para suelo a un caso concreto",
+      "Elaborar un plan de muestreo con puntos y parámetros justificados",
+      "Aplicar técnicas de muestreo y completar una cadena de custodia",
+      "Interpretar resultados y plantear alternativas de remediación"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 2,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 3,
+        "tipo": "video",
+        "duracion_min": 20
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 5,
+        "tipo": "texto",
+        "duracion_min": 25
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Es necesario conocer de geología?",
+        "respuesta": "No. Se explican los conceptos necesarios con ejemplos de obras y de estaciones de servicio."
+      },
+      {
+        "pregunta": "¿Qué norma se revisa?",
+        "respuesta": "El Decreto Supremo 011-2017-MINAM, que aprueba los ECA para suelo."
+      },
+      {
+        "pregunta": "¿Se estudian técnicas de remediación en detalle?",
+        "respuesta": "Se presentan las alternativas más usadas y sus criterios de elección. El diseño detallado de una remediación requiere estudios específicos."
+      }
+    ]
+  },
+  {
+    "slug": "ruido-ambiental",
+    "resumen": "Aprende a medir y controlar el ruido ambiental: conceptos básicos, ECA por zonas, uso del sonómetro, procedimiento de campo y medidas de control en obras.",
+    "descripcion": "El ruido es uno de los reclamos más frecuentes cerca de obras, locales y vías. Medirlo bien y controlarlo evita conflictos con los vecinos y observaciones de la autoridad.\n\nEn este curso repasas los fundamentos del sonido y el decibel y conoces los Estándares de Calidad Ambiental para ruido (DS 085-2003-PCM) y las zonas de aplicación. Aprendes qué tipos de sonómetros existen, cómo se calibran y cómo se realiza la medición en campo.\n\nPor último analizas el ruido en obras, propones medidas de control y redactas el informe de monitoreo.",
+    "dirigido_a": "Supervisores de obra, monitores ambientales, personal municipal de fiscalización, técnicos de seguridad y estudiantes de ingeniería.",
+    "requisitos": [
+      "Educación secundaria completa",
+      "Manejo básico de hojas de cálculo"
+    ],
+    "objetivos": [
+      "Explicar los conceptos de nivel de presión sonora y decibel",
+      "Identificar la zona de aplicación y el límite que corresponde",
+      "Reconocer el tipo de sonómetro adecuado y su calibración",
+      "Ejecutar un procedimiento de medición en campo",
+      "Proponer medidas de control del ruido en una obra",
+      "Elaborar un informe de monitoreo de ruido"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 2,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 3,
+        "tipo": "video",
+        "duracion_min": 15
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 5,
+        "tipo": "audio",
+        "duracion_min": 15
+      },
+      {
+        "orden": 6,
+        "tipo": "texto",
+        "duracion_min": 25
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Necesito un sonómetro para llevar el curso?",
+        "respuesta": "No. Se explica su funcionamiento con imágenes y videos. Un equipo propio es útil si quieres practicar."
+      },
+      {
+        "pregunta": "¿Qué norma se utiliza?",
+        "respuesta": "El Decreto Supremo 085-2003-PCM, que aprueba el reglamento de estándares de calidad ambiental para ruido."
+      },
+      {
+        "pregunta": "¿Sirve para atender quejas de vecinos?",
+        "respuesta": "Sí. Aprendes a medir con método y a documentar la medición, que es lo que se requiere para responder una queja."
+      }
+    ]
+  },
+  {
+    "slug": "sistema-de-gestion-ambiental-iso-14001",
+    "resumen": "Comprende los requisitos de la norma ISO 14001 y aprende a diseñar, implementar y evaluar un sistema de gestión ambiental, incluida la auditoría y la mejora continua.",
+    "descripcion": "La ISO 14001 es la norma internacional más usada para ordenar la gestión ambiental de una organización. Su valor está en convertir buenas intenciones en procesos, responsables y registros.\n\nEn este curso recorres la estructura de la versión 2015, desde el contexto de la organización y las partes interesadas hasta la identificación de aspectos ambientales y requisitos legales. Aprendes a fijar objetivos, a definir controles operacionales y a evaluar el desempeño mediante auditorías internas.\n\nCierras con el ciclo de mejora continua y los pasos para una certificación, para que puedas liderar o apoyar su implementación.",
+    "dirigido_a": "Responsables de gestión ambiental, coordinadores de calidad y seguridad, auditores internos, jefes de proyecto y consultores que implementan sistemas de gestión.",
+    "requisitos": [
+      "Conocer los conceptos básicos de gestión ambiental",
+      "Tener nociones de sistemas de gestión de calidad o de seguridad es útil"
+    ],
+    "objetivos": [
+      "Describir la estructura y los requisitos de la ISO 14001",
+      "Analizar el contexto y las partes interesadas de una organización",
+      "Identificar aspectos ambientales y requisitos legales aplicables",
+      "Definir objetivos ambientales y controles operacionales",
+      "Planificar una auditoría interna del sistema",
+      "Explicar los pasos hacia la certificación y la mejora continua"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 25
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 20
+      },
+      {
+        "orden": 3,
+        "tipo": "texto",
+        "duracion_min": 25
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 5,
+        "tipo": "texto",
+        "duracion_min": 25
+      },
+      {
+        "orden": 6,
+        "tipo": "audio",
+        "duracion_min": 15
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Necesito tener la norma ISO 14001 a mano?",
+        "respuesta": "Es recomendable. El curso explica sus requisitos con ejemplos, pero la norma completa se adquiere por separado."
+      },
+      {
+        "pregunta": "¿Me habilita como auditor de certificación?",
+        "respuesta": "No. Aprendes a implementar el sistema y a auditarlo internamente. La certificación la emiten organismos acreditados."
+      },
+      {
+        "pregunta": "¿Qué nivel previo se necesita?",
+        "respuesta": "Es un curso avanzado: conviene que ya conozcas la gestión ambiental básica o hayas trabajado con algún sistema de gestión."
+      }
+    ]
+  },
+  {
+    "slug": "huella-de-carbono",
+    "resumen": "Aprende a calcular la huella de carbono de una organización, usar la plataforma Huella de Carbono Perú del MINAM y plantear acciones de reducción.",
+    "descripcion": "La huella de carbono mide las emisiones de gases de efecto invernadero asociadas a una actividad. Conocerla es el primer paso para reducirla y para cumplir las exigencias de clientes, financiadores y autoridades.\n\nEn este curso entiendes cómo los gases de efecto invernadero se relacionan con el cambio climático y qué significan los alcances 1, 2 y 3. Aprendes a calcular emisiones con factores de emisión y a usar la plataforma Huella de Carbono Perú del MINAM.\n\nTambién exploras estrategias de reducción y compensación, con ejemplos de obras, oficinas y transporte.",
+    "dirigido_a": "Responsables ambientales, ingenieros, administradores y emprendedores que quieren medir y reducir las emisiones de su empresa, obra o institución.",
+    "requisitos": [
+      "Dominio básico de hoja de cálculo",
+      "Tener a mano datos de consumo de energía o combustible de una organización para practicar"
+    ],
+    "objetivos": [
+      "Explicar la relación entre gases de efecto invernadero y cambio climático",
+      "Diferenciar los alcances 1, 2 y 3 de una huella de carbono",
+      "Calcular emisiones usando datos de actividad y factores de emisión",
+      "Registrar un cálculo en la plataforma Huella de Carbono Perú",
+      "Priorizar acciones de reducción y compensación"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 2,
+        "tipo": "video",
+        "duracion_min": 15
+      },
+      {
+        "orden": 3,
+        "tipo": "video",
+        "duracion_min": 25
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 20
+      },
+      {
+        "orden": 5,
+        "tipo": "texto",
+        "duracion_min": 25
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Necesito un software especial?",
+        "respuesta": "No. Basta con una hoja de cálculo y acceso a internet para revisar la plataforma del MINAM."
+      },
+      {
+        "pregunta": "¿Se calcula la huella de una persona o de una empresa?",
+        "respuesta": "El curso se centra en organizaciones, obras y proyectos, aunque el método sirve también para eventos o productos."
+      },
+      {
+        "pregunta": "¿En qué estándar se basa el cálculo?",
+        "respuesta": "Se explica el método del GHG Protocol, de uso internacional, y su aplicación en la plataforma peruana."
+      }
+    ]
+  },
+  {
+    "slug": "gestion-de-residuos-de-la-construccion-y-demolicion",
+    "resumen": "Aprende a manejar los residuos de obra: normativa, clasificación, plan de manejo, segregación, transporte autorizado, reaprovechamiento y declaración anual.",
+    "descripcion": "Una obra genera escombros, desmonte, madera, metales y residuos peligrosos que deben manejarse con orden. Hacerlo bien evita sanciones, accidentes y gastos innecesarios.\n\nEn este curso revisas el marco normativo aplicable a los residuos de construcción y demolición, incluido el reglamento específico del sector vivienda [VERIFICAR], y aprendes a clasificar los residuos de obra. Elaboras un plan de manejo, defines cómo segregar y acopiar y verificas que el transporte y la disposición sean realizados por operadores autorizados.\n\nAl final conoces opciones de reaprovechamiento, los requisitos de las escombreras autorizadas y los registros que debes llevar.",
+    "dirigido_a": "Residentes y supervisores de obra, responsables ambientales, contratistas, personal municipal y estudiantes de ingeniería civil y arquitectura.",
+    "requisitos": [
+      "Conocer cómo se organiza una obra de construcción",
+      "Educación secundaria completa"
+    ],
+    "objetivos": [
+      "Reconocer las normas que regulan los residuos de construcción",
+      "Clasificar los residuos de una obra según su tipo y peligrosidad",
+      "Elaborar un plan de manejo de residuos de obra",
+      "Organizar la segregación, el acopio y el transporte con operadores autorizados",
+      "Identificar alternativas de reaprovechamiento y disposición en escombreras autorizadas",
+      "Llevar los registros y la declaración anual"
+    ],
+    "clases": [
+      {
+        "orden": 1,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 2,
+        "tipo": "texto",
+        "duracion_min": 20
+      },
+      {
+        "orden": 3,
+        "tipo": "video",
+        "duracion_min": 20
+      },
+      {
+        "orden": 4,
+        "tipo": "video",
+        "duracion_min": 20
+      },
+      {
+        "orden": 5,
+        "tipo": "audio",
+        "duracion_min": 15
+      },
+      {
+        "orden": 6,
+        "tipo": "texto",
+        "duracion_min": 25
+      }
+    ],
+    "faqs": [
+      {
+        "pregunta": "¿Aplica a obras pequeñas, como una vivienda?",
+        "respuesta": "Sí. Se explican las obligaciones según el tamaño de la obra y cómo adaptar los registros a proyectos pequeños."
+      },
+      {
+        "pregunta": "¿Qué normas se revisan?",
+        "respuesta": "El DL 1278 y su reglamento, además del reglamento de residuos de construcción y demolición [VERIFICAR]; se indica cómo consultar su versión vigente."
+      },
+      {
+        "pregunta": "¿Sirve para contratistas y para entidades públicas?",
+        "respuesta": "Sí. Los ejemplos incluyen obras privadas y obras públicas, y se aclara qué le corresponde a cada actor."
+      }
+    ]
+  }
+]

@@ -14,6 +14,7 @@ export function MobileMenu({ items, categorias }: { items: ItemMenu[]; categoria
 
   useEffect(() => {
     if (!abierto) return;
+    const disparador = abrirRef.current;
     cerrarRef.current?.focus();
     const onKey = (e: KeyboardEvent) => e.key === "Escape" && setAbierto(false);
     document.addEventListener("keydown", onKey);
@@ -21,7 +22,7 @@ export function MobileMenu({ items, categorias }: { items: ItemMenu[]; categoria
     return () => {
       document.removeEventListener("keydown", onKey);
       document.body.style.overflow = "";
-      abrirRef.current?.focus();
+      disparador?.focus();
     };
   }, [abierto]);
 

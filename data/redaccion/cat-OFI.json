@@ -1,0 +1,366 @@
+[
+  {
+    "slug": "excel-basico",
+    "resumen": "Aprende a manejar hojas de cálculo en Excel: ingresar datos, usar fórmulas y funciones, ordenar, graficar e imprimir tus reportes con orden y buena presentación.",
+    "descripcion": "Excel es la herramienta que más se usa en oficinas, obras y áreas administrativas del Perú para llevar listas, presupuestos, asistencias y reportes. Este curso te enseña a usarlo desde cero, sin suponer que ya sabes algo.\n\nPartirás por la interfaz, las celdas y los formatos. Luego escribirás tus primeras fórmulas, entenderás la diferencia entre referencias relativas y absolutas y usarás funciones como SUMA, PROMEDIO y SI. Trabajarás con una lista de materiales, una planilla de asistencia y un cuadro de gastos de una obra pequeña.\n\nAl final aprenderás a ordenar y filtrar datos, crear gráficos claros y preparar la impresión para que tus hojas salgan completas y legibles.",
+    "dirigido_a": "Asistentes administrativos, estudiantes, técnicos y profesionales que usan Excel poco o nunca y quieren trabajar con orden y rapidez.",
+    "requisitos": [
+      "Saber usar Windows, mouse y teclado a nivel de usuario.",
+      "Contar con Microsoft Excel 2016 o superior (también sirve Microsoft 365)."
+    ],
+    "objetivos": [
+      "Reconocer la interfaz de Excel y dar formato a celdas, filas y columnas.",
+      "Escribir fórmulas con referencias relativas, absolutas y mixtas.",
+      "Aplicar las funciones SUMA, PROMEDIO, MAX, MIN y SI en casos de oficina y obra.",
+      "Ordenar y filtrar listas de datos sin perder información.",
+      "Crear gráficos de columnas, barras y circulares con títulos y etiquetas claros.",
+      "Configurar la página para imprimir reportes completos."
+    ],
+    "clases": [
+      {"orden": 1, "tipo": "video", "duracion_min": 20},
+      {"orden": 2, "tipo": "video", "duracion_min": 25},
+      {"orden": 3, "tipo": "texto", "duracion_min": 25},
+      {"orden": 4, "tipo": "video", "duracion_min": 15},
+      {"orden": 5, "tipo": "texto", "duracion_min": 20},
+      {"orden": 6, "tipo": "texto", "duracion_min": 15}
+    ],
+    "faqs": [
+      {"pregunta": "¿Qué versión de Excel necesito?", "respuesta": "Sirve Excel 2016 o superior y también Microsoft 365. Los ejemplos funcionan igual en todas; solo cambia el aspecto de algunos botones."},
+      {"pregunta": "¿Necesito saber algo de Excel antes de empezar?", "respuesta": "No. El curso parte desde cero, con la interfaz y el manejo de celdas. Solo necesitas saber usar Windows a nivel de usuario."},
+      {"pregunta": "¿Sirve si uso Excel en el celular o en LibreOffice?", "respuesta": "Los conceptos sirven, pero el curso está pensado para Excel de escritorio. En otros programas algunos menús y funciones tienen nombres distintos."}
+    ]
+  },
+  {
+    "slug": "excel-intermedio",
+    "resumen": "Domina funciones lógicas, BUSCARX, formato condicional, validación de datos y tablas dinámicas para analizar información y armar reportes confiables en Excel.",
+    "descripcion": "Cuando las listas crecen, las fórmulas simples ya no alcanzan. Este curso te lleva al siguiente nivel: combinar condiciones, buscar datos en otras tablas, evitar errores de digitación y resumir miles de filas en pocos clics.\n\nTrabajarás con casos reales de oficina y obra: un registro de proveedores, un control de almacén y un reporte mensual de ventas. Usarás SI anidado, Y, O, BUSCARX, tablas de Excel, formato condicional, listas desplegables y tablas dinámicas con segmentaciones.\n\nCerrarás con funciones de fecha y texto para limpiar datos que llegan desordenados desde otros sistemas, como nombres en mayúsculas, fechas como texto o códigos con espacios.",
+    "dirigido_a": "Profesionales y asistentes que ya usan fórmulas básicas en Excel y necesitan analizar datos, evitar errores y preparar reportes más rápido.",
+    "requisitos": [
+      "Manejar fórmulas básicas y las funciones SUMA, PROMEDIO y SI.",
+      "Contar con Excel 2021 o Microsoft 365 para usar BUSCARX."
+    ],
+    "objetivos": [
+      "Combinar funciones lógicas anidadas con Y, O y SI.",
+      "Buscar datos entre tablas con BUSCARX y otras funciones de búsqueda.",
+      "Convertir rangos en tablas y resaltar datos con formato condicional.",
+      "Configurar validación de datos y listas desplegables para evitar errores.",
+      "Construir tablas dinámicas con segmentaciones para resumir información.",
+      "Limpiar y transformar fechas y textos con funciones de fecha y texto."
+    ],
+    "clases": [
+      {"orden": 1, "tipo": "video", "duracion_min": 25},
+      {"orden": 2, "tipo": "video", "duracion_min": 25},
+      {"orden": 3, "tipo": "texto", "duracion_min": 20},
+      {"orden": 4, "tipo": "texto", "duracion_min": 20},
+      {"orden": 5, "tipo": "video", "duracion_min": 30},
+      {"orden": 6, "tipo": "texto", "duracion_min": 25}
+    ],
+    "faqs": [
+      {"pregunta": "¿Puedo hacer el curso con Excel 2016 o 2019?", "respuesta": "Casi todo sí. BUSCARX solo existe en Excel 2021 y Microsoft 365; en versiones anteriores se explica la alternativa con BUSCARV e INDICE/COINCIDIR."},
+      {"pregunta": "¿Qué nivel previo debo tener?", "respuesta": "Debes manejar fórmulas básicas, referencias y la función SI. Si recién empiezas, conviene llevar antes Excel Básico."},
+      {"pregunta": "¿Sirve para trabajos de administración y contabilidad?", "respuesta": "Sí. Los casos incluyen controles, listados y reportes que se usan en administración, logística y áreas contables."}
+    ]
+  },
+  {
+    "slug": "excel-avanzado-y-macros",
+    "resumen": "Automatiza reportes con funciones de matriz dinámica, Power Query, Power Pivot y macros en VBA, y deja de repetir a mano las mismas tareas en Excel.",
+    "descripcion": "Si cada mes repites los mismos pasos para armar un reporte, este curso te enseña a automatizarlos. Verás las funciones de matriz dinámica, que devuelven varios resultados con una sola fórmula, y Power Query, para importar y limpiar datos de varias fuentes.\n\nLuego modelarás los datos con Power Pivot, relacionarás tablas y crearás medidas sencillas. En la segunda mitad usarás la grabadora de macros, leerás el código VBA que se genera y lo modificarás con variables, ciclos y condiciones simples.\n\nEl curso cierra con un proyecto: automatizar un reporte mensual que consolida varios archivos, aplica formato y se actualiza con un botón.",
+    "dirigido_a": "Usuarios con dominio intermedio de Excel, analistas, administradores y profesionales que preparan reportes repetitivos y quieren automatizarlos.",
+    "requisitos": [
+      "Dominar tablas dinámicas, BUSCARX y funciones lógicas.",
+      "Contar con Excel de Microsoft 365 o Excel 2021 para las funciones de matriz dinámica."
+    ],
+    "objetivos": [
+      "Aplicar FILTRAR, UNICOS, ORDENAR y LET para resolver cálculos con una sola fórmula.",
+      "Importar y transformar datos de varios archivos con Power Query.",
+      "Crear un modelo de datos con relaciones y medidas básicas en Power Pivot.",
+      "Grabar y ejecutar macros para repetir tareas de formato y cálculo.",
+      "Editar código VBA sencillo con variables, condiciones y ciclos.",
+      "Automatizar un reporte mensual de principio a fin."
+    ],
+    "clases": [
+      {"orden": 1, "tipo": "video", "duracion_min": 30},
+      {"orden": 2, "tipo": "video", "duracion_min": 35},
+      {"orden": 3, "tipo": "texto", "duracion_min": 30},
+      {"orden": 4, "tipo": "video", "duracion_min": 25},
+      {"orden": 5, "tipo": "texto", "duracion_min": 40},
+      {"orden": 6, "tipo": "video", "duracion_min": 40}
+    ],
+    "faqs": [
+      {"pregunta": "¿Necesito saber programar para llevar el curso?", "respuesta": "No. La parte de VBA parte de macros grabadas y avanza con ejemplos cortos. Solo necesitas dominar bien Excel intermedio."},
+      {"pregunta": "¿Funciona con cualquier versión de Excel?", "respuesta": "Las funciones de matriz dinámica requieren Excel 2021 o Microsoft 365. Power Query y las macros están disponibles en versiones de escritorio más antiguas."},
+      {"pregunta": "¿Las macros funcionan en Excel para Mac o en línea?", "respuesta": "VBA se ejecuta en Excel de escritorio para Windows. En Excel en línea no se pueden ejecutar macros de VBA."}
+    ]
+  },
+  {
+    "slug": "excel-para-ingenieros",
+    "resumen": "Elabora planillas de metrados, hojas de cálculo, cronogramas con curva S y valorizaciones en Excel, con plantillas reutilizables para tus obras y proyectos.",
+    "descripcion": "Un ingeniero pasa buena parte de su tiempo en Excel: metrados, cálculos, avances y valorizaciones. Este curso reúne esas tareas y te enseña a hacerlas con orden, fórmulas claras y plantillas que puedes reutilizar de obra en obra.\n\nArmarás una planilla de metrados con sumas por partida, una hoja de cálculo para el dimensionamiento de una viga o de una tubería, y un cronograma con su curva S programada y real. Luego controlarás valorizaciones mensuales con avance acumulado, saldo y porcentaje.\n\nTambién verás cómo presentar gráficos técnicos con ejes y unidades correctas, y cómo proteger y documentar tus plantillas para que otros las usen sin dañar las fórmulas.",
+    "dirigido_a": "Ingenieros civiles, arquitectos, supervisores, residentes de obra y estudiantes de ingeniería que quieren calcular y controlar obras con Excel.",
+    "requisitos": [
+      "Manejar fórmulas, referencias y funciones básicas de Excel.",
+      "Conocer conceptos de obra como metrado, partida y valorización."
+    ],
+    "objetivos": [
+      "Elaborar planillas de metrados con sumas por partida y por nivel.",
+      "Construir hojas de cálculo para verificaciones estructurales e hidráulicas sencillas.",
+      "Generar un cronograma con curva S programada y real.",
+      "Controlar valorizaciones con avance acumulado y saldo por partida.",
+      "Crear gráficos técnicos con ejes, unidades y leyendas correctas.",
+      "Proteger y documentar plantillas para reutilizarlas en otros proyectos."
+    ],
+    "clases": [
+      {"orden": 1, "tipo": "video", "duracion_min": 30},
+      {"orden": 2, "tipo": "texto", "duracion_min": 35},
+      {"orden": 3, "tipo": "video", "duracion_min": 30},
+      {"orden": 4, "tipo": "video", "duracion_min": 25},
+      {"orden": 5, "tipo": "texto", "duracion_min": 20},
+      {"orden": 6, "tipo": "texto", "duracion_min": 20}
+    ],
+    "faqs": [
+      {"pregunta": "¿Las hojas de cálculo reemplazan al software de diseño?", "respuesta": "No. Sirven para verificaciones y cálculos de apoyo. El diseño final debe hacerse con el software y la norma que corresponda a tu especialidad."},
+      {"pregunta": "¿Se usa algún software además de Excel?", "respuesta": "No, solo Excel. Puedes tener MS Project o S10 como referencia, pero no son necesarios para llevar el curso."},
+      {"pregunta": "¿Sirve para obras públicas y privadas?", "respuesta": "Sí. Las planillas y los controles se adaptan a ambos tipos de obra. Solo debes ajustar los formatos a lo que pida tu entidad o tu contrato."}
+    ]
+  },
+  {
+    "slug": "word-profesional",
+    "resumen": "Redacta informes, tesis y documentos largos en Word con estilos, índices automáticos, numeración, citas en APA y cartas masivas por combinación de correspondencia.",
+    "descripcion": "Un documento largo mal armado cuesta horas de corrección. Este curso te enseña a trabajar en Word como se hace en un informe profesional: con estilos, secciones y herramientas automáticas que se actualizan solas.\n\nAprenderás a definir estilos de título y de párrafo, generar la tabla de contenido y el índice de figuras, y configurar encabezados y numeración distintos por sección, por ejemplo para carátula, índice y cuerpo. También insertarás citas y referencias en formato APA con el administrador de fuentes.\n\nPor último, usarás la combinación de correspondencia para enviar cartas, constancias y notificaciones personalizadas a partir de una lista en Excel.",
+    "dirigido_a": "Estudiantes, asistentes, ingenieros y profesionales que redactan informes, tesis, expedientes o cartas y quieren documentos ordenados y uniformes.",
+    "requisitos": [
+      "Saber escribir, guardar y abrir documentos en Word.",
+      "Tener Microsoft Word 2016 o superior."
+    ],
+    "objetivos": [
+      "Aplicar y modificar estilos para lograr un formato consistente.",
+      "Generar tablas de contenido e índices de figuras y tablas que se actualicen solos.",
+      "Configurar secciones con encabezados, pies y numeración distintos.",
+      "Insertar citas y referencias bibliográficas en formato APA.",
+      "Ejecutar una combinación de correspondencia con datos de Excel."
+    ],
+    "clases": [
+      {"orden": 1, "tipo": "video", "duracion_min": 20},
+      {"orden": 2, "tipo": "video", "duracion_min": 20},
+      {"orden": 3, "tipo": "texto", "duracion_min": 20},
+      {"orden": 4, "tipo": "texto", "duracion_min": 25},
+      {"orden": 5, "tipo": "video", "duracion_min": 20}
+    ],
+    "faqs": [
+      {"pregunta": "¿Sirve para dar formato a una tesis o informe técnico?", "respuesta": "Sí. El curso se centra en documentos largos: estilos, índice automático, numeración por secciones y citas, que es lo que más piden las tesis y los informes."},
+      {"pregunta": "¿Se explica la norma APA completa?", "respuesta": "Se explica cómo insertar y gestionar citas y referencias en Word con el formato APA. Para casos especiales, revisa siempre el manual de la edición que pida tu institución."},
+      {"pregunta": "¿Qué versión de Word necesito?", "respuesta": "Word 2016 o superior, incluida la versión de Microsoft 365. En versiones antiguas algunos menús cambian de lugar."}
+    ]
+  },
+  {
+    "slug": "powerpoint-para-presentaciones-efectivas",
+    "resumen": "Diseña presentaciones claras y atractivas en PowerPoint: estructura tu mensaje, usa plantillas, gráficos e infografías y aprende técnicas para exponer con seguridad.",
+    "descripcion": "Una buena presentación no tiene más texto, tiene un mensaje claro. En este curso aprenderás a organizar tus ideas antes de abrir PowerPoint y a convertirlas en diapositivas simples, legibles y con un hilo conductor.\n\nTrabajarás con plantillas y patrones de diapositiva, tipografías, colores y alineación. Armarás gráficos e infografías para mostrar datos de avance de obra, cronogramas y comparaciones. Verás cuándo una animación ayuda y cuándo estorba.\n\nLa última clase se enfoca en cómo exponer: manejo de la voz, el tiempo y las preguntas, y uso de la vista del presentador para exponer con apoyo de tus notas.",
+    "dirigido_a": "Estudiantes, profesionales, ingenieros y emprendedores que presentan informes, propuestas o proyectos y quieren comunicarlos con claridad.",
+    "requisitos": [
+      "Saber usar Windows y tener nociones básicas de PowerPoint.",
+      "Contar con PowerPoint 2016 o superior."
+    ],
+    "objetivos": [
+      "Estructurar una presentación con una idea central y un orden lógico.",
+      "Aplicar patrones y plantillas para lograr diseños uniformes.",
+      "Crear gráficos e infografías que expliquen datos de forma clara.",
+      "Usar animaciones y transiciones solo cuando aportan al mensaje.",
+      "Preparar y practicar una exposición con la vista del presentador."
+    ],
+    "clases": [
+      {"orden": 1, "tipo": "texto", "duracion_min": 20},
+      {"orden": 2, "tipo": "video", "duracion_min": 25},
+      {"orden": 3, "tipo": "video", "duracion_min": 20},
+      {"orden": 4, "tipo": "video", "duracion_min": 15},
+      {"orden": 5, "tipo": "audio", "duracion_min": 15}
+    ],
+    "faqs": [
+      {"pregunta": "¿Necesito tener habilidades de diseño?", "respuesta": "No. El curso da reglas simples de diseño, como márgenes, contraste y jerarquía, que puedes aplicar sin ser diseñador."},
+      {"pregunta": "¿Puedo usar Google Slides o Canva en lugar de PowerPoint?", "respuesta": "Los principios de estructura y diseño sirven en cualquier herramienta. Las clases prácticas están hechas en PowerPoint de escritorio."},
+      {"pregunta": "¿Sirve para sustentar una tesis o un proyecto?", "respuesta": "Sí. La clase de estructura y la de exposición se aplican directamente a sustentaciones, reuniones de obra y propuestas a clientes."}
+    ]
+  },
+  {
+    "slug": "power-bi-para-analisis-de-datos",
+    "resumen": "Conecta datos, crea un modelo con relaciones, escribe medidas en DAX y publica dashboards interactivos en Power BI, incluido un tablero de control de obra.",
+    "descripcion": "Power BI permite convertir tablas de Excel o bases de datos en tableros que se actualizan y se comparten. Este curso te lleva desde la conexión de datos hasta la publicación de un dashboard completo.\n\nAprenderás a importar y limpiar datos con el Editor de Power Query, a crear relaciones entre tablas y a escribir tus primeras medidas con DAX, como totales, acumulados y porcentajes de avance. Luego elegirás las visualizaciones adecuadas para cada pregunta y usarás filtros y segmentaciones.\n\nEl proyecto final es un dashboard de control de obra con avance físico y financiero, partidas críticas y comparación entre lo programado y lo ejecutado, que publicarás y compartirás en el servicio de Power BI.",
+    "dirigido_a": "Analistas, ingenieros, administradores y profesionales con Excel intermedio que quieren construir tableros de control y reportes interactivos.",
+    "requisitos": [
+      "Manejar Excel a nivel intermedio, con tablas y tablas dinámicas.",
+      "Instalar Power BI Desktop, que es gratuito y funciona en Windows."
+    ],
+    "objetivos": [
+      "Conectar y transformar datos de Excel y otras fuentes con Power Query.",
+      "Diseñar un modelo de datos con relaciones entre tablas.",
+      "Escribir medidas básicas en DAX para totales, acumulados y porcentajes.",
+      "Elegir y configurar visualizaciones adecuadas para cada tipo de dato.",
+      "Construir un dashboard de control de obra con filtros y segmentaciones.",
+      "Publicar y compartir informes en el servicio de Power BI."
+    ],
+    "clases": [
+      {"orden": 1, "tipo": "video", "duracion_min": 30},
+      {"orden": 2, "tipo": "texto", "duracion_min": 25},
+      {"orden": 3, "tipo": "video", "duracion_min": 35},
+      {"orden": 4, "tipo": "video", "duracion_min": 25},
+      {"orden": 5, "tipo": "video", "duracion_min": 40},
+      {"orden": 6, "tipo": "texto", "duracion_min": 20}
+    ],
+    "faqs": [
+      {"pregunta": "¿Power BI es gratuito?", "respuesta": "Power BI Desktop, con el que se hacen los informes, es gratuito. Para compartir en línea se necesita una cuenta de Microsoft con la licencia que ofrezca tu organización."},
+      {"pregunta": "¿Funciona en Mac?", "respuesta": "Power BI Desktop solo se instala en Windows. En Mac puedes usar una máquina virtual o la versión web, con funciones limitadas."},
+      {"pregunta": "¿Debo saber DAX antes de empezar?", "respuesta": "No. DAX se enseña desde cero con medidas sencillas. Sí conviene tener Excel intermedio, sobre todo tablas dinámicas."}
+    ]
+  },
+  {
+    "slug": "google-workspace-para-equipos",
+    "resumen": "Trabaja en equipo con Drive, Docs, Sheets, Forms, Calendar y Meet: comparte archivos, edita en conjunto y organiza reuniones, encuestas e inspecciones en línea.",
+    "descripcion": "Muchos equipos pierden tiempo enviando archivos por correo y juntando versiones distintas. Con Google Workspace, todos editan el mismo documento al mismo tiempo y el historial queda guardado.\n\nEn este curso aprenderás a organizar carpetas en Drive con permisos claros, a redactar y revisar documentos en Docs con comentarios y sugerencias, y a compartir hojas de cálculo en Sheets con celdas protegidas. Crearás formularios en Forms para encuestas, partes diarios o inspecciones de campo, y verás sus respuestas en una hoja.\n\nTambién programarás reuniones con Calendar y Meet, y armarás un flujo de trabajo simple para que tu equipo sepa quién hace qué y para cuándo.",
+    "dirigido_a": "Coordinadores, asistentes, docentes, supervisores y equipos de trabajo que necesitan colaborar a distancia con herramientas gratuitas de Google.",
+    "requisitos": [
+      "Tener una cuenta de Google, personal o de organización.",
+      "Contar con un navegador actualizado y conexión a internet."
+    ],
+    "objetivos": [
+      "Organizar archivos en Drive con carpetas y permisos de acceso.",
+      "Editar documentos y hojas de cálculo en conjunto con comentarios y sugerencias.",
+      "Crear formularios para encuestas e inspecciones y analizar sus respuestas.",
+      "Programar reuniones en Calendar con enlace de Meet.",
+      "Diseñar un flujo de trabajo en equipo con responsables y fechas."
+    ],
+    "clases": [
+      {"orden": 1, "tipo": "video", "duracion_min": 20},
+      {"orden": 2, "tipo": "video", "duracion_min": 25},
+      {"orden": 3, "tipo": "video", "duracion_min": 20},
+      {"orden": 4, "tipo": "texto", "duracion_min": 15},
+      {"orden": 5, "tipo": "texto", "duracion_min": 20}
+    ],
+    "faqs": [
+      {"pregunta": "¿Necesito pagar una licencia de Google Workspace?", "respuesta": "No para practicar. Con una cuenta gratuita de Google puedes hacer casi todo el curso. Algunas funciones de administración solo existen en cuentas de pago."},
+      {"pregunta": "¿Sirve si mi empresa usa Microsoft 365?", "respuesta": "Sí, como complemento. Muchos equipos usan Google para colaborar con terceros y Microsoft para trabajo interno, y puedes pasar archivos de uno a otro."},
+      {"pregunta": "¿Puedo usarlo desde el celular?", "respuesta": "Sí. Drive, Docs, Sheets, Forms y Meet tienen aplicaciones móviles. El curso se practica mejor en computadora, pero verás qué se puede hacer desde el celular."}
+    ]
+  },
+  {
+    "slug": "inteligencia-artificial-para-profesionales",
+    "resumen": "Aprende a usar IA generativa en tu trabajo: redacta mejores instrucciones, prepara informes, analiza datos y verifica los resultados con criterio y responsabilidad.",
+    "descripcion": "La inteligencia artificial generativa ya forma parte del trabajo diario, pero usarla bien exige método. Este curso te explica, sin tecnicismos, cómo funcionan estas herramientas, qué pueden hacer y en qué se equivocan.\n\nPracticarás la escritura de instrucciones o prompts claros, con contexto, rol y formato esperado. Los aplicarás para redactar informes, cartas y actas, y para analizar tablas y hojas de cálculo, siempre revisando lo que la IA entrega.\n\nTambién tratarás el uso responsable: qué datos no debes compartir, cómo proteger información de clientes y obras, y cómo comprobar cifras, normas y citas antes de usarlas. Cerrarás con casos de ingeniería y de oficina.",
+    "dirigido_a": "Profesionales de cualquier especialidad, asistentes administrativos, ingenieros y estudiantes que quieren usar IA para trabajar más rápido sin perder calidad.",
+    "requisitos": [
+      "Saber usar un navegador y un procesador de texto.",
+      "Tener una cuenta gratuita en alguna herramienta de IA generativa."
+    ],
+    "objetivos": [
+      "Explicar qué es la IA generativa, qué puede hacer y cuáles son sus límites.",
+      "Redactar instrucciones con contexto, rol y formato esperado.",
+      "Elaborar borradores de informes, cartas y resúmenes con apoyo de IA.",
+      "Analizar datos y hojas de cálculo con ayuda de IA y comprobar los resultados.",
+      "Aplicar criterios de privacidad y verificación antes de usar una respuesta.",
+      "Diseñar un flujo de trabajo con IA para tareas de ingeniería y oficina."
+    ],
+    "clases": [
+      {"orden": 1, "tipo": "video", "duracion_min": 20},
+      {"orden": 2, "tipo": "video", "duracion_min": 25},
+      {"orden": 3, "tipo": "texto", "duracion_min": 20},
+      {"orden": 4, "tipo": "texto", "duracion_min": 25},
+      {"orden": 5, "tipo": "audio", "duracion_min": 15},
+      {"orden": 6, "tipo": "texto", "duracion_min": 25}
+    ],
+    "faqs": [
+      {"pregunta": "¿Necesito pagar alguna herramienta de IA?", "respuesta": "No. Los ejercicios se pueden hacer con herramientas gratuitas. Las versiones de pago ofrecen más funciones, pero no son necesarias."},
+      {"pregunta": "¿La IA puede reemplazar mi criterio profesional?", "respuesta": "No. La IA puede equivocarse o inventar datos. El curso insiste en revisar siempre cifras, normas y citas antes de usarlas en un documento."},
+      {"pregunta": "¿Necesito saber programar?", "respuesta": "No. Todo se hace escribiendo instrucciones en lenguaje cotidiano, sin código."}
+    ]
+  },
+  {
+    "slug": "ensamblaje-y-mantenimiento-de-computadoras",
+    "resumen": "Aprende a armar una PC, instalar Windows y controladores, hacer mantenimiento preventivo, diagnosticar fallas comunes y proteger tus datos con copias de seguridad.",
+    "descripcion": "Saber qué hay dentro de una computadora te ahorra visitas al técnico y te ayuda a comprar mejor. Este curso explica cada componente, cómo se elige según el uso y cómo se conecta.\n\nSeguirás el ensamblaje paso a paso: procesador, memoria, almacenamiento, fuente, placa y refrigeración, con las precauciones contra la electricidad estática. Luego instalarás Windows y los controladores, y configurarás el equipo para empezar a trabajar.\n\nTambién aprenderás el mantenimiento preventivo, como la limpieza interna, el cambio de pasta térmica y la revisión de temperaturas, junto con un método para diagnosticar fallas frecuentes como equipos lentos, pantallas sin imagen o reinicios. Cerrarás con estrategias de copia de seguridad.",
+    "dirigido_a": "Estudiantes, técnicos, personal de oficina y emprendedores que quieren armar, reparar o mantener computadoras de escritorio o portátiles.",
+    "requisitos": [
+      "Nociones básicas de uso de Windows.",
+      "Disposición para trabajar con herramientas manuales y cuidar la seguridad personal."
+    ],
+    "objetivos": [
+      "Identificar los componentes de una PC y su función.",
+      "Ensamblar una computadora de escritorio siguiendo un orden seguro.",
+      "Instalar Windows y los controladores del equipo.",
+      "Aplicar un plan de mantenimiento preventivo físico y de software.",
+      "Diagnosticar fallas comunes con un método ordenado.",
+      "Configurar copias de seguridad de archivos importantes."
+    ],
+    "clases": [
+      {"orden": 1, "tipo": "texto", "duracion_min": 25},
+      {"orden": 2, "tipo": "video", "duracion_min": 40},
+      {"orden": 3, "tipo": "video", "duracion_min": 30},
+      {"orden": 4, "tipo": "video", "duracion_min": 25},
+      {"orden": 5, "tipo": "texto", "duracion_min": 30},
+      {"orden": 6, "tipo": "texto", "duracion_min": 20}
+    ],
+    "faqs": [
+      {"pregunta": "¿Necesito comprar piezas para practicar?", "respuesta": "No es obligatorio. El curso muestra el ensamblaje en video y puedes practicar abriendo una computadora en desuso que tengas a mano."},
+      {"pregunta": "¿Se explica también el mantenimiento de laptops?", "respuesta": "Se explican los principios comunes, pero el curso se centra en computadoras de escritorio. En laptops conviene seguir el manual del fabricante, porque cada modelo se desarma distinto."},
+      {"pregunta": "¿Con este curso puedo trabajar como técnico?", "respuesta": "Te da la base para armar y mantener equipos. La práctica real y las herramientas adecuadas completan la experiencia que necesitas."}
+    ]
+  },
+  {
+    "slug": "redes-de-computadoras",
+    "resumen": "Comprende el modelo OSI, calcula direcciones IP y subredes, planifica cableado estructurado y configura routers, switches y redes Wi-Fi en oficinas y obras.",
+    "descripcion": "Las redes conectan equipos, impresoras, cámaras y sistemas en cualquier oficina o campamento de obra. Este curso explica cómo viaja la información y cómo se arma una red que funcione bien.\n\nEmpezarás por el modelo OSI y los protocolos más usados. Luego calcularás direcciones IP, máscaras y subredes con ejemplos prácticos, y verás cómo se planifica el cableado estructurado con cables UTP, tomas y gabinetes, siguiendo buenas prácticas de instalación.\n\nConfigurarás routers y switches en un simulador, crearás VLAN básicas, y aprenderás a diseñar y asegurar una red Wi-Fi. Terminarás con un método para detectar y resolver problemas de conectividad paso a paso.",
+    "dirigido_a": "Estudiantes de sistemas, técnicos de soporte, personal de TI y profesionales que administran la red de una oficina, un colegio o una obra.",
+    "requisitos": [
+      "Conocimientos básicos de computación y uso de Windows.",
+      "Instalar un simulador de redes gratuito, como Cisco Packet Tracer."
+    ],
+    "objetivos": [
+      "Explicar las capas del modelo OSI y su relación con los protocolos más usados.",
+      "Calcular direcciones IP, máscaras y subredes para una red de oficina.",
+      "Planificar un cableado estructurado con UTP y puntos de red.",
+      "Configurar routers y switches básicos en un simulador.",
+      "Diseñar y asegurar una red Wi-Fi para un espacio de trabajo.",
+      "Diagnosticar problemas de red con herramientas como ping y tracert."
+    ],
+    "clases": [
+      {"orden": 1, "tipo": "texto", "duracion_min": 25},
+      {"orden": 2, "tipo": "video", "duracion_min": 35},
+      {"orden": 3, "tipo": "video", "duracion_min": 25},
+      {"orden": 4, "tipo": "video", "duracion_min": 40},
+      {"orden": 5, "tipo": "texto", "duracion_min": 25},
+      {"orden": 6, "tipo": "audio", "duracion_min": 20}
+    ],
+    "faqs": [
+      {"pregunta": "¿Necesito equipos de red reales?", "respuesta": "No. Las prácticas se hacen en un simulador gratuito. Si tienes un router doméstico, podrás aplicar algunos conceptos en tu propia red."},
+      {"pregunta": "¿Prepara para alguna certificación internacional?", "respuesta": "Cubre conceptos que forman parte de certificaciones de nivel inicial, pero no es un curso oficial de ninguna marca ni garantiza aprobar un examen."},
+      {"pregunta": "¿Es necesario saber matemáticas para las subredes?", "respuesta": "Solo operaciones básicas y números binarios, que se explican desde cero en la clase de direccionamiento."}
+    ]
+  },
+  {
+    "slug": "ciberseguridad-para-usuarios-y-empresas",
+    "resumen": "Reconoce phishing, malware y ransomware, protege tus cuentas con contraseñas y doble verificación, asegura tu red y aprende a responder ante un incidente.",
+    "descripcion": "Los ataques informáticos ya no apuntan solo a grandes empresas. Un correo falso o una contraseña débil bastan para perder dinero, archivos o información de clientes. Este curso te enseña a reducir ese riesgo con medidas simples y constantes.\n\nVerás cómo reconocer los engaños más frecuentes en el Perú: mensajes que suplantan a bancos, a la SUNAT o a empresas de mensajería, enlaces falsos y archivos adjuntos peligrosos. Aprenderás a crear contraseñas sólidas, usar un gestor de contraseñas y activar la autenticación en dos pasos.\n\nTambién configurarás tu red doméstica o de oficina, harás copias de respaldo y elaborarás un plan básico de respuesta: a quién avisar, qué desconectar y cómo recuperar la información.",
+    "dirigido_a": "Usuarios de computadora, personal administrativo, dueños de pequeñas empresas y equipos de oficina que manejan información sensible y quieren protegerla.",
+    "requisitos": [
+      "Usar correo electrónico, navegador y redes sociales a nivel de usuario.",
+      "Tener acceso a una computadora y a un teléfono con internet."
+    ],
+    "objetivos": [
+      "Reconocer correos, mensajes y sitios fraudulentos más comunes.",
+      "Crear contraseñas robustas y activar la autenticación en dos pasos.",
+      "Aplicar hábitos seguros en el uso del correo y la navegación.",
+      "Configurar una red doméstica o de oficina con medidas básicas de protección.",
+      "Elaborar un plan de respaldo y de respuesta ante incidentes."
+    ],
+    "clases": [
+      {"orden": 1, "tipo": "video", "duracion_min": 25},
+      {"orden": 2, "tipo": "video", "duracion_min": 20},
+      {"orden": 3, "tipo": "texto", "duracion_min": 20},
+      {"orden": 4, "tipo": "texto", "duracion_min": 25},
+      {"orden": 5, "tipo": "audio", "duracion_min": 15}
+    ],
+    "faqs": [
+      {"pregunta": "¿Se necesita ser técnico en sistemas?", "respuesta": "No. El curso está pensado para usuarios comunes y pequeñas empresas, con medidas que puedes aplicar sin conocimientos avanzados."},
+      {"pregunta": "¿Tengo que comprar algún antivirus?", "respuesta": "No es necesario. Se explican las protecciones que ya trae Windows y buenas prácticas que no tienen costo."},
+      {"pregunta": "¿Sirve para proteger los datos de mi negocio?", "respuesta": "Sí. Verás cómo respaldar información, controlar accesos y actuar rápido ante un incidente. Para casos legales o de datos personales, consulta a un especialista."}
+    ]
+  }
+]
