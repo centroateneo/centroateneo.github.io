@@ -1,0 +1,56 @@
+[
+  {
+    "grupo": "El Ateneo",
+    "destacada": true,
+    "pregunta": "¿Qué es el Ateneo de Ingeniería y Tecnología?",
+    "respuesta": "Es un centro de capacitación profesional en ingeniería, construcción y tecnología, con sede en Pucallpa. Es una línea de capacitación de Grupo SS Ingenieros y Constructores SRL. Sus cursos son virtuales y están pensados para aplicarse en el trabajo diario."
+  },
+  {
+    "grupo": "El Ateneo",
+    "destacada": true,
+    "pregunta": "¿Los cursos conducen a un grado o a un título?",
+    "respuesta": "No. Son cursos de formación continua y no conducen a grados ni títulos. Al aprobar un curso recibes un certificado de aprobación emitido por Grupo SS Ingenieros y Constructores SRL, con sus horas académicas y su código de verificación."
+  },
+  {
+    "grupo": "Certificados",
+    "destacada": true,
+    "pregunta": "¿Cómo se puede comprobar que un certificado es auténtico?",
+    "respuesta": "Cada certificado tiene un código único y un QR. Cualquier persona, por ejemplo un empleador, puede escanear el QR o ingresar el código o el DNI del titular en la página Verificar certificado y ver si es válido."
+  },
+  {
+    "grupo": "Certificados",
+    "destacada": false,
+    "pregunta": "¿Qué datos se muestran al verificar un certificado?",
+    "respuesta": "El nombre del titular, su documento parcialmente oculto, el curso, las horas académicas, la fecha de emisión y la nota. Nunca se muestran el correo, el teléfono, la dirección ni la fecha de nacimiento."
+  },
+  {
+    "grupo": "Certificados",
+    "destacada": false,
+    "pregunta": "¿Qué pasa si mi nombre sale mal escrito en el certificado?",
+    "respuesta": "Escríbenos por WhatsApp con una foto de tu DNI. Corregimos el nombre y emitimos de nuevo el certificado con el mismo código, de modo que el QR sigue funcionando."
+  },
+  {
+    "grupo": "Certificados",
+    "destacada": false,
+    "pregunta": "¿Puede anularse un certificado?",
+    "respuesta": "Solo en casos justificados, por ejemplo si se emitió por error. Un certificado anulado no se borra: el verificador lo muestra como anulado, con la fecha."
+  },
+  {
+    "grupo": "Precios",
+    "destacada": true,
+    "pregunta": "¿Cuánto cuestan los cursos y los certificados?",
+    "respuesta": "Cada curso cuesta S/ 150 y el certificado, S/ 100. El curso AutoCAD Moderno con IA es gratuito: pagas solo si deseas el certificado."
+  },
+  {
+    "grupo": "Empresas",
+    "destacada": true,
+    "pregunta": "¿Capacitan a equipos de empresas o municipalidades?",
+    "respuesta": "Sí. Preparamos cursos a medida para empresas, contratistas y entidades públicas. Solicita una cotización desde la página Empresas o escríbenos por WhatsApp."
+  },
+  {
+    "grupo": "Datos personales",
+    "destacada": false,
+    "pregunta": "¿Por qué mi certificado se puede buscar por DNI?",
+    "respuesta": "Para que un empleador pueda comprobarlo sin pedirte el código. Solo se publica si autorizaste la verificación pública de tus certificados, según la Ley 29733 de Protección de Datos Personales."
+  }
+]
