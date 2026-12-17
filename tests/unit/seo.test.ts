@@ -3,7 +3,7 @@ import { getCurso } from "@/lib/catalogo";
 import { courseJsonLd } from "@/lib/seo";
 
 describe("courseJsonLd", () => {
-  const ld = courseJsonLd(getCurso("uso-de-detector-multigases")!) as Record<string, any>;
+  const ld = courseJsonLd(getCurso("uso-de-detector-multigases")!) as Record<string, Record<string, unknown> & string>;
 
   it("es un Course de schema.org en español del Perú", () => {
     expect(ld["@context"]).toBe("https://schema.org");
