@@ -33,7 +33,12 @@ export const metadata: Metadata = {
   },
   description:
     "Cursos de ingeniería, construcción, seguridad y tecnología con certificado verificable. Pucallpa, Perú.",
-  openGraph: { locale: "es_PE", siteName: SITE_NAME, type: "website" },
+  openGraph: {
+    locale: "es_PE",
+    siteName: SITE_NAME,
+    type: "website",
+    images: [{ url: "/og/default.png", width: 1200, height: 630 }],
+  },
 };
 
 export const viewport: Viewport = { themeColor: "#0E0E10" };

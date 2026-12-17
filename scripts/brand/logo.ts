@@ -19,7 +19,7 @@ const fuente = (ruta: string) => {
   return opentype.parse(buf.buffer.slice(buf.byteOffset, buf.byteOffset + buf.byteLength));
 };
 const FS = "node_modules/@fontsource";
-const F = {
+export const F = {
   serif700: fuente(`${FS}/cormorant-garamond/files/cormorant-garamond-latin-700-normal.woff`),
   serif600i: fuente(`${FS}/cormorant-garamond/files/cormorant-garamond-latin-600-italic.woff`),
   sans500: fuente(`${FS}/inter/files/inter-latin-500-normal.woff`),
@@ -28,7 +28,7 @@ const F = {
 type Texto = { d: string; ancho: number };
 
 /** Convierte un texto a un path SVG con tracking (en em). */
-function texto(font: opentype.Font, s: string, size: number, tracking = 0): Texto {
+export function texto(font: opentype.Font, s: string, size: number, tracking = 0): Texto {
   let x = 0;
   const partes: string[] = [];
   const glyphs = font.stringToGlyphs(s);
